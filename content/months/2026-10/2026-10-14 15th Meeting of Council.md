@@ -381,7 +381,7 @@ None.
 
 ## 8.1&nbsp;&nbsp;&nbsp;9th Meeting of the Strategic Priorities and Policy Committee
 
-[2026-10-06 SPPC Report 9](</2026-10/2026-10-06 - Strategic Priorities and Policy Committee>)
+[2026-10-06 SPPC Report 9](</2026-10/2026-10-06 9th Meeting of the Strategic Priorities and Policy Committee>)
 
 > Motion made by S. Lewis
 
@@ -420,7 +420,7 @@ That it BE NOTED that no pecuniary interests were disclosed.
 
 ****
 
-### 8.1.2&nbsp;&nbsp;&nbsp;(2.1) Municipal Accommodation Tax - Tourism London Annual Report
+### 8.1.2&nbsp;&nbsp;&nbsp;[(2.1)](</2026-10/2026-10-06 9th Meeting of the Strategic Priorities and Policy Committee#21municipal-accommodation-tax---tourism-london-annual-report>) Municipal Accommodation Tax - Tourism London Annual Report
 
 > Motion made by S. Lewis
 
@@ -430,7 +430,7 @@ That, on the recommendation of the City Manager, City Manager’s Office, Touris
 
 ****
 
-### 8.1.3&nbsp;&nbsp;&nbsp;(2.2) Inaugural Council Meeting
+### 8.1.3&nbsp;&nbsp;&nbsp;[(2.2)](</2026-10/2026-10-06 9th Meeting of the Strategic Priorities and Policy Committee#22inaugural-council-meeting>) Inaugural Council Meeting
 
 > Motion made by S. Lewis
 
@@ -440,7 +440,7 @@ That, pursuant to section 2.6 of the Council Procedure By-law, authorization BE 
 
 ****
 
-### 8.1.4&nbsp;&nbsp;&nbsp;(3.1) 2027 Water and Wastewater Rates (Relates to Bill No. 356 and No. 357)
+### 8.1.4&nbsp;&nbsp;&nbsp;[(3.1)](</2026-10/2026-10-06 9th Meeting of the Strategic Priorities and Policy Committee#31not-to-be-heard-before-105-pm---public-participation-meeting---2027-water-and-wastewater-rates>) 2027 Water and Wastewater Rates (Relates to Bill No. 356 and No. 357)
 
 > Motion made by S. Lewis
 
@@ -460,7 +460,7 @@ it being further noted that no individuals spoke at the public participation mee
 
 ****
 
-### 8.1.5&nbsp;&nbsp;&nbsp;(3.2) 2027 Amendments to Consolidated Fees and Charges By-law (Relates to Bill No. 347)
+### 8.1.5&nbsp;&nbsp;&nbsp;[(3.2)](</2026-10/2026-10-06 9th Meeting of the Strategic Priorities and Policy Committee#32not-to-be-heard-before-105-pm---public-participation-meeting---2027-amendments-to-consolidated-fees-and-charges-by-law>) 2027 Amendments to Consolidated Fees and Charges By-law (Relates to Bill No. 347)
 
 > Motion made by S. Lewis
 
@@ -482,7 +482,7 @@ it being acknowledged that no individuals spoke at the public participation meet
 
 ****
 
-### 8.1.6&nbsp;&nbsp;&nbsp;(4.1) Delegated Authority Transparency - Councillor S. Stevenson
+### 8.1.6&nbsp;&nbsp;&nbsp;[(4.1)](</2026-10/2026-10-06 9th Meeting of the Strategic Priorities and Policy Committee#41delegated-authority-transparency---councillor-s-stevenson>) Delegated Authority Transparency - Councillor S. Stevenson
 
 > Motion made by S. Lewis
 
@@ -494,7 +494,7 @@ That the Civic Administration BE DIRECTED to report back to a future meeting of 
 
 ## 8.2&nbsp;&nbsp;&nbsp;14th Report of the Planning and Environment Committee
 
-[2026-09-21 - PEC Report](</2026-09/2026-09-21 The 14th Meeting of the Planning and Environment Committee>)
+[2026-09-21 - PEC Report](</2026-09/2026-09-21 - Planning and Environment Committee>)
 
 > Motion made by S. Lehman
 
@@ -533,7 +533,7 @@ That it BE NOTED that no pecuniary interests were disclosed.
 
 ****
 
-### 8.2.2&nbsp;&nbsp;&nbsp;[(2.1)](</2026-09/2026-09-21 The 14th Meeting of the Planning and Environment Committee#21quarterly-heritage-report---q3-2026>) Quarterly Heritage Report - Q3 2026
+### 8.2.2&nbsp;&nbsp;&nbsp;(2.1) Quarterly Heritage Report - Q3 2026
 
 > Motion made by S. Lehman
 
@@ -543,7 +543,7 @@ That, on the recommendation of the Director, Planning and Development, the staff
 
 ****
 
-### 8.2.3&nbsp;&nbsp;&nbsp;[(2.2)](</2026-09/2026-09-21 The 14th Meeting of the Planning and Environment Committee#221604-vandusen-court-deeming-by-law-p-26099>) 1604 VanDusen Court, Deeming By-law, P-26099 (Relates to Bill No. 348)
+### 8.2.3&nbsp;&nbsp;&nbsp;(2.2) 1604 VanDusen Court, Deeming By-law, P-26099 (Relates to Bill No. 348)
 
 > Motion made by S. Lehman
 
@@ -561,7 +561,7 @@ b)    the City Clerk BE DIRECTED to provide notice of the by-law passing and u
 
 ****
 
-### 8.2.4&nbsp;&nbsp;&nbsp;[(2.3)](</2026-09/2026-09-21 The 14th Meeting of the Planning and Environment Committee#23heritage-property-tax-relief-program>) Heritage Property Tax Relief Program
+### 8.2.4&nbsp;&nbsp;&nbsp;(2.3) Heritage Property Tax Relief Program
 
 > Motion made by S. Lehman
 
@@ -589,7 +589,7 @@ it being noted that the Planning and Environment Committee received the followin
 
 ****
 
-### 8.2.5&nbsp;&nbsp;&nbsp;[(2.4)](</2026-09/2026-09-21 The 14th Meeting of the Planning and Environment Committee#24designation-under-part-iv-of-the-ontario-heritage-act-for-the-heritage-listed-property-at-203-bathurst-street>) Designation Under Part IV of the Ontario Heritage Act for the Heritage Listed Property at 203 Bathurst Street
+### 8.2.5&nbsp;&nbsp;&nbsp;(2.4) Designation Under Part IV of the Ontario Heritage Act for the Heritage Listed Property at 203 Bathurst Street
 
 > Motion made by S. Lehman
 
@@ -609,7 +609,7 @@ it being noted that the delegation request from T. Lundy, City Storage Group, wi
 
 ****
 
-### 8.2.6&nbsp;&nbsp;&nbsp;[(2.5)](</2026-09/2026-09-21 The 14th Meeting of the Planning and Environment Committee#25designation-under-part-iv-of-the-ontario-heritage-act-for-the-heritage-listed-property-at-33-bromleigh-avenue>) Designation Under Part IV of the Ontario Heritage Act for the Heritage Listed Property at 33 Bromleigh Avenue
+### 8.2.6&nbsp;&nbsp;&nbsp;(2.5) Designation Under Part IV of the Ontario Heritage Act for the Heritage Listed Property at 33 Bromleigh Avenue
 
 > Motion made by S. Lehman
 
@@ -619,7 +619,7 @@ That the staff report dated September 21, 2026, related to the Designation Under
 
 ****
 
-### 8.2.8&nbsp;&nbsp;&nbsp;[(2.7)](</2026-09/2026-09-21 The 14th Meeting of the Planning and Environment Committee#27designation-under-part-iv-of-the-ontario-heritage-act-for-the-heritage-listed-property-at-255-delacourt-road>) Designation Under Part IV of the Ontario Heritage Act for the Heritage Listed Property at 255 Delacourt Road
+### 8.2.8&nbsp;&nbsp;&nbsp;(2.7) Designation Under Part IV of the Ontario Heritage Act for the Heritage Listed Property at 255 Delacourt Road
 
 > Motion made by S. Lehman
 
@@ -645,7 +645,7 @@ it being further noted that the delegation request from J. Rosenzweig, with resp
 
 ****
 
-### 8.2.10&nbsp;&nbsp;&nbsp;[(2.9)](</2026-09/2026-09-21 The 14th Meeting of the Planning and Environment Committee#29designation-under-part-iv-of-the-ontario-heritage-act-for-the-heritage-listed-property-at-1057-waterloo-street>) Designation Under Part IV of the Ontario Heritage Act for the Heritage Listed Property at 1057 Waterloo Street
+### 8.2.10&nbsp;&nbsp;&nbsp;(2.9) Designation Under Part IV of the Ontario Heritage Act for the Heritage Listed Property at 1057 Waterloo Street
 
 > Motion made by S. Lehman
 
@@ -665,7 +665,7 @@ it being further noted that the delegation request from I. Wallace, with respect
 
 ****
 
-### 8.2.11&nbsp;&nbsp;&nbsp;[(3.1)](</2026-09/2026-09-21 The 14th Meeting of the Planning and Environment Committee#31added-9th-report-of-the-community-advisory-committee-on-planning>) 9th Report of the Community Advisory Committee on Planning
+### 8.2.11&nbsp;&nbsp;&nbsp;(3.1) 9th Report of the Community Advisory Committee on Planning
 
 > Motion made by S. Lehman
 
@@ -691,7 +691,7 @@ it being noted that the delegation request from J.M. Metrailler, Chair, Communit
 
 ****
 
-### 8.2.7&nbsp;&nbsp;&nbsp;[(2.6)](</2026-09/2026-09-21 The 14th Meeting of the Planning and Environment Committee#26designation-under-part-iv-of-the-ontario-heritage-act-for-the-heritage-listed-property-at-4307-colonel-talbot-road>) Designation Under Part IV of the Ontario Heritage Act for the Heritage Listed Property at 4307 Colonel Talbot Road
+### 8.2.7&nbsp;&nbsp;&nbsp;(2.6) Designation Under Part IV of the Ontario Heritage Act for the Heritage Listed Property at 4307 Colonel Talbot Road
 
 > Motion made by S. Lehman
 
@@ -714,7 +714,7 @@ That notwithstanding the recommendation of the Director, Planning and Developmen
 
 ****
 
-### 8.2.9&nbsp;&nbsp;&nbsp;[(2.8)](</2026-09/2026-09-21 The 14th Meeting of the Planning and Environment Committee#28designation-under-part-iv-of-the-ontario-heritage-act-for-the-heritage-listed-property-at-1875-richmond-street>) Designation Under Part IV of the Ontario Heritage Act for the Heritage Listed Property at 1875 Richmond Street
+### 8.2.9&nbsp;&nbsp;&nbsp;(2.8) Designation Under Part IV of the Ontario Heritage Act for the Heritage Listed Property at 1875 Richmond Street
 
 > Motion made by S. Lehman
 
@@ -779,7 +779,7 @@ That the staff report dated September 21, 2026, related to the Designation Under
 
 ## 8.3&nbsp;&nbsp;&nbsp;15th Report of the Planning and Environment Committee
 
-[2026-09-29 PEC Report](</2026-09/2026-09-29 - Planning and Environment Committee>)
+[2026-09-29 PEC Report](</2026-09/2026-09-29 The 15th Meeting of the Planning and Environment Committee>)
 
 > Motion made by S. Lehman
 
@@ -818,7 +818,7 @@ That it BE NOTED that no pecuniary interests were disclosed.
 
 ****
 
-### 8.3.2&nbsp;&nbsp;&nbsp;(2.1) Ontario Building Faster Fund: 2026 Update
+### 8.3.2&nbsp;&nbsp;&nbsp;[(2.1)](</2026-09/2026-09-29 The 15th Meeting of the Planning and Environment Committee#21ontario-building-faster-fund-2026-update>) Ontario Building Faster Fund: 2026 Update
 
 > Motion made by S. Lehman
 
@@ -828,7 +828,7 @@ That, on the recommendation of the Deputy City Manager, Housing and Community Gr
 
 ****
 
-### 8.3.3&nbsp;&nbsp;&nbsp;(2.3) Designation Under Part IV of the Ontario Heritage Act for the Heritage Listed Property at 242 Huron Street
+### 8.3.3&nbsp;&nbsp;&nbsp;[(2.3)](</2026-09/2026-09-29 The 15th Meeting of the Planning and Environment Committee#23designation-under-part-iv-of-the-ontario-heritage-act-for-the-heritage-listed-property-at-242-huron-street>) Designation Under Part IV of the Ontario Heritage Act for the Heritage Listed Property at 242 Huron Street
 
 > Motion made by S. Lehman
 
@@ -850,7 +850,7 @@ it being noted that should an appeal to the Municipal Council’s notice of inte
 
 ****
 
-### 8.3.4&nbsp;&nbsp;&nbsp;(2.2) Designation Under Part IV of the Ontario Heritage Act for the Heritage Listed Property at 415 Base Line Road East
+### 8.3.4&nbsp;&nbsp;&nbsp;[(2.2)](</2026-09/2026-09-29 The 15th Meeting of the Planning and Environment Committee#22designation-under-part-iv-of-the-ontario-heritage-act-for-the-heritage-listed-property-at-415-base-line-road-east>) Designation Under Part IV of the Ontario Heritage Act for the Heritage Listed Property at 415 Base Line Road East
 
 > Motion made by S. Lehman
 
@@ -870,7 +870,7 @@ it being further noted that the delegation request from S. Autio, with respect t
 
 ****
 
-### 8.3.9&nbsp;&nbsp;&nbsp;(3.3) 1944 Bradley Avenue - Z-26095 (Relates to Bill No. 349 and No. 358)
+### 8.3.9&nbsp;&nbsp;&nbsp;[(3.3)](</2026-09/2026-09-29 The 15th Meeting of the Planning and Environment Committee#331944-bradley-avenue---z-26095>) 1944 Bradley Avenue - Z-26095 (Relates to Bill No. 349 and No. 358)
 
 > Motion made by S. Lehman
 
@@ -910,7 +910,7 @@ it being acknowledged that any and all oral and written submissions from the pub
 
 ****
 
-### 8.3.11&nbsp;&nbsp;&nbsp;(3.5) 2004 Hamilton Road - OZ-26077
+### 8.3.11&nbsp;&nbsp;&nbsp;[(3.5)](</2026-09/2026-09-29 The 15th Meeting of the Planning and Environment Committee#352004-hamilton-road---oz-26077>) 2004 Hamilton Road - OZ-26077
 
 > Motion made by S. Lehman
 
@@ -938,7 +938,7 @@ it being acknowledged that any and all oral and written submissions from the pub
 
 ****
 
-### 8.3.12&nbsp;&nbsp;&nbsp;(3.6) 57-75 Wellington Road & 68 High Street - OZ-26078
+### 8.3.12&nbsp;&nbsp;&nbsp;[(3.6)](</2026-09/2026-09-29 The 15th Meeting of the Planning and Environment Committee#3657-75-wellington-road--68-high-street---oz-26078>) 57-75 Wellington Road & 68 High Street - OZ-26078
 
 > Motion made by S. Lehman
 
@@ -1022,7 +1022,7 @@ it being acknowledged that any and all oral and written submissions from the pub
 
 ****
 
-### 8.3.13&nbsp;&nbsp;&nbsp;(3.7) 60-68 High Street - OZ-26079
+### 8.3.13&nbsp;&nbsp;&nbsp;[(3.7)](</2026-09/2026-09-29 The 15th Meeting of the Planning and Environment Committee#3760-68-high-street---oz-26079>) 60-68 High Street - OZ-26079
 
 > Motion made by S. Lehman
 
@@ -1060,7 +1060,7 @@ it being noted that no individuals spoke at the public participation meeting ass
 
 ****
 
-### 8.3.14&nbsp;&nbsp;&nbsp;(3.8) 649 Colborne Street - OZ-26093 (Relates to Bill No. 350 and No. 359)
+### 8.3.14&nbsp;&nbsp;&nbsp;[(3.8)](</2026-09/2026-09-29 The 15th Meeting of the Planning and Environment Committee#38649-colborne-street---oz-26093>) 649 Colborne Street - OZ-26093 (Relates to Bill No. 350 and No. 359)
 
 > Motion made by S. Lehman
 
@@ -1104,7 +1104,7 @@ it being acknowledged that any and all oral and written submissions from the pub
 
 ****
 
-### 8.3.15&nbsp;&nbsp;&nbsp;(3.9) 602 Piccadilly St - BP-26098
+### 8.3.15&nbsp;&nbsp;&nbsp;[(3.9)](</2026-09/2026-09-29 The 15th Meeting of the Planning and Environment Committee#39602-piccadilly-st---bp-26098>) 602 Piccadilly St - BP-26098
 
 > Motion made by S. Lehman
 
@@ -1138,7 +1138,7 @@ it being acknowledged that any and all oral and written submissions from the pub
 
 ****
 
-### 8.3.16&nbsp;&nbsp;&nbsp;(3.10) 2206 Bradley Avenue - OZ-26085 (Relates to Bill No. 351 and No. 360)
+### 8.3.16&nbsp;&nbsp;&nbsp;[(3.10)](</2026-09/2026-09-29 The 15th Meeting of the Planning and Environment Committee#3102206-bradley-avenue---oz-26085>) 2206 Bradley Avenue - OZ-26085 (Relates to Bill No. 351 and No. 360)
 
 > Motion made by S. Lehman
 
@@ -1176,7 +1176,7 @@ it being acknowledged that any and all oral and written submissions from the pub
 
 ****
 
-### 8.3.17&nbsp;&nbsp;&nbsp;(3.11) 444 York Street & 330 Burwell Street - Z-26088 (Relates to Bill No. 361)
+### 8.3.17&nbsp;&nbsp;&nbsp;[(3.11)](</2026-09/2026-09-29 The 15th Meeting of the Planning and Environment Committee#311444-york-street--330-burwell-street---z-26088>) 444 York Street & 330 Burwell Street - Z-26088 (Relates to Bill No. 361)
 
 > Motion made by S. Lehman
 
@@ -1226,7 +1226,7 @@ it being acknowledged that any and all oral and written submissions from the pub
 
 ****
 
-### 8.3.5&nbsp;&nbsp;&nbsp;(2.4) Designation Under Part IV of the Ontario Heritage Act for the Heritage Listed Property at 2457 Main Street
+### 8.3.5&nbsp;&nbsp;&nbsp;[(2.4)](</2026-09/2026-09-29 The 15th Meeting of the Planning and Environment Committee#24designation-under-part-iv-of-the-ontario-heritage-act-for-the-heritage-listed-property-at-2457-main-street>) Designation Under Part IV of the Ontario Heritage Act for the Heritage Listed Property at 2457 Main Street
 
 > Motion made by S. Lehman
 
@@ -1254,7 +1254,7 @@ it being noted that the delegation request from Z. Haji, with respect to this ma
 
 ****
 
-### 8.3.6&nbsp;&nbsp;&nbsp;(2.5) Designation Under Part IV of the Ontario Heritage Act for the Heritage Listed Property at 11 Wellington Crescent
+### 8.3.6&nbsp;&nbsp;&nbsp;[(2.5)](</2026-09/2026-09-29 The 15th Meeting of the Planning and Environment Committee#25designation-under-part-iv-of-the-ontario-heritage-act-for-the-heritage-listed-property-at-11-wellington-crescent>) Designation Under Part IV of the Ontario Heritage Act for the Heritage Listed Property at 11 Wellington Crescent
 
 > Motion made by S. Lehman
 
@@ -1309,7 +1309,7 @@ That the staff report dated September 29, 2026, related to the heritage listed p
 
 ****
 
-### 8.3.7&nbsp;&nbsp;&nbsp;(3.1) Demolition Request by the Corporation of the City of London for the Heritage Designated Property - 100 Stanley Street
+### 8.3.7&nbsp;&nbsp;&nbsp;[(3.1)](</2026-09/2026-09-29 The 15th Meeting of the Planning and Environment Committee#31demolition-request-by-the-corporation-of-the-city-of-london-for-the-heritage-designated-property---100-stanley-street>) Demolition Request by the Corporation of the City of London for the Heritage Designated Property - 100 Stanley Street
 
 > Motion made by S. Lehman
 
@@ -1416,7 +1416,7 @@ That the matter of the request for demolition of the heritage designated propert
 
 ****
 
-### 8.3.8&nbsp;&nbsp;&nbsp;(3.2) 3680 and 3700 Colonel Talbot Road (Sunset Creek) - OZ-26096
+### 8.3.8&nbsp;&nbsp;&nbsp;[(3.2)](</2026-09/2026-09-29 The 15th Meeting of the Planning and Environment Committee#323680-and-3700-colonel-talbot-road-sunset-creek---oz-26096>) 3680 and 3700 Colonel Talbot Road (Sunset Creek) - OZ-26096
 
 At 3:46 PM, Councillor D. Ferreira leaves the meeting.
 
@@ -1464,7 +1464,7 @@ it being acknowledged that any and all oral and written submissions from the pub
 
 ****
 
-### 8.3.10&nbsp;&nbsp;&nbsp;(3.4) 954 Gainsborough Road - Z-26089
+### 8.3.10&nbsp;&nbsp;&nbsp;[(3.4)](</2026-09/2026-09-29 The 15th Meeting of the Planning and Environment Committee#34954-gainsborough-road--z-26089>) 954 Gainsborough Road - Z-26089
 
 > Motion made by S. Lehman
 
@@ -1522,7 +1522,7 @@ At 3:55 PM, Deputy Mayor S. Lewis leaves the meeting.
 
 ## 8.4&nbsp;&nbsp;&nbsp;15th Report of the Infrastructure and Corporate Services Committee
 
-[2026-10-05 ICSC Report 15](</2026-10/2026-10-05 - Infrastructure and Corporate Services Committee>)
+[2026-10-05 ICSC Report 15](</2026-10/2026-10-05 15th Meeting of the Infrastructure and Corporate Services Committee>)
 
 > Motion made by H. McAlister
 
@@ -1559,7 +1559,7 @@ That it BE NOTED that no pecuniary interests were disclosed.
 
 ****
 
-### 8.4.2&nbsp;&nbsp;&nbsp;(2.1) City of London's Credit Rating
+### 8.4.2&nbsp;&nbsp;&nbsp;[(2.1)](</2026-10/2026-10-05 15th Meeting of the Infrastructure and Corporate Services Committee#21city-of-londons-credit-rating>) City of London's Credit Rating
 
 > Motion made by H. McAlister
 
@@ -1569,7 +1569,7 @@ That, on the recommendation of the Deputy City Manager, Finance Supports, the Ci
 
 ****
 
-### 8.4.3&nbsp;&nbsp;&nbsp;(2.2) 2026 Mid-Year Operating Budget Monitoring Report
+### 8.4.3&nbsp;&nbsp;&nbsp;[(2.2)](</2026-10/2026-10-05 15th Meeting of the Infrastructure and Corporate Services Committee#222026-mid-year-operating-budget-monitoring-report>) 2026 Mid-Year Operating Budget Monitoring Report
 
 > Motion made by H. McAlister
 
@@ -1595,7 +1595,7 @@ it being further noted that the Water deficit, if realized, will be funded throu
 
 ****
 
-### 8.4.4&nbsp;&nbsp;&nbsp;(2.3) 2026 Mid-Year Capital Budget Monitoring Report
+### 8.4.4&nbsp;&nbsp;&nbsp;[(2.3)](</2026-10/2026-10-05 15th Meeting of the Infrastructure and Corporate Services Committee#232026-mid-year-capital-budget-monitoring-report>) 2026 Mid-Year Capital Budget Monitoring Report
 
 > Motion made by H. McAlister
 
@@ -1639,7 +1639,7 @@ iii)     TS1411 – Kilally – Webster Street to Clarke Road be reduced by $3
 
 ****
 
-### 8.4.5&nbsp;&nbsp;&nbsp;(2.4) Amendments to the Traffic and Parking By-law (Relates to Bill No. 354)
+### 8.4.5&nbsp;&nbsp;&nbsp;[(2.4)](</2026-10/2026-10-05 15th Meeting of the Infrastructure and Corporate Services Committee#24amendments-to-the-traffic-and-parking-by-law>) Amendments to the Traffic and Parking By-law (Relates to Bill No. 354)
 
 > Motion made by H. McAlister
 
@@ -1649,7 +1649,7 @@ That on the recommendation of the Deputy City Manager, Environment & Infrastruct
 
 ****
 
-### 8.4.6&nbsp;&nbsp;&nbsp;(2.5) Contract Amendment and Appointment of Consulting Assignment - Limited Tendering LT-2026-320: White Oaks Complete Corridor
+### 8.4.6&nbsp;&nbsp;&nbsp;[(2.5)](</2026-10/2026-10-05 15th Meeting of the Infrastructure and Corporate Services Committee#25contract-amendment-and-appointment-of-consulting-assignment---limited-tendering-lt-2026-320-white-oaks-complete-corridor>) Contract Amendment and Appointment of Consulting Assignment - Limited Tendering LT-2026-320: White Oaks Complete Corridor
 
 > Motion made by H. McAlister
 
@@ -1669,7 +1669,7 @@ e)     the Mayor and the City Clerk BE AUTHORIZED to execute any contract or o
 
 ****
 
-### 8.4.8&nbsp;&nbsp;&nbsp;(2.7) Local Improvement Charge By-law Process for BetterHomes London
+### 8.4.8&nbsp;&nbsp;&nbsp;[(2.7)](</2026-10/2026-10-05 15th Meeting of the Infrastructure and Corporate Services Committee#27local-improvement-charge-by-law-process-for-betterhomes-london>) Local Improvement Charge By-law Process for BetterHomes London
 
 > Motion made by H. McAlister
 
@@ -1679,7 +1679,7 @@ That on the recommendation of the Deputy City Manager, Environment & Infrastruct
 
 ****
 
-### 8.4.9&nbsp;&nbsp;&nbsp;(2.8) Contract Price Increase: 2025 Infrastructure Renewal Program
+### 8.4.9&nbsp;&nbsp;&nbsp;[(2.8)](</2026-10/2026-10-05 15th Meeting of the Infrastructure and Corporate Services Committee#28contract-price-increase-2025-infrastructure-renewal-program>) Contract Price Increase: 2025 Infrastructure Renewal Program
 
 > Motion made by H. McAlister
 
@@ -1709,7 +1709,7 @@ e)    the Mayor and the City Clerk BE AUTHORIZED to execute any contract or ot
 
 ****
 
-### 8.4.10&nbsp;&nbsp;&nbsp;(2.9) RFP 2026-116: Purchase of UV Disinfection Equipment for Adelaide Wastewater Treatment Plant
+### 8.4.10&nbsp;&nbsp;&nbsp;[(2.9)](</2026-10/2026-10-05 15th Meeting of the Infrastructure and Corporate Services Committee#29rfp-2026-116-purchase-of-uv-disinfection-equipment-for-adelaide-wastewater-treatment-plant>) RFP 2026-116: Purchase of UV Disinfection Equipment for Adelaide Wastewater Treatment Plant
 
 > Motion made by H. McAlister
 
@@ -1729,7 +1729,7 @@ e)    the Mayor and the City Clerk BE AUTHORIZED to execute any contract or ot
 
 ****
 
-### 8.4.11&nbsp;&nbsp;&nbsp;(2.10) Pre-Authorized Tax Payment Plan By-law and Collection of Property Taxes By-law (Relates to Bill No. 341 and No. 344)
+### 8.4.11&nbsp;&nbsp;&nbsp;[(2.10)](</2026-10/2026-10-05 15th Meeting of the Infrastructure and Corporate Services Committee#210pre-authorized-tax-payment-plan-by-law-and-collection-of-property-taxes-by-law>) Pre-Authorized Tax Payment Plan By-law and Collection of Property Taxes By-law (Relates to Bill No. 341 and No. 344)
 
 > Motion made by H. McAlister
 
@@ -1747,7 +1747,7 @@ b)    the by-law as appended to the staff report as Appendix 'B' BE INTRODUCED
 
 ****
 
-### 8.4.7&nbsp;&nbsp;&nbsp;(2.6) Delegation of Authority By-law Update (Relates to Bill No. 343)
+### 8.4.7&nbsp;&nbsp;&nbsp;[(2.6)](</2026-10/2026-10-05 15th Meeting of the Infrastructure and Corporate Services Committee#26delegation-of-authority-by-law-update>) Delegation of Authority By-law Update (Relates to Bill No. 343)
 
 > Motion made by H. McAlister
 
@@ -1775,7 +1775,7 @@ That, on the recommendation of the Deputy City Manager, Environment & Infrastruc
 
 ## 8.5&nbsp;&nbsp;&nbsp;14th Report of the Community and Protective Services Committee
 
-[2026-09-28 CPSC Report](</2026-09/2026-09-28 - Community and Protective Services Committee>)
+[2026-09-28 CPSC Report](</2026-09/2026-09-28 14th Meeting of the Community and Protective Services Committee>)
 
 > Motion made by C. Rahman
 
@@ -1812,7 +1812,7 @@ That it BE NOTED that no pecuniary interests were disclosed.
 
 ****
 
-### 8.5.2&nbsp;&nbsp;&nbsp;(2.1) 5th Report of the Accessibility Community Advisory Committee
+### 8.5.2&nbsp;&nbsp;&nbsp;[(2.1)](</2026-09/2026-09-28 14th Meeting of the Community and Protective Services Committee#215th-report-of-the-accessibility-community-advisory-committee>) 5th Report of the Accessibility Community Advisory Committee
 
 > Motion made by C. Rahman
 
@@ -1822,7 +1822,7 @@ That the 5th Report of the Accessibility Community Advisory Committee, from the 
 
 ****
 
-### 8.5.3&nbsp;&nbsp;&nbsp;(2.2) LT-2026-314: London Fire Department Limited Tender Award for Tacel Vehicle Preemption Hardware, Licences and Applied Information Data Services Report
+### 8.5.3&nbsp;&nbsp;&nbsp;[(2.2)](</2026-09/2026-09-28 14th Meeting of the Community and Protective Services Committee#22lt-2026-314-london-fire-department-limited-tender-award-for-tacel-vehicle-preemption-hardware-licences-and-applied-information-data-services-report>) LT-2026-314: London Fire Department Limited Tender Award for Tacel Vehicle Preemption Hardware, Licences and Applied Information Data Services Report
 
 > Motion made by C. Rahman
 
@@ -1852,7 +1852,7 @@ e)    the Mayor and the City Clerk BE AUTHORIZED to execute any contracts or d
 
 ****
 
-### 8.5.4&nbsp;&nbsp;&nbsp;(2.3) Approval of OPHI Year 8 Funding and Contribution Agreement (Relates to Bill No. 345)
+### 8.5.4&nbsp;&nbsp;&nbsp;[(2.3)](</2026-09/2026-09-28 14th Meeting of the Community and Protective Services Committee#23approval-of-ophi-year-8-funding-and-contribution-agreement>) Approval of OPHI Year 8 Funding and Contribution Agreement (Relates to Bill No. 345)
 
 > Motion made by C. Rahman
 
@@ -1882,7 +1882,7 @@ iv)    AUTHORIZE the Deputy City Manager, Housing and Community Growth, or the
 
 ****
 
-### 8.5.7&nbsp;&nbsp;&nbsp;(5.1) 8th Report of the Environmental Stewardship and Action Community Advisory Committee
+### 8.5.7&nbsp;&nbsp;&nbsp;[(5.1)](</2026-09/2026-09-28 14th Meeting of the Community and Protective Services Committee#51added-8th-report-of-the-environmental-stewardship-and-action-community-advisory-committee>) 8th Report of the Environmental Stewardship and Action Community Advisory Committee
 
 > Motion made by C. Rahman
 
@@ -1904,7 +1904,7 @@ b)    clauses 1.1, 3.1 to 3.3 and 5.1 BE RECEIVED.
 
 ****
 
-### 8.5.8&nbsp;&nbsp;&nbsp;(5.2) Tolpuddle Cooperative
+### 8.5.8&nbsp;&nbsp;&nbsp;[(5.2)](</2026-09/2026-09-28 14th Meeting of the Community and Protective Services Committee#52added-tolpuddle-cooperative>) Tolpuddle Cooperative
 
 > Motion made by C. Rahman
 
@@ -1914,7 +1914,7 @@ That the communication, as appended to the Added Agenda, from Councillor S. Stev
 
 ****
 
-### 8.5.5&nbsp;&nbsp;&nbsp;(2.4) Municipally-Funded Rent Supplement Agreement Template (Relates to Bill No. 346)
+### 8.5.5&nbsp;&nbsp;&nbsp;[(2.4)](</2026-09/2026-09-28 14th Meeting of the Community and Protective Services Committee#24municipally-funded-rent-supplement-agreement-template>) Municipally-Funded Rent Supplement Agreement Template (Relates to Bill No. 346)
 
 > Motion made by C. Rahman
 
@@ -2001,7 +2001,7 @@ c)    AUTHORIZE the Mayor and the City Clerk to execute the above-noted Munici
 
 ****
 
-### 8.5.6&nbsp;&nbsp;&nbsp;(2.5) Report Back: Housing Stability Services Procurement and Delivery Framework of Services and Unsheltered Homelessness and Encampments Initiative (UHEI)
+### 8.5.6&nbsp;&nbsp;&nbsp;[(2.5)](</2026-09/2026-09-28 14th Meeting of the Community and Protective Services Committee#25report-back-housing-stability-services-procurement-and-delivery-framework-of-services-and-unsheltered-homelessness-and-encampments-initiative-uhei>) Report Back: Housing Stability Services Procurement and Delivery Framework of Services and Unsheltered Homelessness and Encampments Initiative (UHEI)
 
 > Motion made by C. Rahman
 
