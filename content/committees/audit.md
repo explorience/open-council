@@ -2,7 +2,7 @@
 title: "Audit Committee"
 type: committee
 slug: "audit"
-meetingCount: 71
+meetingCount: 72
 prefillQuestions:
   - "What were the key decisions?"
   - "What topics were discussed most?"
@@ -11,6 +11,7 @@ prefillQuestions:
 
 ## Recent Meetings
 
+- [Audit Committee](</months/2026-12/2026-12-09 - Audit Committee>) - Wed Dec 9 2026
 - [4th Meeting of the Audit Committee](</months/2026-10/2026-10-07 4th Meeting of the Audit Committee>) - Wed Oct 7 2026
 - [3rd Meeting of the Audit Committee](</months/2026-06/2026-06-17 3rd Meeting of the Audit Committee>) - Wed Jun 17 2026
 - [2nd Special Meeting of the Audit Committee](</months/2026-05/2026-05-13 2nd Special Meeting of the Audit Committee>) - Wed May 13 2026
@@ -20,8 +21,7 @@ prefillQuestions:
 - [3rd Meeting of the Audit Committee](</months/2025-06/2025-06-18 3rd Meeting of the Audit Committee>) - Wed Jun 18 2025
 - [1st Meeting of the Audit Committee](</months/2025-02/2025-02-12 1st Meeting of the Audit Committee>) - Wed Feb 12 2025
 - [4th Meeting of the Audit Committee](</months/2024-11/2024-11-13 4th Meeting of the Audit Committee>) - Wed Nov 13 2024
-- [3rd Meeting of the Audit Committee](</months/2024-09/2024-09-18 3rd Meeting of the Audit Committee>) - Wed Sep 18 2024
 
 
-[View all 71 meetings →](#)
+[View all 72 meetings →](#)
 
