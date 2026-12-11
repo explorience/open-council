@@ -102,7 +102,7 @@ That Council convenes In Closed Session, from 1:22 PM to 2:01 PM.
 
 ## 5.1&nbsp;&nbsp;&nbsp;14th Meeting held on September 22, 2026
 
-[2026-09-22 Council Report](</2026-09/2026-09-22 14th Meeting of Council>)
+[2026-09-22 Council Report](</2026-09/2026-09-22 - Council>)
 
 > Motion made by P. Van Meerbergen
 
@@ -494,7 +494,7 @@ That the Civic Administration BE DIRECTED to report back to a future meeting of 
 
 ## 8.2&nbsp;&nbsp;&nbsp;14th Report of the Planning and Environment Committee
 
-[2026-09-21 - PEC Report](</2026-09/2026-09-21 - Planning and Environment Committee>)
+[2026-09-21 - PEC Report](</2026-09/2026-09-21 The 14th Meeting of the Planning and Environment Committee>)
 
 > Motion made by S. Lehman
 
@@ -533,7 +533,7 @@ That it BE NOTED that no pecuniary interests were disclosed.
 
 ****
 
-### 8.2.2&nbsp;&nbsp;&nbsp;(2.1) Quarterly Heritage Report - Q3 2026
+### 8.2.2&nbsp;&nbsp;&nbsp;[(2.1)](</2026-09/2026-09-21 The 14th Meeting of the Planning and Environment Committee#21quarterly-heritage-report---q3-2026>) Quarterly Heritage Report - Q3 2026
 
 > Motion made by S. Lehman
 
@@ -543,7 +543,7 @@ That, on the recommendation of the Director, Planning and Development, the staff
 
 ****
 
-### 8.2.3&nbsp;&nbsp;&nbsp;(2.2) 1604 VanDusen Court, Deeming By-law, P-26099 (Relates to Bill No. 348)
+### 8.2.3&nbsp;&nbsp;&nbsp;[(2.2)](</2026-09/2026-09-21 The 14th Meeting of the Planning and Environment Committee#221604-vandusen-court-deeming-by-law-p-26099>) 1604 VanDusen Court, Deeming By-law, P-26099 (Relates to Bill No. 348)
 
 > Motion made by S. Lehman
 
@@ -561,7 +561,7 @@ b)    the City Clerk BE DIRECTED to provide notice of the by-law passing and u
 
 ****
 
-### 8.2.4&nbsp;&nbsp;&nbsp;(2.3) Heritage Property Tax Relief Program
+### 8.2.4&nbsp;&nbsp;&nbsp;[(2.3)](</2026-09/2026-09-21 The 14th Meeting of the Planning and Environment Committee#23heritage-property-tax-relief-program>) Heritage Property Tax Relief Program
 
 > Motion made by S. Lehman
 
@@ -589,7 +589,7 @@ it being noted that the Planning and Environment Committee received the followin
 
 ****
 
-### 8.2.5&nbsp;&nbsp;&nbsp;(2.4) Designation Under Part IV of the Ontario Heritage Act for the Heritage Listed Property at 203 Bathurst Street
+### 8.2.5&nbsp;&nbsp;&nbsp;[(2.4)](</2026-09/2026-09-21 The 14th Meeting of the Planning and Environment Committee#24designation-under-part-iv-of-the-ontario-heritage-act-for-the-heritage-listed-property-at-203-bathurst-street>) Designation Under Part IV of the Ontario Heritage Act for the Heritage Listed Property at 203 Bathurst Street
 
 > Motion made by S. Lehman
 
@@ -609,7 +609,7 @@ it being noted that the delegation request from T. Lundy, City Storage Group, wi
 
 ****
 
-### 8.2.6&nbsp;&nbsp;&nbsp;(2.5) Designation Under Part IV of the Ontario Heritage Act for the Heritage Listed Property at 33 Bromleigh Avenue
+### 8.2.6&nbsp;&nbsp;&nbsp;[(2.5)](</2026-09/2026-09-21 The 14th Meeting of the Planning and Environment Committee#25designation-under-part-iv-of-the-ontario-heritage-act-for-the-heritage-listed-property-at-33-bromleigh-avenue>) Designation Under Part IV of the Ontario Heritage Act for the Heritage Listed Property at 33 Bromleigh Avenue
 
 > Motion made by S. Lehman
 
@@ -619,7 +619,7 @@ That the staff report dated September 21, 2026, related to the Designation Under
 
 ****
 
-### 8.2.8&nbsp;&nbsp;&nbsp;(2.7) Designation Under Part IV of the Ontario Heritage Act for the Heritage Listed Property at 255 Delacourt Road
+### 8.2.8&nbsp;&nbsp;&nbsp;[(2.7)](</2026-09/2026-09-21 The 14th Meeting of the Planning and Environment Committee#27designation-under-part-iv-of-the-ontario-heritage-act-for-the-heritage-listed-property-at-255-delacourt-road>) Designation Under Part IV of the Ontario Heritage Act for the Heritage Listed Property at 255 Delacourt Road
 
 > Motion made by S. Lehman
 
@@ -645,7 +645,7 @@ it being further noted that the delegation request from J. Rosenzweig, with resp
 
 ****
 
-### 8.2.10&nbsp;&nbsp;&nbsp;(2.9) Designation Under Part IV of the Ontario Heritage Act for the Heritage Listed Property at 1057 Waterloo Street
+### 8.2.10&nbsp;&nbsp;&nbsp;[(2.9)](</2026-09/2026-09-21 The 14th Meeting of the Planning and Environment Committee#29designation-under-part-iv-of-the-ontario-heritage-act-for-the-heritage-listed-property-at-1057-waterloo-street>) Designation Under Part IV of the Ontario Heritage Act for the Heritage Listed Property at 1057 Waterloo Street
 
 > Motion made by S. Lehman
 
@@ -665,7 +665,7 @@ it being further noted that the delegation request from I. Wallace, with respect
 
 ****
 
-### 8.2.11&nbsp;&nbsp;&nbsp;(3.1) 9th Report of the Community Advisory Committee on Planning
+### 8.2.11&nbsp;&nbsp;&nbsp;[(3.1)](</2026-09/2026-09-21 The 14th Meeting of the Planning and Environment Committee#31added-9th-report-of-the-community-advisory-committee-on-planning>) 9th Report of the Community Advisory Committee on Planning
 
 > Motion made by S. Lehman
 
@@ -691,7 +691,7 @@ it being noted that the delegation request from J.M. Metrailler, Chair, Communit
 
 ****
 
-### 8.2.7&nbsp;&nbsp;&nbsp;(2.6) Designation Under Part IV of the Ontario Heritage Act for the Heritage Listed Property at 4307 Colonel Talbot Road
+### 8.2.7&nbsp;&nbsp;&nbsp;[(2.6)](</2026-09/2026-09-21 The 14th Meeting of the Planning and Environment Committee#26designation-under-part-iv-of-the-ontario-heritage-act-for-the-heritage-listed-property-at-4307-colonel-talbot-road>) Designation Under Part IV of the Ontario Heritage Act for the Heritage Listed Property at 4307 Colonel Talbot Road
 
 > Motion made by S. Lehman
 
@@ -714,7 +714,7 @@ That notwithstanding the recommendation of the Director, Planning and Developmen
 
 ****
 
-### 8.2.9&nbsp;&nbsp;&nbsp;(2.8) Designation Under Part IV of the Ontario Heritage Act for the Heritage Listed Property at 1875 Richmond Street
+### 8.2.9&nbsp;&nbsp;&nbsp;[(2.8)](</2026-09/2026-09-21 The 14th Meeting of the Planning and Environment Committee#28designation-under-part-iv-of-the-ontario-heritage-act-for-the-heritage-listed-property-at-1875-richmond-street>) Designation Under Part IV of the Ontario Heritage Act for the Heritage Listed Property at 1875 Richmond Street
 
 > Motion made by S. Lehman
 
@@ -1775,7 +1775,7 @@ That, on the recommendation of the Deputy City Manager, Environment & Infrastruc
 
 ## 8.5&nbsp;&nbsp;&nbsp;14th Report of the Community and Protective Services Committee
 
-[2026-09-28 CPSC Report](</2026-09/2026-09-28 14th Meeting of the Community and Protective Services Committee>)
+[2026-09-28 CPSC Report](</2026-09/2026-09-28 - Community and Protective Services Committee>)
 
 > Motion made by C. Rahman
 
@@ -1812,7 +1812,7 @@ That it BE NOTED that no pecuniary interests were disclosed.
 
 ****
 
-### 8.5.2&nbsp;&nbsp;&nbsp;[(2.1)](</2026-09/2026-09-28 14th Meeting of the Community and Protective Services Committee#215th-report-of-the-accessibility-community-advisory-committee>) 5th Report of the Accessibility Community Advisory Committee
+### 8.5.2&nbsp;&nbsp;&nbsp;(2.1) 5th Report of the Accessibility Community Advisory Committee
 
 > Motion made by C. Rahman
 
@@ -1822,7 +1822,7 @@ That the 5th Report of the Accessibility Community Advisory Committee, from the 
 
 ****
 
-### 8.5.3&nbsp;&nbsp;&nbsp;[(2.2)](</2026-09/2026-09-28 14th Meeting of the Community and Protective Services Committee#22lt-2026-314-london-fire-department-limited-tender-award-for-tacel-vehicle-preemption-hardware-licences-and-applied-information-data-services-report>) LT-2026-314: London Fire Department Limited Tender Award for Tacel Vehicle Preemption Hardware, Licences and Applied Information Data Services Report
+### 8.5.3&nbsp;&nbsp;&nbsp;(2.2) LT-2026-314: London Fire Department Limited Tender Award for Tacel Vehicle Preemption Hardware, Licences and Applied Information Data Services Report
 
 > Motion made by C. Rahman
 
@@ -1852,7 +1852,7 @@ e)    the Mayor and the City Clerk BE AUTHORIZED to execute any contracts or d
 
 ****
 
-### 8.5.4&nbsp;&nbsp;&nbsp;[(2.3)](</2026-09/2026-09-28 14th Meeting of the Community and Protective Services Committee#23approval-of-ophi-year-8-funding-and-contribution-agreement>) Approval of OPHI Year 8 Funding and Contribution Agreement (Relates to Bill No. 345)
+### 8.5.4&nbsp;&nbsp;&nbsp;(2.3) Approval of OPHI Year 8 Funding and Contribution Agreement (Relates to Bill No. 345)
 
 > Motion made by C. Rahman
 
@@ -1882,7 +1882,7 @@ iv)    AUTHORIZE the Deputy City Manager, Housing and Community Growth, or the
 
 ****
 
-### 8.5.7&nbsp;&nbsp;&nbsp;[(5.1)](</2026-09/2026-09-28 14th Meeting of the Community and Protective Services Committee#51added-8th-report-of-the-environmental-stewardship-and-action-community-advisory-committee>) 8th Report of the Environmental Stewardship and Action Community Advisory Committee
+### 8.5.7&nbsp;&nbsp;&nbsp;(5.1) 8th Report of the Environmental Stewardship and Action Community Advisory Committee
 
 > Motion made by C. Rahman
 
@@ -1904,7 +1904,7 @@ b)    clauses 1.1, 3.1 to 3.3 and 5.1 BE RECEIVED.
 
 ****
 
-### 8.5.8&nbsp;&nbsp;&nbsp;[(5.2)](</2026-09/2026-09-28 14th Meeting of the Community and Protective Services Committee#52added-tolpuddle-cooperative>) Tolpuddle Cooperative
+### 8.5.8&nbsp;&nbsp;&nbsp;(5.2) Tolpuddle Cooperative
 
 > Motion made by C. Rahman
 
@@ -1914,7 +1914,7 @@ That the communication, as appended to the Added Agenda, from Councillor S. Stev
 
 ****
 
-### 8.5.5&nbsp;&nbsp;&nbsp;[(2.4)](</2026-09/2026-09-28 14th Meeting of the Community and Protective Services Committee#24municipally-funded-rent-supplement-agreement-template>) Municipally-Funded Rent Supplement Agreement Template (Relates to Bill No. 346)
+### 8.5.5&nbsp;&nbsp;&nbsp;(2.4) Municipally-Funded Rent Supplement Agreement Template (Relates to Bill No. 346)
 
 > Motion made by C. Rahman
 
@@ -2001,7 +2001,7 @@ c)    AUTHORIZE the Mayor and the City Clerk to execute the above-noted Munici
 
 ****
 
-### 8.5.6&nbsp;&nbsp;&nbsp;[(2.5)](</2026-09/2026-09-28 14th Meeting of the Community and Protective Services Committee#25report-back-housing-stability-services-procurement-and-delivery-framework-of-services-and-unsheltered-homelessness-and-encampments-initiative-uhei>) Report Back: Housing Stability Services Procurement and Delivery Framework of Services and Unsheltered Homelessness and Encampments Initiative (UHEI)
+### 8.5.6&nbsp;&nbsp;&nbsp;(2.5) Report Back: Housing Stability Services Procurement and Delivery Framework of Services and Unsheltered Homelessness and Encampments Initiative (UHEI)
 
 > Motion made by C. Rahman
 

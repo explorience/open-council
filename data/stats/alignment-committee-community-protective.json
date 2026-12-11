@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-10T12:55:50.356Z",
+  "generatedAt": "2026-12-11T23:52:09.879Z",
   "matrix": {
     "j-morgan": {
       "h-mcalister": 94.11764705882352,
@@ -16,9 +16,10 @@
       "j-morgan": 94.11764705882352,
       "p-cuddy": 96,
       "j-pribil": 92.91338582677166,
-      "s-trosow": 90.625,
-      "e-peloza": 96,
-      "d-ferreira": 96.06299212598425
+      "s-trosow": 90.37037037037037,
+      "c-rahman": 85.71428571428571,
+      "e-peloza": 92.98245614035088,
+      "d-ferreira": 95.52238805970148
     },
     "s-lewis": {
       "s-stevenson": 90.9090909090909,
@@ -59,24 +60,25 @@
     },
     "s-trosow": {
       "j-morgan": 91.17647058823529,
-      "h-mcalister": 90.625,
+      "h-mcalister": 90.37037037037037,
       "s-lewis": 87.5,
       "p-cuddy": 85.96491228070175,
       "j-pribil": 87.5,
-      "c-rahman": 88.63636363636364,
+      "c-rahman": 86.27450980392157,
       "a-hopkins": 94.44444444444444,
-      "e-peloza": 87.3015873015873,
-      "d-ferreira": 94.73684210526315
+      "e-peloza": 87.14285714285714,
+      "d-ferreira": 94.9238578680203
     },
     "c-rahman": {
       "j-morgan": 93.54838709677419,
+      "h-mcalister": 85.71428571428571,
       "s-lewis": 100,
       "s-stevenson": 94.82758620689656,
       "j-pribil": 95.28301886792453,
-      "s-trosow": 88.63636363636364,
+      "s-trosow": 86.27450980392157,
       "a-hopkins": 93.18181818181817,
-      "e-peloza": 100,
-      "d-ferreira": 93.26923076923077
+      "e-peloza": 98.33333333333333,
+      "d-ferreira": 91.8918918918919
     },
     "s-lehman": {},
     "a-hopkins": {
@@ -92,27 +94,27 @@
     "s-franke": {},
     "e-peloza": {
       "j-morgan": 95.45454545454545,
-      "h-mcalister": 96,
+      "h-mcalister": 92.98245614035088,
       "s-lewis": 98.0392156862745,
       "s-stevenson": 96,
       "j-pribil": 94.3089430894309,
-      "s-trosow": 87.3015873015873,
-      "c-rahman": 100,
+      "s-trosow": 87.14285714285714,
+      "c-rahman": 98.33333333333333,
       "a-hopkins": 88.88888888888889,
-      "d-ferreira": 90.32258064516128,
+      "d-ferreira": 90.07633587786259,
       "s-hillier": 98.78048780487805
     },
     "d-ferreira": {
       "j-morgan": 88.46153846153845,
-      "h-mcalister": 96.06299212598425,
+      "h-mcalister": 95.52238805970148,
       "s-lewis": 84.21052631578947,
       "p-cuddy": 90.56603773584906,
       "s-stevenson": 89.83050847457628,
       "j-pribil": 92.1875,
-      "s-trosow": 94.73684210526315,
-      "c-rahman": 93.26923076923077,
+      "s-trosow": 94.9238578680203,
+      "c-rahman": 91.8918918918919,
       "a-hopkins": 96.15384615384616,
-      "e-peloza": 90.32258064516128
+      "e-peloza": 90.07633587786259
     },
     "s-hillier": {
       "s-lewis": 99.57983193277312,
@@ -170,6 +172,6 @@
     }
   ],
   "type": "committee",
-  "motionCount": 1356,
+  "motionCount": 1363,
   "committeeName": "Community and Protective Services Committee"
 }

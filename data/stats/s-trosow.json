@@ -2,11 +2,11 @@
   "councillor": "Sam Trosow",
   "slug": "s-trosow",
   "attendance": {
-    "totalMeetings": 248,
-    "present": 239,
+    "totalMeetings": 251,
+    "present": 242,
     "absent": 9,
     "remote": 0,
-    "attendanceRate": 96.37096774193549,
+    "attendanceRate": 96.41434262948208,
     "trend": [
       {
         "period": "2022",
@@ -35,63 +35,63 @@
       {
         "period": "2026",
         "attendanceRate": 100,
-        "meetingsAttended": 33,
-        "meetingsTotal": 33
+        "meetingsAttended": 36,
+        "meetingsTotal": 36
       }
     ],
     "trendDirection": "stable"
   },
   "voting": {
-    "totalVotes": 4159,
-    "yeas": 3032,
-    "nays": 672,
-    "absent": 260,
-    "participationRate": 89.05987016109643,
-    "yeaRate": 81.8574514038877,
-    "contestedDissentRate": 45.80934101087652,
-    "contestedVotes": 1563,
-    "substantiveVotes": 3118,
-    "substantiveYeas": 2084,
-    "substantiveNays": 672,
-    "substantiveParticipationRate": 88.38999358563181,
-    "substantiveYeaRate": 75.61683599419449
+    "totalVotes": 4203,
+    "yeas": 3068,
+    "nays": 676,
+    "absent": 263,
+    "participationRate": 89.07922912205566,
+    "yeaRate": 81.94444444444444,
+    "contestedDissentRate": 45.621827411167516,
+    "contestedVotes": 1576,
+    "substantiveVotes": 3148,
+    "substantiveYeas": 2109,
+    "substantiveNays": 676,
+    "substantiveParticipationRate": 88.46886912325286,
+    "substantiveYeaRate": 75.72710951526032
   },
   "budgetVoting": {
-    "totalBudgetVotes": 466,
-    "budgetYeas": 362,
+    "totalBudgetVotes": 467,
+    "budgetYeas": 363,
     "budgetNays": 94,
     "budgetAbsent": 10
   },
   "topAlignments": [
     {
       "councillor": "Anna Hopkins",
-      "sharedVotes": 1657,
-      "agreedVotes": 1535,
-      "alignmentRate": 92.63729631864815
+      "sharedVotes": 1673,
+      "agreedVotes": 1548,
+      "alignmentRate": 92.52839210998206
     },
     {
       "councillor": "David Ferreira",
-      "sharedVotes": 1838,
-      "agreedVotes": 1690,
-      "alignmentRate": 91.94776931447225
+      "sharedVotes": 1861,
+      "agreedVotes": 1710,
+      "alignmentRate": 91.88608275120903
     },
     {
       "councillor": "Skylar Franke",
-      "sharedVotes": 1575,
-      "agreedVotes": 1418,
-      "alignmentRate": 90.03174603174602
+      "sharedVotes": 1591,
+      "agreedVotes": 1431,
+      "alignmentRate": 89.94343180389693
     },
     {
       "councillor": "Hadleigh McAlister",
-      "sharedVotes": 1760,
-      "agreedVotes": 1572,
-      "alignmentRate": 89.31818181818181
+      "sharedVotes": 1783,
+      "agreedVotes": 1591,
+      "alignmentRate": 89.23163208076275
     },
     {
       "councillor": "Corrine Rahman",
-      "sharedVotes": 1683,
-      "agreedVotes": 1458,
-      "alignmentRate": 86.63101604278076
+      "sharedVotes": 1706,
+      "agreedVotes": 1476,
+      "alignmentRate": 86.51817116060961
     }
   ],
   "bottomAlignments": [
@@ -103,9 +103,9 @@
     },
     {
       "councillor": "Paul Van Meerbergen",
-      "sharedVotes": 1496,
-      "agreedVotes": 1174,
-      "alignmentRate": 78.47593582887701
+      "sharedVotes": 1512,
+      "agreedVotes": 1186,
+      "alignmentRate": 78.43915343915344
     },
     {
       "councillor": "Steve Hillier",
@@ -121,12 +121,39 @@
     },
     {
       "councillor": "Shawn Lewis",
-      "sharedVotes": 1642,
-      "agreedVotes": 1358,
-      "alignmentRate": 82.70401948842874
+      "sharedVotes": 1658,
+      "agreedVotes": 1371,
+      "alignmentRate": 82.68998793727383
     }
   ],
   "notableDissents": [
+    {
+      "date": "2026-11-24",
+      "meetingTitle": "2nd Meeting of Council",
+      "itemTitle": "(4.1) Consideration of Chair and Vice Chair Appointments",
+      "motionText": "That the following appointments BE ENDORSED as Chairs of the Standing Committees for the term ending November 30, 2027: i) Councillor S. Lewis - Infrastructure and Corporate Services Committee;\n\nii) C...",
+      "vote": "nay",
+      "result": "Motion Passed (13 to 2)",
+      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=4501dbf4-9460-4b5d-8707-12f6e3e5edef&Agenda=PostMinutes&lang=English"
+    },
+    {
+      "date": "2026-11-24",
+      "meetingTitle": "2nd Meeting of Council",
+      "itemTitle": "(4.10) Consideration of Appointments to the London & Middlesex Community Housing",
+      "motionText": "That the following BE APPOINTED to the London & Middlesex Community Housing for the term ending November 14, 2030: Councillor S. Lewis\n\nCouncillor C. Rahman",
+      "vote": "nay",
+      "result": "Motion Passed (14 to 1)",
+      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=4501dbf4-9460-4b5d-8707-12f6e3e5edef&Agenda=PostMinutes&lang=English"
+    },
+    {
+      "date": "2026-11-24",
+      "meetingTitle": "2nd Meeting of Council",
+      "itemTitle": "(4.12) Consideration of Appointments to the London Police Services Board",
+      "motionText": "That the following BE APPOINTED to the London Police Services Board for the term ending November 14, 2030: Mayor J. Morgan\n\nCouncillor S. Lewis\n\nCouncillor C. Rahman",
+      "vote": "nay",
+      "result": "Motion Passed (13 to 2)",
+      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=4501dbf4-9460-4b5d-8707-12f6e3e5edef&Agenda=PostMinutes&lang=English"
+    },
     {
       "date": "2026-11-18",
       "meetingTitle": "1st Meeting of the Strategic Priorities and Policy Committee",
@@ -189,56 +216,29 @@
       "vote": "yea",
       "result": "Motion Failed (2 to 13)",
       "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=bad379f2-e4e6-4fd2-940d-197c45f74d87&Agenda=PostMinutes&lang=English"
-    },
-    {
-      "date": "2026-10-14",
-      "meetingTitle": "15th Meeting of Council",
-      "itemTitle": "(3.2) 3680 and 3700 Colonel Talbot Road (Sunset Creek) - OZ-26096",
-      "motionText": "That the application dated September 29, 2026, from York Developments related to the property at 3680 and 3700 Colonel Talbot Road, 3645 Bostwick Road and 6985, 6595 and 6555 Royal Magnolia Avenue BE ...",
-      "vote": "nay",
-      "result": "Motion Passed (12 to 2)",
-      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=bad379f2-e4e6-4fd2-940d-197c45f74d87&Agenda=PostMinutes&lang=English"
-    },
-    {
-      "date": "2026-10-14",
-      "meetingTitle": "15th Meeting of Council",
-      "itemTitle": "(3.4) 954 Gainsborough Road - Z-26089",
-      "motionText": "That the application dated September 29, 2026, from Royal Premier Homes, care of Zelinka Priamo Ltd. related to the property located at 954 Gainsborough Road BE REFERRED to December 1, 2026, meeting o...",
-      "vote": "nay",
-      "result": "Motion Passed (8 to 6)",
-      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=bad379f2-e4e6-4fd2-940d-197c45f74d87&Agenda=PostMinutes&lang=English"
-    },
-    {
-      "date": "2026-10-14",
-      "meetingTitle": "15th Meeting of Council",
-      "itemTitle": "By-laws",
-      "motionText": "That Introduction and First Reading of Bill No. 352, BE APPROVED.",
-      "vote": "nay",
-      "result": "Motion Passed (10 to 3)",
-      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=bad379f2-e4e6-4fd2-940d-197c45f74d87&Agenda=PostMinutes&lang=English"
     }
   ],
   "committeeActivity": [
     {
       "committee": "Council",
-      "totalVotes": 2229,
-      "yeas": 1599,
-      "nays": 443,
-      "participationRate": 91.61058770749216
+      "totalVotes": 2246,
+      "yeas": 1612,
+      "nays": 446,
+      "participationRate": 91.62956366874442
     },
     {
       "committee": "Strategic Priorities and Policy Committee",
-      "totalVotes": 1076,
-      "yeas": 723,
+      "totalVotes": 1087,
+      "yeas": 731,
       "nays": 134,
-      "participationRate": 79.64684014869889
+      "participationRate": 79.57681692732291
     },
     {
       "committee": "Community and Protective Services Committee",
-      "totalVotes": 387,
-      "yeas": 340,
-      "nays": 37,
-      "participationRate": 97.41602067183463
+      "totalVotes": 403,
+      "yeas": 355,
+      "nays": 38,
+      "participationRate": 97.51861042183623
     },
     {
       "committee": "Budget Committee",

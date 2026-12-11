@@ -2,11 +2,11 @@
   "councillor": "Steve Lehman",
   "slug": "s-lehman",
   "attendance": {
-    "totalMeetings": 430,
-    "present": 415,
+    "totalMeetings": 433,
+    "present": 418,
     "absent": 15,
     "remote": 3,
-    "attendanceRate": 96.51162790697676,
+    "attendanceRate": 96.53579676674366,
     "trend": [
       {
         "period": "2018",
@@ -58,40 +58,40 @@
       },
       {
         "period": "2026",
-        "attendanceRate": 97.05882352941177,
-        "meetingsAttended": 33,
-        "meetingsTotal": 34
+        "attendanceRate": 97.2972972972973,
+        "meetingsAttended": 36,
+        "meetingsTotal": 37
       }
     ],
     "trendDirection": "stable"
   },
   "voting": {
-    "totalVotes": 9257,
-    "yeas": 7932,
-    "nays": 493,
-    "absent": 325,
-    "participationRate": 91.01220697850275,
-    "yeaRate": 94.14836795252226,
-    "contestedDissentRate": 12.16378964271377,
-    "contestedVotes": 2491,
-    "substantiveVotes": 5618,
-    "substantiveYeas": 4469,
-    "substantiveNays": 493,
-    "substantiveParticipationRate": 88.32324670701317,
-    "substantiveYeaRate": 90.06449012494961
+    "totalVotes": 9297,
+    "yeas": 7969,
+    "nays": 494,
+    "absent": 326,
+    "participationRate": 91.02936431106808,
+    "yeaRate": 94.16282642089094,
+    "contestedDissentRate": 12.185377546943668,
+    "contestedVotes": 2503,
+    "substantiveVotes": 5644,
+    "substantiveYeas": 4492,
+    "substantiveNays": 494,
+    "substantiveParticipationRate": 88.34160170092133,
+    "substantiveYeaRate": 90.09225832330526
   },
   "budgetVoting": {
-    "totalBudgetVotes": 860,
-    "budgetYeas": 707,
+    "totalBudgetVotes": 861,
+    "budgetYeas": 708,
     "budgetNays": 124,
     "budgetAbsent": 17
   },
   "topAlignments": [
     {
       "councillor": "Shawn Lewis",
-      "sharedVotes": 4189,
-      "agreedVotes": 4058,
-      "alignmentRate": 96.87276199570303
+      "sharedVotes": 4215,
+      "agreedVotes": 4082,
+      "alignmentRate": 96.84460260972716
     },
     {
       "councillor": "Peter Cuddy",
@@ -101,9 +101,9 @@
     },
     {
       "councillor": "Josh Morgan",
-      "sharedVotes": 3230,
-      "agreedVotes": 3112,
-      "alignmentRate": 96.3467492260062
+      "sharedVotes": 3251,
+      "agreedVotes": 3133,
+      "alignmentRate": 96.37034758535835
     },
     {
       "councillor": "Steve Hillier",
@@ -121,9 +121,9 @@
   "bottomAlignments": [
     {
       "councillor": "Sam Trosow",
-      "sharedVotes": 1538,
-      "agreedVotes": 1282,
-      "alignmentRate": 83.35500650195058
+      "sharedVotes": 1554,
+      "agreedVotes": 1295,
+      "alignmentRate": 83.33333333333334
     },
     {
       "councillor": "Susan Stevenson",
@@ -133,24 +133,42 @@
     },
     {
       "councillor": "David Ferreira",
-      "sharedVotes": 1590,
-      "agreedVotes": 1408,
-      "alignmentRate": 88.55345911949686
+      "sharedVotes": 1609,
+      "agreedVotes": 1427,
+      "alignmentRate": 88.6886264760721
     },
     {
       "councillor": "Skylar Franke",
-      "sharedVotes": 1880,
-      "agreedVotes": 1718,
-      "alignmentRate": 91.38297872340425
+      "sharedVotes": 1899,
+      "agreedVotes": 1737,
+      "alignmentRate": 91.4691943127962
     },
     {
       "councillor": "Anna Hopkins",
-      "sharedVotes": 3632,
-      "agreedVotes": 3331,
-      "alignmentRate": 91.71255506607929
+      "sharedVotes": 3651,
+      "agreedVotes": 3350,
+      "alignmentRate": 91.75568337441796
     }
   ],
   "notableDissents": [
+    {
+      "date": "2026-12-07",
+      "meetingTitle": "1st Meeting of the Infrastructure and Corporate Services Committee",
+      "itemTitle": "Contract Award: RFP 2026–203 EnviroDepot Operation and Management Program",
+      "motionText": "it being noted that the Infrastructure and Corporate Services Committee received a communication from K. Krose, President, SWON Public Affairs, London, Ontario with respect to this matter.",
+      "vote": "yea",
+      "result": "Motion Failed (2 to 3)",
+      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=a52852d4-3db1-4a97-86c6-f6484e7a5c17&Agenda=PostMinutes&lang=English"
+    },
+    {
+      "date": "2026-11-24",
+      "meetingTitle": "2nd Meeting of Council",
+      "itemTitle": "(4.36) Consideration of Appointments to the London Public Library Board",
+      "motionText": "That appointment to the London Public Library Board be determined by run off ballot between Wonder Afua Hiadzi and Ethan Hickey BE APPROVED.",
+      "vote": "nay",
+      "result": "Motion Passed (13 to 2)",
+      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=4501dbf4-9460-4b5d-8707-12f6e3e5edef&Agenda=PostMinutes&lang=English"
+    },
     {
       "date": "2026-10-14",
       "meetingTitle": "15th Meeting of Council",
@@ -222,33 +240,15 @@
       "vote": "yea",
       "result": "Motion Failed (2 to 3)",
       "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=ff301408-3802-4bf4-80b0-8796af8fd0fd&Agenda=PostMinutes&lang=English"
-    },
-    {
-      "date": "2026-06-02",
-      "meetingTitle": "9th Meeting of Council",
-      "itemTitle": "(3.3) 1103 & 1111 Westdel Bourne - OZ-25072",
-      "motionText": "That the application of Westdell Development Corporation (c/o MHBC Planning, Urban Design & Landscape Architecture) relating to the property located at 1103 & 1111 Westdel Bourne BE REFERRED to a futu...",
-      "vote": "yea",
-      "result": "Motion Failed (7 to 7)",
-      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=7241e2a5-5faa-4da2-87e3-5aa7366fda9f&Agenda=PostMinutes&lang=English"
-    },
-    {
-      "date": "2026-05-05",
-      "meetingTitle": "The 7th Meeting of the Planning and Environment Committee",
-      "itemTitle": "945 Bluegrass Drive - OZ-26019",
-      "motionText": "That, on the recommendation of the Director, Planning and Development, the following actions be taken with respect to the application of Bluegrass Long Term Care Centre – Division of “Meadow Park” (Lo...",
-      "vote": "nay",
-      "result": "Motion Passed (3 to 2)",
-      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=9e867ca5-1f00-4f56-a35c-30252605ddb9&Agenda=PostMinutes&lang=English"
     }
   ],
   "committeeActivity": [
     {
       "committee": "Council",
-      "totalVotes": 4349,
-      "yeas": 3927,
-      "nays": 265,
-      "participationRate": 96.38997470682915
+      "totalVotes": 4366,
+      "yeas": 3942,
+      "nays": 266,
+      "participationRate": 96.38112688960146
     },
     {
       "committee": "Planning and Environment Committee",
@@ -259,10 +259,10 @@
     },
     {
       "committee": "Strategic Priorities and Policy Committee",
-      "totalVotes": 2205,
-      "yeas": 1540,
+      "totalVotes": 2216,
+      "yeas": 1551,
       "nays": 124,
-      "participationRate": 75.46485260770976
+      "participationRate": 75.58664259927798
     },
     {
       "committee": "Civic Works Committee",
@@ -277,6 +277,13 @@
       "yeas": 130,
       "nays": 58,
       "participationRate": 99.47089947089947
+    },
+    {
+      "committee": "Infrastructure and Corporate Services Committee",
+      "totalVotes": 12,
+      "yeas": 11,
+      "nays": 0,
+      "participationRate": 91.66666666666666
     }
   ]
 }
