@@ -11,7 +11,7 @@ prefillQuestions:
 
 ## Recent Meetings
 
-- [Community and Protective Services Committee](</months/2026-11/2026-11-30 - Community and Protective Services Committee>) - Mon Nov 30 2026
+- [1st Meeting of the Community and Protective Services Committee](</months/2026-11/2026-11-30 1st Meeting of the Community and Protective Services Committee>) - Mon Nov 30 2026
 - [14th Meeting of the Community and Protective Services Committee](</months/2026-09/2026-09-28 14th Meeting of the Community and Protective Services Committee>) - Mon Sep 28 2026
 - [13th Meeting of the Community and Protective Services Committee](</months/2026-09/2026-09-08 13th Meeting of the Community and Protective Services Committee>) - Tue Sep 8 2026
 - [12th Meeting of the Community and Protective Services Committee](</months/2026-08/2026-08-10 12th Meeting of the Community and Protective Services Committee>) - Mon Aug 10 2026

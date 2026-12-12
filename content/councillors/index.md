@@ -9,20 +9,20 @@ Browse London City Council members by their meeting attendance and voting record
 
 ## Current Council (2022-2026)
 
-- [Josh Morgan](/councillors/current/j-morgan) - 693 meetings
-- [Anna Hopkins](/councillors/current/a-hopkins) - 674 meetings
-- [Shawn Lewis](/councillors/current/s-lewis) - 539 meetings
-- [Paul Van Meerbergen](/councillors/current/p-van-meerbergen) - 536 meetings
-- [Elizabeth Peloza](/councillors/current/e-peloza) - 495 meetings
+- [Josh Morgan](/councillors/current/j-morgan) - 696 meetings
+- [Anna Hopkins](/councillors/current/a-hopkins) - 677 meetings
+- [Shawn Lewis](/councillors/current/s-lewis) - 544 meetings
+- [Paul Van Meerbergen](/councillors/current/p-van-meerbergen) - 539 meetings
+- [Elizabeth Peloza](/councillors/current/e-peloza) - 498 meetings
 - [Steve Hillier](/councillors/current/s-hillier) - 491 meetings
-- [Steve Lehman](/councillors/current/s-lehman) - 423 meetings
-- [Corrine Rahman](/councillors/current/c-rahman) - 279 meetings
+- [Steve Lehman](/councillors/current/s-lehman) - 426 meetings
+- [Corrine Rahman](/councillors/current/c-rahman) - 282 meetings
 - [Jerry Pribil](/councillors/current/j-pribil) - 252 meetings
-- [David Ferreira](/councillors/current/d-ferreira) - 247 meetings
-- [Sam Trosow](/councillors/current/s-trosow) - 246 meetings
+- [David Ferreira](/councillors/current/d-ferreira) - 250 meetings
+- [Sam Trosow](/councillors/current/s-trosow) - 249 meetings
+- [Hadleigh McAlister](/councillors/current/h-mcalister) - 246 meetings
 - [Peter Cuddy](/councillors/current/p-cuddy) - 244 meetings
-- [Hadleigh McAlister](/councillors/current/h-mcalister) - 243 meetings
-- [Skylar Franke](/councillors/current/s-franke) - 233 meetings
+- [Skylar Franke](/councillors/current/s-franke) - 237 meetings
 - [Susan Stevenson](/councillors/current/s-stevenson) - 228 meetings
 
 ## Former Councillors

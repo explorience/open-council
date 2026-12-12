@@ -11,7 +11,7 @@ prefillQuestions:
 
 ## Recent Meetings
 
-- [Council](</months/2026-11/2026-11-24 - Council>) - Tue Nov 24 2026
+- [2nd Meeting of Council](</months/2026-11/2026-11-24 2nd Meeting of Council>) - Tue Nov 24 2026
 - [1st Meeting of Council - Inaugural](</months/2026-11/2026-11-17 1st Meeting of Council - Inaugural>) - Tue Nov 17 2026
 - [15th Meeting of Council](</months/2026-10/2026-10-14 15th Meeting of Council>) - Wed Oct 14 2026
 - [14th Meeting of Council](</months/2026-09/2026-09-22 14th Meeting of Council>) - Tue Sep 22 2026

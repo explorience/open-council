@@ -11,7 +11,7 @@ prefillQuestions:
 
 ## Recent Meetings
 
-- [Planning and Environment Committee](</months/2026-12/2026-12-01 - Planning and Environment Committee>) - Tue Dec 1 2026
+- [The 1st Meeting of the Planning and Environment Committee](</months/2026-12/2026-12-01 The 1st Meeting of the Planning and Environment Committee>) - Tue Dec 1 2026
 - [The 15th Meeting of the Planning and Environment Committee](</months/2026-09/2026-09-29 The 15th Meeting of the Planning and Environment Committee>) - Tue Sep 29 2026
 - [The 14th Meeting of the Planning and Environment Committee](</months/2026-09/2026-09-21 The 14th Meeting of the Planning and Environment Committee>) - Mon Sep 21 2026
 - [The 13th Meeting of the Planning and Environment Committee](</months/2026-09/2026-09-09 The 13th Meeting of the Planning and Environment Committee>) - Wed Sep 9 2026

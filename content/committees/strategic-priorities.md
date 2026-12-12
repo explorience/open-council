@@ -11,7 +11,7 @@ prefillQuestions:
 
 ## Recent Meetings
 
-- [Strategic Priorities and Policy Committee](</months/2026-12/2026-12-08 - Strategic Priorities and Policy Committee>) - Tue Dec 8 2026
+- [2nd Meeting of the Strategic Priorities and Policy Committee](</months/2026-12/2026-12-08 2nd Meeting of the Strategic Priorities and Policy Committee>) - Tue Dec 8 2026
 - [1st Meeting of the Strategic Priorities and Policy Committee](</months/2026-11/2026-11-18 1st Meeting of the Strategic Priorities and Policy Committee>) - Wed Nov 18 2026
 - [9th Meeting of the Strategic Priorities and Policy Committee](</months/2026-10/2026-10-06 9th Meeting of the Strategic Priorities and Policy Committee>) - Tue Oct 6 2026
 - [8th Meeting of the Strategic Priorities and Policy Committee](</months/2026-06/2026-06-16 8th Meeting of the Strategic Priorities and Policy Committee>) - Tue Jun 16 2026
