@@ -3911,7 +3911,6 @@ Moved by Councillor Hough and seconded by Coun cillor Frank. We can do that by h
 All right. We're adjourned.
 
 </details>
-<<<<<<< HEAD
 
 ---
 

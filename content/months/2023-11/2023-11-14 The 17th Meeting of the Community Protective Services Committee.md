@@ -632,8 +632,6 @@ Seconded by Councillor Ramen. A hand vote of all in favor of adjournment. The cl
 Thank you.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -669,9 +667,6 @@ Unanimous (5-0)
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

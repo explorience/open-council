@@ -2133,8 +2133,6 @@ Opposed in the vote, motion carries 13 to one. Okay, that brings us to adjournme
 All those in favor of adjournment today? No, no motion carries. We are adjourned. Happy birthday, Skylar.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -2363,9 +2361,6 @@ Unanimous (14-0)
 **Absent (1):** [Sam Trosow](/councillors/current/s-trosow)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

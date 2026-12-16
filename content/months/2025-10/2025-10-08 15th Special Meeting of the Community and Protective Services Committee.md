@@ -829,8 +829,6 @@ The motion carries six to zero. Okay, that is it for items for direction. Next i
 Next is a German looking for a motion to adjourn moved by Council McAllister, seconded by Councillor Cudi all by hand in favor. All opposed. That motion carries.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -863,9 +861,6 @@ Next is a German looking for a motion to adjourn moved by Council McAllister, se
 **✅ Motion Passed (6 to 0)**
 
 Unanimous (6-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

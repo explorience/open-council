@@ -275,8 +275,6 @@ I can do a hand vote on that. All those in favor, by show of hands. And that mot
 See you at council next week.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -312,9 +310,6 @@ Unanimous (3-0)
 **✅ Motion Passed (4 to 0)**
 
 Unanimous (4-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

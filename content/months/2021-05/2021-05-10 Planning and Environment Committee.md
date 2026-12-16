@@ -1479,8 +1479,6 @@ Thanks very much. Great work tonight, committee. Appreciated the debate. See you
 Thanks, Mr. Chair.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1574,9 +1572,6 @@ Unanimous (5-0)
 **✅ Motion Passed (6 to 0)**
 
 Unanimous (6-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

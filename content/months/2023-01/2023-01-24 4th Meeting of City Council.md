@@ -2056,8 +2056,6 @@ All that remains is an item to move for adjournment. I'd look for a mover, Counc
 No, motion carries. We are adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -2173,9 +2171,6 @@ Unanimous (15-0)
 **✅ Motion Passed (15 to 0)**
 
 Unanimous (15-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

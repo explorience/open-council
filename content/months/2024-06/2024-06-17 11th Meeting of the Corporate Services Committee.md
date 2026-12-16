@@ -438,8 +438,6 @@ We made progress on matters that were discussed. Okay, thank you, we're on our l
 Any opposed? Motion carries. Thank you, everyone. Have a good afternoon.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -475,9 +473,6 @@ Unanimous (6-0)
 **✅ Motion Passed (6 to 0)**
 
 Unanimous (6-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

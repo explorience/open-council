@@ -1,7 +1,7 @@
 {
   "note": "Per-motion evidence anchors emitted into the Votes section of each meeting page. Key: motion-<normalized itemNumber>-<rollCallOrdinal>. Append-only: see writeAnchorManifest in scripts/add-votes-to-pages.ts.",
-  "totalAnchors": 16817,
-  "meetings": 1387,
+  "totalAnchors": 16875,
+  "meetings": 1392,
   "anchors": [
     {
       "meetingSlug": "months/2011-08/2011-08-29 MINUTES FOURTEENTH MEETING",
@@ -134538,6 +134538,470 @@
       "itemNumber": "6.1",
       "rollCallOrdinal": 1,
       "result": "Motion Passed (15 to 0)"
+    },
+    {
+      "meetingSlug": "months/2026-11/2026-11-24 2nd Meeting of Council",
+      "anchorId": "motion-8-1-0",
+      "motionId": "8882fadf6a02",
+      "itemNumber": "8.1",
+      "rollCallOrdinal": 0,
+      "result": "Motion Passed (15 to 0)"
+    },
+    {
+      "meetingSlug": "months/2026-11/2026-11-24 2nd Meeting of Council",
+      "anchorId": "motion-8-1-13-1",
+      "motionId": "ff83e6ba4123",
+      "itemNumber": "8.1.13",
+      "rollCallOrdinal": 1,
+      "result": "Motion Passed (15 to 0)"
+    },
+    {
+      "meetingSlug": "months/2026-11/2026-11-24 2nd Meeting of Council",
+      "anchorId": "motion-8-1-13-2",
+      "motionId": "826e844c69c7",
+      "itemNumber": "8.1.13",
+      "rollCallOrdinal": 2,
+      "result": "Motion Passed (15 to 0)"
+    },
+    {
+      "meetingSlug": "months/2026-11/2026-11-24 2nd Meeting of Council",
+      "anchorId": "motion-8-1-16-0",
+      "motionId": "62c3a08fcbe9",
+      "itemNumber": "8.1.16",
+      "rollCallOrdinal": 0,
+      "result": "Motion Passed (14 to 1)"
+    },
+    {
+      "meetingSlug": "months/2026-11/2026-11-24 2nd Meeting of Council",
+      "anchorId": "motion-8-1-18-0",
+      "motionId": "d667aa6eba9d",
+      "itemNumber": "8.1.18",
+      "rollCallOrdinal": 0,
+      "result": "Motion Passed (13 to 2)"
+    },
+    {
+      "meetingSlug": "months/2026-11/2026-11-24 2nd Meeting of Council",
+      "anchorId": "motion-8-1-37-1",
+      "motionId": "e5e3b03432c8",
+      "itemNumber": "8.1.37",
+      "rollCallOrdinal": 1,
+      "result": "Motion Passed (14 to 1)"
+    },
+    {
+      "meetingSlug": "months/2026-11/2026-11-24 2nd Meeting of Council",
+      "anchorId": "motion-8-1-37-2",
+      "motionId": "de8fdfcf9893",
+      "itemNumber": "8.1.37",
+      "rollCallOrdinal": 2,
+      "result": "Motion Passed (15 to 0)"
+    },
+    {
+      "meetingSlug": "months/2026-11/2026-11-24 2nd Meeting of Council",
+      "anchorId": "motion-8-1-37-3",
+      "motionId": "02dd937bf255",
+      "itemNumber": "8.1.37",
+      "rollCallOrdinal": 3,
+      "result": "Motion Passed (13 to 2)"
+    },
+    {
+      "meetingSlug": "months/2026-11/2026-11-24 2nd Meeting of Council",
+      "anchorId": "motion-8-1-37-4",
+      "motionId": "634951626ed2",
+      "itemNumber": "8.1.37",
+      "rollCallOrdinal": 4,
+      "result": "Majority Winner: Ethan Hickey"
+    },
+    {
+      "meetingSlug": "months/2026-11/2026-11-24 2nd Meeting of Council",
+      "anchorId": "motion-8-1-37-5",
+      "motionId": "d499fe4d8b56",
+      "itemNumber": "8.1.37",
+      "rollCallOrdinal": 5,
+      "result": "Motion Passed (15 to 0)"
+    },
+    {
+      "meetingSlug": "months/2026-11/2026-11-24 2nd Meeting of Council",
+      "anchorId": "motion-8-1-7-0",
+      "motionId": "f2171473e9f6",
+      "itemNumber": "8.1.7",
+      "rollCallOrdinal": 0,
+      "result": "Motion Passed (13 to 2)"
+    },
+    {
+      "meetingSlug": "months/2026-11/2026-11-24 2nd Meeting of Council",
+      "anchorId": "motion-8-2-0",
+      "motionId": "7bd6ef0ea370",
+      "itemNumber": "8.2",
+      "rollCallOrdinal": 0,
+      "result": "Motion Passed (15 to 0)"
+    },
+    {
+      "meetingSlug": "months/2026-11/2026-11-30 1st Meeting of the Community and Protective Services Committee",
+      "anchorId": "motion-1-2-0",
+      "motionId": "9d57701ab2b5",
+      "itemNumber": "1.2",
+      "rollCallOrdinal": 0,
+      "result": "Motion Passed (5 to 0)"
+    },
+    {
+      "meetingSlug": "months/2026-11/2026-11-30 1st Meeting of the Community and Protective Services Committee",
+      "anchorId": "motion-1-2-1",
+      "motionId": "c98097c7bc2b",
+      "itemNumber": "1.2",
+      "rollCallOrdinal": 1,
+      "result": "Motion Passed (5 to 0)"
+    },
+    {
+      "meetingSlug": "months/2026-11/2026-11-30 1st Meeting of the Community and Protective Services Committee",
+      "anchorId": "motion-2-0",
+      "motionId": "788bfad6f396",
+      "itemNumber": "2",
+      "rollCallOrdinal": 0,
+      "result": "Motion Passed (5 to 0)"
+    },
+    {
+      "meetingSlug": "months/2026-11/2026-11-30 1st Meeting of the Community and Protective Services Committee",
+      "anchorId": "motion-2-5-1",
+      "motionId": "9f1583ca6a52",
+      "itemNumber": "2.5",
+      "rollCallOrdinal": 1,
+      "result": "Motion Passed (5 to 0)"
+    },
+    {
+      "meetingSlug": "months/2026-11/2026-11-30 1st Meeting of the Community and Protective Services Committee",
+      "anchorId": "motion-2-5-2",
+      "motionId": "295000458cbe",
+      "itemNumber": "2.5",
+      "rollCallOrdinal": 2,
+      "result": "Motion Passed (5 to 0)"
+    },
+    {
+      "meetingSlug": "months/2026-11/2026-11-30 1st Meeting of the Community and Protective Services Committee",
+      "anchorId": "motion-2-6-0",
+      "motionId": "057cf9e8bb0c",
+      "itemNumber": "2.6",
+      "rollCallOrdinal": 0,
+      "result": "Motion Passed (3 to 2)"
+    },
+    {
+      "meetingSlug": "months/2026-11/2026-11-30 1st Meeting of the Community and Protective Services Committee",
+      "anchorId": "motion-3-2-1",
+      "motionId": "f76f7b047100",
+      "itemNumber": "3.2",
+      "rollCallOrdinal": 1,
+      "result": "Motion Passed (5 to 0)"
+    },
+    {
+      "meetingSlug": "months/2026-11/2026-11-30 1st Meeting of the Community and Protective Services Committee",
+      "anchorId": "motion-3-2-3",
+      "motionId": "0d007e553b24",
+      "itemNumber": "3.2",
+      "rollCallOrdinal": 3,
+      "result": "Motion Failed (2 to 3)"
+    },
+    {
+      "meetingSlug": "months/2026-11/2026-11-30 1st Meeting of the Community and Protective Services Committee",
+      "anchorId": "motion-3-2-4",
+      "motionId": "a7442243fd8c",
+      "itemNumber": "3.2",
+      "rollCallOrdinal": 4,
+      "result": "Motion Passed (5 to 0)"
+    },
+    {
+      "meetingSlug": "months/2026-11/2026-11-30 1st Meeting of the Community and Protective Services Committee",
+      "anchorId": "motion-3-2-5",
+      "motionId": "e6324b291d6d",
+      "itemNumber": "3.2",
+      "rollCallOrdinal": 5,
+      "result": "Motion Passed (4 to 1)"
+    },
+    {
+      "meetingSlug": "months/2026-11/2026-11-30 1st Meeting of the Community and Protective Services Committee",
+      "anchorId": "motion-3-2-6",
+      "motionId": "594746367ef6",
+      "itemNumber": "3.2",
+      "rollCallOrdinal": 6,
+      "result": "Motion Passed (5 to 0)"
+    },
+    {
+      "meetingSlug": "months/2026-11/2026-11-30 1st Meeting of the Community and Protective Services Committee",
+      "anchorId": "motion-3-2-7",
+      "motionId": "3664c3860af2",
+      "itemNumber": "3.2",
+      "rollCallOrdinal": 7,
+      "result": "Motion Passed (3 to 2)"
+    },
+    {
+      "meetingSlug": "months/2026-11/2026-11-30 1st Meeting of the Community and Protective Services Committee",
+      "anchorId": "motion-3-2-8",
+      "motionId": "08701be55bb5",
+      "itemNumber": "3.2",
+      "rollCallOrdinal": 8,
+      "result": "Motion Passed (5 to 0)"
+    },
+    {
+      "meetingSlug": "months/2026-11/2026-11-30 1st Meeting of the Community and Protective Services Committee",
+      "anchorId": "motion-3-2-9",
+      "motionId": "685cce657316",
+      "itemNumber": "3.2",
+      "rollCallOrdinal": 9,
+      "result": "Motion Passed (3 to 2)"
+    },
+    {
+      "meetingSlug": "months/2026-12/2026-12-01 The 1st Meeting of the Planning and Environment Committee",
+      "anchorId": "motion-1-2-0",
+      "motionId": "78b5b869a0e1",
+      "itemNumber": "1.2",
+      "rollCallOrdinal": 0,
+      "result": "Motion Passed (5 to 0)"
+    },
+    {
+      "meetingSlug": "months/2026-12/2026-12-01 The 1st Meeting of the Planning and Environment Committee",
+      "anchorId": "motion-2-0",
+      "motionId": "cb31ecfe7109",
+      "itemNumber": "2",
+      "rollCallOrdinal": 0,
+      "result": "Motion Passed (5 to 0)"
+    },
+    {
+      "meetingSlug": "months/2026-12/2026-12-01 The 1st Meeting of the Planning and Environment Committee",
+      "anchorId": "motion-2-1",
+      "motionId": "395e85d40ed1",
+      "itemNumber": "2",
+      "rollCallOrdinal": 1,
+      "result": "Motion Passed (5 to 0)"
+    },
+    {
+      "meetingSlug": "months/2026-12/2026-12-01 The 1st Meeting of the Planning and Environment Committee",
+      "anchorId": "motion-2-4-0",
+      "motionId": "18a593d18b98",
+      "itemNumber": "2.4",
+      "rollCallOrdinal": 0,
+      "result": "Motion Passed (3 to 2)"
+    },
+    {
+      "meetingSlug": "months/2026-12/2026-12-01 The 1st Meeting of the Planning and Environment Committee",
+      "anchorId": "motion-2-4-1",
+      "motionId": "5504cea36201",
+      "itemNumber": "2.4",
+      "rollCallOrdinal": 1,
+      "result": "Motion Passed (3 to 2)"
+    },
+    {
+      "meetingSlug": "months/2026-12/2026-12-01 The 1st Meeting of the Planning and Environment Committee",
+      "anchorId": "motion-2-4-2",
+      "motionId": "40c5378b39da",
+      "itemNumber": "2.4",
+      "rollCallOrdinal": 2,
+      "result": "Motion Passed (5 to 0)"
+    },
+    {
+      "meetingSlug": "months/2026-12/2026-12-01 The 1st Meeting of the Planning and Environment Committee",
+      "anchorId": "motion-2-4-3",
+      "motionId": "5a331d767806",
+      "itemNumber": "2.4",
+      "rollCallOrdinal": 3,
+      "result": "Motion Failed (2 to 3)"
+    },
+    {
+      "meetingSlug": "months/2026-12/2026-12-01 The 1st Meeting of the Planning and Environment Committee",
+      "anchorId": "motion-2-4-4",
+      "motionId": "14331eb35f3b",
+      "itemNumber": "2.4",
+      "rollCallOrdinal": 4,
+      "result": "Motion Passed (5 to 0)"
+    },
+    {
+      "meetingSlug": "months/2026-12/2026-12-01 The 1st Meeting of the Planning and Environment Committee",
+      "anchorId": "motion-2-5-0",
+      "motionId": "569ce8e0d453",
+      "itemNumber": "2.5",
+      "rollCallOrdinal": 0,
+      "result": "Motion Passed (4 to 1)"
+    },
+    {
+      "meetingSlug": "months/2026-12/2026-12-01 The 1st Meeting of the Planning and Environment Committee",
+      "anchorId": "motion-2-5-1",
+      "motionId": "01ef64c0445b",
+      "itemNumber": "2.5",
+      "rollCallOrdinal": 1,
+      "result": "Motion Passed (5 to 0)"
+    },
+    {
+      "meetingSlug": "months/2026-12/2026-12-01 The 1st Meeting of the Planning and Environment Committee",
+      "anchorId": "motion-2-7-0",
+      "motionId": "57fd67f8a37b",
+      "itemNumber": "2.7",
+      "rollCallOrdinal": 0,
+      "result": "Motion Passed (3 to 2)"
+    },
+    {
+      "meetingSlug": "months/2026-12/2026-12-01 The 1st Meeting of the Planning and Environment Committee",
+      "anchorId": "motion-2-7-1",
+      "motionId": "acb53c187619",
+      "itemNumber": "2.7",
+      "rollCallOrdinal": 1,
+      "result": "Motion Passed (5 to 0)"
+    },
+    {
+      "meetingSlug": "months/2026-12/2026-12-01 The 1st Meeting of the Planning and Environment Committee",
+      "anchorId": "motion-3-14-2",
+      "motionId": "57f48351e9ff",
+      "itemNumber": "3.14",
+      "rollCallOrdinal": 2,
+      "result": "Motion Passed (5 to 0)"
+    },
+    {
+      "meetingSlug": "months/2026-12/2026-12-01 The 1st Meeting of the Planning and Environment Committee",
+      "anchorId": "motion-3-14-3",
+      "motionId": "59d819838790",
+      "itemNumber": "3.14",
+      "rollCallOrdinal": 3,
+      "result": "Motion Passed (3 to 2)"
+    },
+    {
+      "meetingSlug": "months/2026-12/2026-12-01 The 1st Meeting of the Planning and Environment Committee",
+      "anchorId": "motion-3-2-0",
+      "motionId": "e2b2327aafb4",
+      "itemNumber": "3.2",
+      "rollCallOrdinal": 0,
+      "result": "Motion Passed (4 to 1)"
+    },
+    {
+      "meetingSlug": "months/2026-12/2026-12-01 The 1st Meeting of the Planning and Environment Committee",
+      "anchorId": "motion-3-2-1",
+      "motionId": "7420ae7a2ea0",
+      "itemNumber": "3.2",
+      "rollCallOrdinal": 1,
+      "result": "Motion Passed (5 to 0)"
+    },
+    {
+      "meetingSlug": "months/2026-12/2026-12-01 The 1st Meeting of the Planning and Environment Committee",
+      "anchorId": "motion-3-8-2",
+      "motionId": "f157ba2391ee",
+      "itemNumber": "3.8",
+      "rollCallOrdinal": 2,
+      "result": "Motion Passed (5 to 0)"
+    },
+    {
+      "meetingSlug": "months/2026-12/2026-12-01 The 1st Meeting of the Planning and Environment Committee",
+      "anchorId": "motion-3-8-3",
+      "motionId": "5cae1cadc115",
+      "itemNumber": "3.8",
+      "rollCallOrdinal": 3,
+      "result": "Motion Passed (5 to 0)"
+    },
+    {
+      "meetingSlug": "months/2026-12/2026-12-07 1st Meeting of the Infrastructure and Corporate Services Committee",
+      "anchorId": "motion-1-2-0",
+      "motionId": "dc6b22a7c7c8",
+      "itemNumber": "1.2",
+      "rollCallOrdinal": 0,
+      "result": "Motion Passed (5 to 0)"
+    },
+    {
+      "meetingSlug": "months/2026-12/2026-12-07 1st Meeting of the Infrastructure and Corporate Services Committee",
+      "anchorId": "motion-2-1-0",
+      "motionId": "d782cd5320f8",
+      "itemNumber": "2.1",
+      "rollCallOrdinal": 0,
+      "result": "Motion Passed (5 to 0)"
+    },
+    {
+      "meetingSlug": "months/2026-12/2026-12-07 1st Meeting of the Infrastructure and Corporate Services Committee",
+      "anchorId": "motion-2-1-1",
+      "motionId": "a3b4833b7792",
+      "itemNumber": "2.1",
+      "rollCallOrdinal": 1,
+      "result": "Motion Failed (2 to 3)"
+    },
+    {
+      "meetingSlug": "months/2026-12/2026-12-07 1st Meeting of the Infrastructure and Corporate Services Committee",
+      "anchorId": "motion-2-2-1",
+      "motionId": "3b12c1f53656",
+      "itemNumber": "2.2",
+      "rollCallOrdinal": 1,
+      "result": "Motion Passed (5 to 0)"
+    },
+    {
+      "meetingSlug": "months/2026-12/2026-12-07 1st Meeting of the Infrastructure and Corporate Services Committee",
+      "anchorId": "motion-2-2-2",
+      "motionId": "972598bca298",
+      "itemNumber": "2.2",
+      "rollCallOrdinal": 2,
+      "result": "Motion Passed (3 to 2)"
+    },
+    {
+      "meetingSlug": "months/2026-12/2026-12-07 1st Meeting of the Infrastructure and Corporate Services Committee",
+      "anchorId": "motion-2-3-2",
+      "motionId": "914a83c31f81",
+      "itemNumber": "2.3",
+      "rollCallOrdinal": 2,
+      "result": "Motion Passed (4 to 1)"
+    },
+    {
+      "meetingSlug": "months/2026-12/2026-12-07 1st Meeting of the Infrastructure and Corporate Services Committee",
+      "anchorId": "motion-2-3-3",
+      "motionId": "a5f966721309",
+      "itemNumber": "2.3",
+      "rollCallOrdinal": 3,
+      "result": "Motion Passed (5 to 0)"
+    },
+    {
+      "meetingSlug": "months/2026-12/2026-12-07 1st Meeting of the Infrastructure and Corporate Services Committee",
+      "anchorId": "motion-2-4-2",
+      "motionId": "d864f0239b44",
+      "itemNumber": "2.4",
+      "rollCallOrdinal": 2,
+      "result": "Motion Passed (5 to 0)"
+    },
+    {
+      "meetingSlug": "months/2026-12/2026-12-07 1st Meeting of the Infrastructure and Corporate Services Committee",
+      "anchorId": "motion-2-4-3",
+      "motionId": "65038428c5d3",
+      "itemNumber": "2.4",
+      "rollCallOrdinal": 3,
+      "result": "Motion Passed (4 to 1)"
+    },
+    {
+      "meetingSlug": "months/2026-12/2026-12-07 1st Meeting of the Infrastructure and Corporate Services Committee",
+      "anchorId": "motion-4-1-0",
+      "motionId": "0227210dbf5e",
+      "itemNumber": "4.1",
+      "rollCallOrdinal": 0,
+      "result": "Motion Passed (6 to 0)"
+    },
+    {
+      "meetingSlug": "months/2026-12/2026-12-08 2nd Meeting of the Strategic Priorities and Policy Committee",
+      "anchorId": "motion-2-1-0",
+      "motionId": "247f54caf235",
+      "itemNumber": "2.1",
+      "rollCallOrdinal": 0,
+      "result": "Motion Passed (14 to 0)"
+    },
+    {
+      "meetingSlug": "months/2026-12/2026-12-08 2nd Meeting of the Strategic Priorities and Policy Committee",
+      "anchorId": "motion-2-4-1",
+      "motionId": "1db19d18ea1f",
+      "itemNumber": "2.4",
+      "rollCallOrdinal": 1,
+      "result": "Motion Passed (12 to 2)"
+    },
+    {
+      "meetingSlug": "months/2026-12/2026-12-08 2nd Meeting of the Strategic Priorities and Policy Committee",
+      "anchorId": "motion-4-1-1",
+      "motionId": "68cfc16a0e16",
+      "itemNumber": "4.1",
+      "rollCallOrdinal": 1,
+      "result": "Motion Passed (13 to 1)"
+    },
+    {
+      "meetingSlug": "months/2026-12/2026-12-08 2nd Meeting of the Strategic Priorities and Policy Committee",
+      "anchorId": "motion-4-1-2",
+      "motionId": "27bfa61f3ead",
+      "itemNumber": "4.1",
+      "rollCallOrdinal": 2,
+      "result": "Motion Passed (13 to 1)"
     }
   ],
   "retired": []

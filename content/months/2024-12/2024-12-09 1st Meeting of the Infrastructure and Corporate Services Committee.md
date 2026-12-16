@@ -413,8 +413,6 @@ Everyone we're back. I'll ask Councillor Frank to report out from close session.
 Thank you and with that we're on item 7 adjournment looking for mover and seconder Councillor Hopkins, Councillor Frank and with that hand vote all in favor. Motion carries.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -439,9 +437,6 @@ Thank you and with that we're on item 7 adjournment looking for mover and second
 **Absent (1):** [Shawn Lewis](/councillors/current/s-lewis)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

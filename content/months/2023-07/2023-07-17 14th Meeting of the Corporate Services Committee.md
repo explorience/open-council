@@ -2940,8 +2940,6 @@ We'll move on to deferred matters. There's an added 5.1 to A3 port, the communit
 And folks, I believe that's it. Motion to adjourn. Acting Mayor Lewis, seconded by Councillor Frank, all in favor. For adjourn, thank you, folks.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -3210,9 +3208,6 @@ Unanimous (4-0)
 **✅ Motion Passed (3 to 0)**
 
 Unanimous (3-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

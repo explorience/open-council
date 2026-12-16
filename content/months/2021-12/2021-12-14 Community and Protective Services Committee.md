@@ -288,8 +288,6 @@ All those in favor of adjournment. I'll vote yes. Thank you. That motion's carri
 Thanks, everybody, and thanks for dealing with those technical problems to the clerks. All of the clerks, thanks so much. Have a great afternoon.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -315,9 +313,6 @@ Unanimous (5-0)
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

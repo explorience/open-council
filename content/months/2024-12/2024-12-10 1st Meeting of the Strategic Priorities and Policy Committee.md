@@ -1562,8 +1562,6 @@ Moved by Councillor Hopkins and seconded by Councillor Frank. We can do this by 
 Colleagues, we are, is a Christmas dinner for us this evening. It was scheduled for a 5.30 break. I understand it will be ready a little bit early, but you have about 20 to 25 minutes. And if you'd like to make your way up to the 12th floor, we will take a little bit of holiday festivity together before we adjourn informally for the evening to head home.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1757,9 +1755,6 @@ Unanimous (13-0)
 **Absent (2):** [Hadleigh McAlister](/councillors/current/h-mcalister), [Paul Van Meerbergen](/councillors/current/p-van-meerbergen)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

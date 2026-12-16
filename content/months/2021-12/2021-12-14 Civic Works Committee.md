@@ -484,8 +484,6 @@ Thank you. Closing the vote, the motion carries, six to zero. This on to adjourn
 So all in favor of adjournment and parting ways today, the motion is passed. Thank you, that concludes the first meeting of the Civic Risk Committee and wishing you all a wonderful day.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -531,9 +529,6 @@ Unanimous (6-0)
 **✅ Motion Passed (6 to 0)**
 
 Unanimous (6-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

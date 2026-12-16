@@ -3206,8 +3206,6 @@ Motion carries 13 to two. That concludes by-laws. That means I'm just looking fo
 Motion carries. That carries, we're adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -3647,9 +3645,6 @@ Unanimous (15-0)
 **Nay (2):** [Sam Trosow](/councillors/current/s-trosow), [Anna Hopkins](/councillors/current/a-hopkins)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

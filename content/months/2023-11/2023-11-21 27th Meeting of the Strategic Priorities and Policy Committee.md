@@ -2995,8 +2995,6 @@ That's Councilor Stevenson, seconded by Councilor McAllister. We'll do this by h
 We are adjourned, thank you.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -3281,9 +3279,6 @@ Unanimous (13-0)
 **✅ Motion Passed (13 to 0)**
 
 Unanimous (13-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

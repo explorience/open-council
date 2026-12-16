@@ -801,8 +801,6 @@ We'll do this by hand. All in favor for adjournment. All those opposed, motion c
 Thank you.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -855,9 +853,6 @@ Unanimous (5-0)
 **Nay (3):** [Hadleigh McAlister](/councillors/current/h-mcalister), [Jerry Pribil](/councillors/current/j-pribil), [Elizabeth Peloza](/councillors/current/e-peloza)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

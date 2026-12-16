@@ -540,8 +540,6 @@ OK, all those in favor of adjournment? Opposed? Motion carries. Thank you, every
 Have a good afternoon.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -567,9 +565,6 @@ Unanimous (5-0)
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

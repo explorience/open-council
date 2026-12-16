@@ -1237,8 +1237,6 @@ And I should have gone to councilor Humber as the vice chair, but I'm totally, I
 We can do this one by a show of hands, right? All those in favor. We are adjourned. Thanks everybody.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1344,9 +1342,6 @@ Unanimous (6-0)
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

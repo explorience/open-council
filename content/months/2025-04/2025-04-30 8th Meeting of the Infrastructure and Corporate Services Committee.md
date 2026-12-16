@@ -1164,8 +1164,6 @@ Sorry, I was just moving to adjourn. As additional business or, okay. So with th
 Thank you, everyone, have a great. Motion carries. Thank you, have a great day, everyone.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1229,9 +1227,6 @@ Unanimous (5-0)
 **✅ Motion Passed (4 to 0)**
 
 Unanimous (4-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

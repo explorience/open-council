@@ -1419,8 +1419,6 @@ Just before adjournment, I just wanna make sure that because this is a little bi
 Okay, we have a motion to adjourn, a hand vote. Thank you. Motion carries.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1555,9 +1553,6 @@ Unanimous (4-0)
 **Nay (1):** [Skylar Franke](/councillors/current/s-franke)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

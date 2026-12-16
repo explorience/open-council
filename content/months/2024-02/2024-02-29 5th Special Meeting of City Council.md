@@ -3063,8 +3063,6 @@ Okay, thank you very much. And with that, I need a motion to adjourn. Moved by C
 Motion carries. All right, we're adjourned. Thank you.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -3420,9 +3418,6 @@ Unanimous (15-0)
 **Nay (3):** [Sam Trosow](/councillors/current/s-trosow), [Skylar Franke](/councillors/current/s-franke), [David Ferreira](/councillors/current/d-ferreira)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

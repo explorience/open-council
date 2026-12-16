@@ -1086,7 +1086,6 @@ Mr. Van Meregan, thank you. I will second that. All those in favor?
 Motion carries. Good afternoon.
 
 </details>
-<<<<<<< HEAD
 
 ---
 

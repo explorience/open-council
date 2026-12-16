@@ -3841,8 +3841,6 @@ Okay, third and final reading of these package bills. We'll open that. Closing t
 So I'll look for a motion to adjourn. Councilor Vamevergan, seconded by Councilor Ilier, by hand, all those in favor? Motion carries. We are adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -4436,9 +4434,6 @@ Unanimous (13-0)
 **Absent (2):** [Sam Trosow](/councillors/current/s-trosow), [David Ferreira](/councillors/current/d-ferreira)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

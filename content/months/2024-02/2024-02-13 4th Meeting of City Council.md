@@ -2361,8 +2361,6 @@ So I look for a motion to adjourn. Moved by Councillor Ramen, seconded by. Counc
 All right, we're adjourned. Thank you very much.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -2632,9 +2630,6 @@ Unanimous (15-0)
 **Nay (5):** [Josh Morgan](/councillors/current/j-morgan), [Sam Trosow](/councillors/current/s-trosow), [Anna Hopkins](/councillors/current/a-hopkins), [Skylar Franke](/councillors/current/s-franke), [David Ferreira](/councillors/current/d-ferreira)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

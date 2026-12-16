@@ -506,3 +506,76 @@ The meeting adjourned at 2:48 PM.
 
 ****
 
+---
+
+## Votes
+
+*4 substantive votes at this meeting (3 contested, 1 unanimous). Procedural motions excluded.*
+
+### 2.1. Diversity, Race Relations and Inclusivity Awards Policy Amendments
+
+<div id="motion-2-1-0" class="motion-anchor"></div>
+
+> That the Diversity, Race Relations and Inclusivity Award Policy BE REFERRED to Civic Administration to bring forward a revised policy and by-law to a future meeting of Council in order to maintain the Diversity, Race Relations and Inclusivity Award (DRRIA) as a separate award program, streamline ...
+
+**✅ Motion Passed (14 to 0)**
+
+Unanimous (10-0)
+
+### 2.4. Downtown Reimagined: City of London Downtown Plan – Implementation Plan
+
+<div id="motion-2-4-1" class="motion-anchor"></div>
+
+> it being further noted that the Strategic Priorities and Policy Committee received a communication dated December 4, 2026 from K. Krose, President, SWON Public Affairs, London, Ontario
+
+**✅ Motion Passed (12 to 2)**
+
+<details>
+<summary>View roll call</summary>
+
+**Yea (9):** [Josh Morgan](/councillors/current/j-morgan), [Hadleigh McAlister](/councillors/current/h-mcalister), [Sam Trosow](/councillors/current/s-trosow), [Corrine Rahman](/councillors/current/c-rahman), [Steve Lehman](/councillors/current/s-lehman), [Anna Hopkins](/councillors/current/a-hopkins), [Paul Van Meerbergen](/councillors/current/p-van-meerbergen), [Skylar Franke](/councillors/current/s-franke), [David Ferreira](/councillors/current/d-ferreira)
+
+**Nay (1):** [Shawn Lewis](/councillors/current/s-lewis)
+
+**Absent (1):** [Elizabeth Peloza](/councillors/current/e-peloza)
+
+</details>
+
+### 4.1. London Transit Route Planning, Route Review and Rapid Transit Operational Readiness Review
+
+<div id="motion-4-1-1" class="motion-anchor"></div>
+
+> That the motion BE AMENDED in part iv) to read as follows: iv) identification of opportunities to measure and improve public awareness, customer understanding, and rider experience following implementation;
+
+**✅ Motion Passed (13 to 1)**
+
+<details>
+<summary>View roll call</summary>
+
+**Yea (9):** [Josh Morgan](/councillors/current/j-morgan), [Hadleigh McAlister](/councillors/current/h-mcalister), [Shawn Lewis](/councillors/current/s-lewis), [Sam Trosow](/councillors/current/s-trosow), [Corrine Rahman](/councillors/current/c-rahman), [Steve Lehman](/councillors/current/s-lehman), [Anna Hopkins](/councillors/current/a-hopkins), [Skylar Franke](/councillors/current/s-franke), [David Ferreira](/councillors/current/d-ferreira)
+
+**Nay (1):** [Paul Van Meerbergen](/councillors/current/p-van-meerbergen)
+
+**Absent (1):** [Elizabeth Peloza](/councillors/current/e-peloza)
+
+</details>
+
+### 4.1. London Transit Route Planning, Route Review and Rapid Transit Operational Readiness Review
+
+<div id="motion-4-1-2" class="motion-anchor"></div>
+
+> That the motion, as amended, BE APPROVED
+
+**✅ Motion Passed (13 to 1)**
+
+<details>
+<summary>View roll call</summary>
+
+**Yea (9):** [Josh Morgan](/councillors/current/j-morgan), [Hadleigh McAlister](/councillors/current/h-mcalister), [Shawn Lewis](/councillors/current/s-lewis), [Sam Trosow](/councillors/current/s-trosow), [Corrine Rahman](/councillors/current/c-rahman), [Steve Lehman](/councillors/current/s-lehman), [Anna Hopkins](/councillors/current/a-hopkins), [Skylar Franke](/councillors/current/s-franke), [David Ferreira](/councillors/current/d-ferreira)
+
+**Nay (1):** [Paul Van Meerbergen](/councillors/current/p-van-meerbergen)
+
+**Absent (1):** [Elizabeth Peloza](/councillors/current/e-peloza)
+
+</details>
+

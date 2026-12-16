@@ -1021,8 +1021,6 @@ I see Madam, let's call the question. Posing the vote, the motion carries five t
 Councillor McAllister, seconded by Councillor Pribble. Hand vote, we're adjourned. Thank you.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1139,9 +1137,6 @@ Unanimous (5-0)
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

@@ -2322,8 +2322,6 @@ And with that, I'll look for a motion to adjourn. I see Councillor Omou, seconde
 Screen is on, all in favor. Councillor Palose, I'm guessing. Yes, that motion's passed. Thank you, meeting adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -2634,9 +2632,6 @@ Unanimous (13-0)
 **✅ Motion Passed (14 to 0)**
 
 Unanimous (14-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

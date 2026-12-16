@@ -1077,8 +1077,6 @@ Looking for a motion to adjourn. Moved by Councillor Raman, seconded by Councill
 Have a wonderful evening.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1159,9 +1157,6 @@ Unanimous (5-0)
 **Absent (1):** [Josh Morgan](/councillors/current/j-morgan)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

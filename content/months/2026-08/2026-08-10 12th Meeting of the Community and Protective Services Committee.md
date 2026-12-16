@@ -319,8 +319,6 @@ The meeting adjourned at 3:44 PM.
 
 ****
 
-<<<<<<< HEAD
-
 ---
 
 ## Votes

@@ -1337,8 +1337,6 @@ Tomorrow, but we can still bring it on Thursday and that will still make an agen
 Thank you, we're adjourned and I will see you Thursday morning at first thing.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1354,9 +1352,6 @@ Thank you, we're adjourned and I will see you Thursday morning at first thing.
 **✅ Motion Passed (15 to 0)**
 
 Unanimous (15-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

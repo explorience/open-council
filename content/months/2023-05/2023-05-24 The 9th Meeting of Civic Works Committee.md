@@ -546,8 +546,6 @@ Thank you. Okay, with that, we'll move on to item number seven, which is adjourn
 Have a great rest of your day, everyone.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -602,9 +600,6 @@ Unanimous (4-0)
 **Absent (2):** [Josh Morgan](/councillors/current/j-morgan), [Hadleigh McAlister](/councillors/current/h-mcalister)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

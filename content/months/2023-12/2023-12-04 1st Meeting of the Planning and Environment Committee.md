@@ -1328,8 +1328,6 @@ Thank you. I believe the only thing before us now is a motion to adjourn. Counci
 Closing the vote, the motion carries five to zero. We're adjourned, thank you, folks.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1402,9 +1400,6 @@ Unanimous (5-0)
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

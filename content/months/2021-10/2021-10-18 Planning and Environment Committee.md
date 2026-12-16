@@ -1718,8 +1718,6 @@ Thank you, Madam Chair. And Councillor Hill here, seconding. I guess can we rais
 Have a nice evening.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1775,9 +1773,6 @@ Unanimous (5-0)
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

@@ -4258,7 +4258,6 @@ We just have two minor, what I will call housekeeping items on this one. The fir
 Councilor McAllister and Stevenson, we can do this one by hand, all in favor. Motion carries. Thank you, everyone.
 
 </details>
-<<<<<<< HEAD
 
 ---
 

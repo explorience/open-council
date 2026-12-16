@@ -2627,8 +2627,6 @@ There are more people falling in homelessness. We have actually done an exceptio
 Kemel and I had a great conversation on the weekend and she mentioned it herself the crux of the need to sit down and discuss how we do what we're doing with less resources because this is a perfect example of millions of dollars from the federal government disappearing from being part of the solution the municipal property tax base does not take into consideration a resident's ability to pay it's based on a number on a building they live in that MPAC establishes income tax and consumer tax that the federal and the provincial governments collect are based on someone's ability to pay and the choices they make at the cash register so those who have the most contribute the most back in theory so when we think about our municipal reality and when we think about the advocacy piece it's vital and we need to do that council how can spoke to ammo and and that's that's a key component but I think beyond that as a community when we speak to our MPs when we speak to our MPPs particularly as counselors sometimes a little harder for staff to do this but we can lobby too and when we do that we should be going to the table with community partners not just as the voice of municipal council but with with our agency partners with our police partners with our our frontline providers just as we do in other areas so we are on a funding cliff and I don't hold out a lot of hope that the feds are going to hear us in time to address that so we are going to have to continue to do what we can but we are going to have to face some tough decisions and the reality is there's no good decision right now because there is no solution we can provide from this chamber from this building in this community alone I spoke to CBC on Friday again incidents of people being sent here told that they have a bed at the Salvation Army and they get here and they don't have a bed though those kind of things we can't just keep doing that to each other we need to come together that's why what ammo is doing is so important because all the municipalities have to speak with one voice on this and unfortunately we have municipalities that are speaking it but they're not acting it and that that's going to be a problem that we're going to have to really take to heart and think about how we address as we look off the side of this funding cliff. Thank you I'll note that Councillor Ferra has left the meeting looking for further speakers before I call the question call on the question closing the vote the motion carries five to zero motion to adjourn by hand moved by Deputy Mayor Lewis seconded by Councillor Trousow hand vote all in favour of adjournment motion carries thank you that concludes our meeting today safe travels home and thank you to all those in the gallery who started the beginning into those hardcore ones who spent the entire night with us thank you so much
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -2971,9 +2969,6 @@ Unanimous (6-0)
 **Nay (3):** [Shawn Lewis](/councillors/current/s-lewis), [Jerry Pribil](/councillors/current/j-pribil), [Elizabeth Peloza](/councillors/current/e-peloza)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

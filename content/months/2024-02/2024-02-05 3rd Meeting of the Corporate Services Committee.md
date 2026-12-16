@@ -224,8 +224,6 @@ All those in favor? Put that. Less than 20 minutes. Good job, everybody.
 Motion passes.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -241,9 +239,6 @@ Motion passes.
 **✅ Motion Passed (4 to 0)**
 
 Unanimous (4-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

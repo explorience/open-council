@@ -522,8 +522,6 @@ Seconded. I said that you could speak at the next meeting if you submitted your 
 Motion is carried for adjournment. We're adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -549,9 +547,6 @@ Unanimous (5-0)
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

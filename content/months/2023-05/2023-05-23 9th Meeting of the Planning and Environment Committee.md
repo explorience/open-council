@@ -1753,8 +1753,6 @@ As always, Chair, I'm happy to report out that on item 6.1, confidential item on
 Deputy Mayor, seconded by Councillor Frank, all in favor, and we are adjourned. Thank you, folks.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1828,9 +1826,6 @@ Unanimous (4-0)
 **Absent (2):** [Josh Morgan](/councillors/current/j-morgan), [Anna Hopkins](/councillors/current/a-hopkins)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

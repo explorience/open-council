@@ -1444,8 +1444,6 @@ Thank you, staff, for your time today. And committee members and for Councillors
 I'll look for a motion for a German, Councillor Hillier, seconded by Councillor Lewis, hand vote. That carries. Thank you, folks.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1520,9 +1518,6 @@ Unanimous (5-0)
 **Absent (1):** [Josh Morgan](/councillors/current/j-morgan)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

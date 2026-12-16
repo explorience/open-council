@@ -707,8 +707,6 @@ And now I'll move the adjournment. Okay, and all in favor of the adjournment, yo
 Thank you.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -734,9 +732,6 @@ Unanimous (5-0)
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

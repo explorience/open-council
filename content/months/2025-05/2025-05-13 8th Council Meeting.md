@@ -3615,8 +3615,6 @@ Councillor Van Mierberg and an Councillor for a move and seconded motion to adjo
 Thank you. We're adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -4130,9 +4128,6 @@ Unanimous (15-0)
 **Nay (1):** [Sam Trosow](/councillors/current/s-trosow)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

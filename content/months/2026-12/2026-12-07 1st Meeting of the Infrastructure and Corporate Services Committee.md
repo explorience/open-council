@@ -579,3 +579,141 @@ The meeting adjourned at 3:16 PM.
 
 ****
 
+---
+
+## Votes
+
+*10 substantive votes at this meeting (4 contested, 6 unanimous). Procedural motions excluded.*
+
+### 1.2. Election of Vice Chair
+
+<div id="motion-1-2-0" class="motion-anchor"></div>
+
+> That Councillor J. Sher BE APPOINTED Vice Chair of the Infrastructure and Corporate Services Committee for the term ending November 30, 2027; it being noted that the Infrastructure and Corporate Services Committee received communications dated November 24, 2026 from Mayor J. Morgan and Deputy May...
+
+**✅ Motion Passed (5 to 0)**
+
+Unanimous (2-0)
+
+### 2.1. Contract Award: RFP 2026–203 EnviroDepot Operation and Management Program
+
+<div id="motion-2-1-0" class="motion-anchor"></div>
+
+> That, on the recommendation of the Deputy City Manager, Environment & Infrastructure, the following actions be taken with respect to the award of Request for Proposal (RFP 2026-203) EnviroDepot Operation and Management Program:    a)    the base proposal submitted by Try Recycling Inc., as clarif...
+
+**✅ Motion Passed (5 to 0)**
+
+Unanimous (2-0)
+
+### 2.1. Contract Award: RFP 2026–203 EnviroDepot Operation and Management Program
+
+<div id="motion-2-1-1" class="motion-anchor"></div>
+
+> it being noted that the Infrastructure and Corporate Services Committee received a communication from K. Krose, President, SWON Public Affairs, London, Ontario with respect to this matter.
+
+**❌ Motion Failed (2 to 3) 🔥**
+
+<details>
+<summary>View roll call</summary>
+
+**Yea (1):** [Steve Lehman](/councillors/current/s-lehman)
+
+**Nay (1):** [Shawn Lewis](/councillors/current/s-lewis)
+
+**Absent (1):** [Josh Morgan](/councillors/current/j-morgan)
+
+</details>
+
+### 2.2. Contract Award: LT-2026-338 for Leaf and Yard Material Management Program
+
+<div id="motion-2-2-1" class="motion-anchor"></div>
+
+> That, on the recommendation of the Deputy City Manager, Environment and Infrastructure, the following actions be taken: a)    in accordance with Section 13.3 iii (a) of the Procurement of Goods and Services Policy, a Limited Tender Contract with a five-year term BE AUTHORIZED with TRY Recycling I...
+
+**✅ Motion Passed (5 to 0)**
+
+Unanimous (2-0)
+
+### 2.2. Contract Award: LT-2026-338 for Leaf and Yard Material Management Program
+
+<div id="motion-2-2-2" class="motion-anchor"></div>
+
+> it being noted that the Infrastructure and Corporate Services Committee received a communication from K. Krose, President, SWON Public Affairs, London, Ontario with respect to this matter.
+
+**✅ Motion Passed (3 to 2) 🔥**
+
+<details>
+<summary>View roll call</summary>
+
+**Yea (1):** [Steve Lehman](/councillors/current/s-lehman)
+
+**Nay (1):** [Shawn Lewis](/councillors/current/s-lewis)
+
+**Absent (1):** [Josh Morgan](/councillors/current/j-morgan)
+
+</details>
+
+### 2.3. Red Light Camera Vendor Contract Extensions
+
+<div id="motion-2-3-2" class="motion-anchor"></div>
+
+> That the motion BE AMENDED to add a new part that reads as follows: f)    the Civic Administration BE DIRECTED to take the necessary steps to expand the red-light camera program in the next multi-year contract to add a minimum of 10 new cameras to the program.
+
+**✅ Motion Passed (4 to 1) 🔥**
+
+<details>
+<summary>View roll call</summary>
+
+**Yea (2):** [Shawn Lewis](/councillors/current/s-lewis), [Steve Lehman](/councillors/current/s-lehman)
+
+**Absent (1):** [Josh Morgan](/councillors/current/j-morgan)
+
+</details>
+
+### 2.3. Red Light Camera Vendor Contract Extensions
+
+<div id="motion-2-3-3" class="motion-anchor"></div>
+
+> That the motion, as amended, BE APPROVED.
+
+**✅ Motion Passed (5 to 0)**
+
+Unanimous (2-0)
+
+### 2.4. Memorandum of Understanding: Renewal with the London Chamber of Commerce for Climate Action
+
+<div id="motion-2-4-2" class="motion-anchor"></div>
+
+> That the motion BE AMENDED in part a) to delete the words "4-year" and replace it with the words "2-year".
+
+**✅ Motion Passed (5 to 0)**
+
+Unanimous (2-0)
+
+### 2.4. Memorandum of Understanding: Renewal with the London Chamber of Commerce for Climate Action
+
+<div id="motion-2-4-3" class="motion-anchor"></div>
+
+> That the motion, as amended, BE APPROVED
+
+**✅ Motion Passed (4 to 1) 🔥**
+
+<details>
+<summary>View roll call</summary>
+
+**Yea (2):** [Shawn Lewis](/councillors/current/s-lewis), [Steve Lehman](/councillors/current/s-lehman)
+
+**Absent (1):** [Josh Morgan](/councillors/current/j-morgan)
+
+</details>
+
+### 4.1. Improving Construction - Mayor J. Morgan
+
+<div id="motion-4-1-0" class="motion-anchor"></div>
+
+> That the Civic Administration BE DIRECTED to report back to the Infrastructure and Corporate Services Committee (ICSC) by April 2027, outlining opportunities to improve the coordination, delivery and communication of construction activities across the city, including but not limited to:    a)    ...
+
+**✅ Motion Passed (6 to 0)**
+
+Unanimous (3-0)
+

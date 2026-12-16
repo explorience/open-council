@@ -1631,8 +1631,6 @@ With that, I'll look for motion to adjourn. Councilor Stevenson, Councilor Cuddy
 Good day.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1725,9 +1723,6 @@ Unanimous (13-0)
 **✅ Motion Passed (13 to 0)**
 
 Unanimous (13-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

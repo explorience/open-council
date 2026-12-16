@@ -1732,8 +1732,6 @@ Thank you, folks. Interesting items today. I need a motion to conclude today's c
 Thank you, we are adjourned. Too many mistakes. Thank you.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1817,9 +1815,6 @@ Unanimous (5-0)
 **Absent (1):** [Josh Morgan](/councillors/current/j-morgan)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

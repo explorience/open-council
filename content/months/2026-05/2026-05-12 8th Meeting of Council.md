@@ -2030,7 +2030,6 @@ Carries 14-0. Okay, that concludes by-laws. All I need is a motion to adjourn. I
 All those in favor of adjournment? Motion carries. All right, thank you. We're adjourned.
 
 </details>
-<<<<<<< HEAD
 
 ---
 

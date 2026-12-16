@@ -416,8 +416,6 @@ We are now on item seven, which is adjournment. We get a motion to adjourn, Coun
 Could I get the hands? Motion to adjourn. We are adjourned, thank you.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -481,9 +479,6 @@ Unanimous (5-0)
 **Absent (1):** [Josh Morgan](/councillors/current/j-morgan)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

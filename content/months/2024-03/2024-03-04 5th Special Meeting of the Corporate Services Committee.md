@@ -232,8 +232,6 @@ Councillor Cudi, seconder, Councillor Stevenson. Okay, we can do a hand vote on 
 Thank you, everyone. Have a good day.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -256,9 +254,6 @@ Thank you, everyone. Have a good day.
 **Nay (1):** [Corrine Rahman](/councillors/current/c-rahman)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

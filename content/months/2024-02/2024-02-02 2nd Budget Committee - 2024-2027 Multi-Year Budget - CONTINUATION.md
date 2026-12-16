@@ -2307,8 +2307,6 @@ There is no debate procedurally on a motion to recess. OK, so motion to recess i
 So if you would like to recess for the day, this is the vote. Posing the vote, motion carries 9 to 6. OK, we're recessed, and please get any potential amendments into the clerk and myself, or even notification, as soon as possible.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -2668,9 +2666,6 @@ Unanimous (15-0)
 **Nay (6):** [Josh Morgan](/councillors/current/j-morgan), [Hadleigh McAlister](/councillors/current/h-mcalister), [Shawn Lewis](/councillors/current/s-lewis), [Peter Cuddy](/councillors/current/p-cuddy), [Steve Lehman](/councillors/current/s-lehman), [Steve Hillier](/councillors/current/s-hillier)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

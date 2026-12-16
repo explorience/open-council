@@ -520,8 +520,6 @@ I'm pleased to report that progress was made for the items for which we went in 
 Thanks everyone.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -547,9 +545,6 @@ Unanimous (6-0)
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

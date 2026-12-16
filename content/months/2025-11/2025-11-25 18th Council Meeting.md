@@ -3289,8 +3289,6 @@ All those in favor of adjournment. Motion carries. We are adjourned. Thank you v
 stopped.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -3920,9 +3918,6 @@ Unanimous (14-0)
 **Absent (1):** [David Ferreira](/councillors/current/d-ferreira)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

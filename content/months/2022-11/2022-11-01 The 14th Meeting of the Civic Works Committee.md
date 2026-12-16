@@ -239,8 +239,6 @@ I would need a mover and a seconder. We just hang out, which I'm also good with.
 The committee clerk has said, we're good to go. I wish you a wonderful day and some of you, I will see this evening as it's the shine the light on a women's abuse kickoff in Victoria Park. Have a good day.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -266,9 +264,6 @@ Unanimous (5-0)
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

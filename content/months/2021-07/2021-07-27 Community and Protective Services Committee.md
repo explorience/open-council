@@ -584,8 +584,6 @@ Councillor Lewis, seconded by Councillor Hillier. Open up that vote. Posing the 
 So you've probably got--
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -631,9 +629,6 @@ Unanimous (6-0)
 **✅ Motion Passed (6 to 0)**
 
 Unanimous (6-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

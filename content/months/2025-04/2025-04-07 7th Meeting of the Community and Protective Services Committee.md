@@ -795,8 +795,6 @@ So looking to a committee for a motion to adjourn, moved by Councillor McAlliste
 Meeting adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -896,9 +894,6 @@ Unanimous (5-0)
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

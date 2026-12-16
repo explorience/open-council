@@ -982,8 +982,6 @@ I'll just make sure I know exactly what words to put in writing and just so coll
 Any opposed? Motion carries. Thank you.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1057,9 +1055,6 @@ Any opposed? Motion carries. Thank you.
 **Nay (1):** [Susan Stevenson](/councillors/current/s-stevenson)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

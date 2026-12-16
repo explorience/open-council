@@ -1315,8 +1315,6 @@ Thank you very much. Clerk, is it okay if we like did a show of hands or somethi
 That motion's passed. Thanks very much colleagues. We will see you soon again. much appreciate for tonight.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1362,9 +1360,6 @@ Unanimous (15-0)
 **✅ Motion Passed (13 to 0)**
 
 Unanimous (13-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

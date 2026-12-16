@@ -313,8 +313,6 @@ Thank you, closing the vote, motion carries 13-0. Okay, that concludes by-laws, 
 All those in favor of adjournment by hand. That motion carries. Thank you very much, a 20-minute meeting.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -330,9 +328,6 @@ All those in favor of adjournment by hand. That motion carries. Thank you very m
 **✅ Motion Passed (13 to 0)**
 
 Unanimous (13-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

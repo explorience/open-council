@@ -1722,8 +1722,6 @@ There is no discussion on third reading, so we'll open this for voting. Close in
 Councillor Stevenson, seconded by Councillor Cuddy. All those in favor? Second, motion carries. All right, thank you, we're adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1877,9 +1875,6 @@ Unanimous (14-0)
 **✅ Motion Passed (14 to 0)**
 
 Unanimous (14-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

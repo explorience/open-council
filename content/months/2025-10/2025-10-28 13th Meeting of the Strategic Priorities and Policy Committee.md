@@ -2698,8 +2698,6 @@ I'm in favor, even though the motion carried. And I'm almost to Ottawa. That's h
 Everybody make it home safely for the Blue Jays game.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -3135,9 +3133,6 @@ Unanimous (15-0)
 **✅ Motion Passed (15 to 0)**
 
 Unanimous (15-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

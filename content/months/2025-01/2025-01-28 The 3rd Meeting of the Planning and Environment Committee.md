@@ -448,8 +448,6 @@ That concludes the business of the committee. I'll look for motion for a German.
 All in favor. The committee meeting is closed.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -475,9 +473,6 @@ Unanimous (4-0)
 **✅ Motion Passed (4 to 0)**
 
 Unanimous (4-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

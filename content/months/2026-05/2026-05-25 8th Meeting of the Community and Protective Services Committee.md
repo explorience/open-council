@@ -509,7 +509,6 @@ So, well, that moves us to adjournment, looking for motion to adjourn. I have Co
 Motion carries. Great day.
 
 </details>
-<<<<<<< HEAD
 
 ---
 

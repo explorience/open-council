@@ -820,8 +820,6 @@ Now we have no scheduled items, no items for direction, no deferred matters or a
 Motion carries. And you have an hour and 27 minutes before we reconvene for council.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -905,9 +903,6 @@ Motion carries. And you have an hour and 27 minutes before we reconvene for coun
 **✅ Motion Passed (15 to 0)**
 
 Unanimous (15-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

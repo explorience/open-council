@@ -1280,8 +1280,6 @@ Councillor Stevenson, seconded by Councillor ramen. All those in favor? Motion c
 Thank you very much, everyone.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1437,9 +1435,6 @@ Unanimous (14-0)
 **Absent (1):** [Elizabeth Peloza](/councillors/current/e-peloza)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

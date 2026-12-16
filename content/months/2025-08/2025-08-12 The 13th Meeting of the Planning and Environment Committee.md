@@ -2798,8 +2798,6 @@ Motion to adjourn. Councillor Palazzo seconded with 10 fingers, well, nine and a
 Motion carries. Thanks, folks.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -2922,9 +2920,6 @@ Unanimous (5-0)
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

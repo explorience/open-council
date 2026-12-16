@@ -2597,8 +2597,6 @@ I know that we ask a lot of you often so much that it's hard to imagine fitting 
 And again, I wish you all a happy holiday season and a look for a motion to adjourn. Boved by Councilor Vamier, bring in seconded by Councilor Frank, all those in favor of adjournment. Motion carries. We're adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -2907,9 +2905,6 @@ Unanimous (15-0)
 **Nay (1):** [Paul Van Meerbergen](/councillors/current/p-van-meerbergen)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

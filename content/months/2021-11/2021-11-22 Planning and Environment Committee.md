@@ -1918,8 +1918,6 @@ And with that, do we do a hand vote? Or we can do a hand vote? I want to thank t
 And I will call the vote. Closing the vote, the motion carries six to zero.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -2002,9 +2000,6 @@ Unanimous (6-0)
 **✅ Motion Passed (6 to 0)**
 
 Unanimous (6-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

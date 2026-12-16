@@ -4596,8 +4596,6 @@ Look for a motion to adjourn. Moved by Councillor Ferrer. Seconded by Councillor
 All those in favor? Motion carries. All right, we're adjourned. Thank you.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -5316,9 +5314,6 @@ Unanimous (12-0)
 **Absent (3):** [Peter Cuddy](/councillors/current/p-cuddy), [Elizabeth Peloza](/councillors/current/e-peloza), [Steve Hillier](/councillors/current/s-hillier)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

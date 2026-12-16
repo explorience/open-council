@@ -1874,8 +1874,6 @@ I'll look for someone to move a motion to adjourn. Moved by Councillor van Mirbe
 All right, thank you, we are adjourned. Appreciate your time today.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -2074,9 +2072,6 @@ Unanimous (13-0)
 **Absent (1):** [Susan Stevenson](/councillors/current/s-stevenson)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

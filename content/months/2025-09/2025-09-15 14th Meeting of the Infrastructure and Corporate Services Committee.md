@@ -354,8 +354,6 @@ Barbone first just to give us a little bit of a preamble to this one thank you M
 Councillor Hopkins yeah i appreciate this feedback uh so we're definitely not there so um again i want to thank the mayor for bringing this to our attention and i will be supporting a and uh seeing what comes back to us next year who knows thank you thank you looking for other speakers okay seeing none this is moved and seconded to receive uh well the vote closing the vote motion carries six to zero thank you that takes us to our confidential items we have two items to deal with in closed session 6.1 land acquisition and the reasons are in the agenda we have 6.2 labor relations as well cited in our agenda all looked for a mover and a seconder of Councillor Hopkins seconded by Councillor van Mirbergen and look to open the vote. Councillor van Mirbergen closing the vote motion carries six to zero recording in progress thank you i'll ask uh Councillor frank to report out from in camera please thank you and i'm pleased to share that progress has been made for the items for which we went in camera for thank you and with that item 7 adjournment i'll look for a motion to adjourn Councillor van Mirberg and Councillor Hopkins all in favor by hand motion carries thanks everyone
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -388,9 +386,6 @@ Unanimous (6-0)
 **Nay (1):** [Paul Van Meerbergen](/councillors/current/p-van-meerbergen)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

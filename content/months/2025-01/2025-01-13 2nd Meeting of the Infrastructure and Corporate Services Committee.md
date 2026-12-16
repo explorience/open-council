@@ -659,8 +659,6 @@ Thank you, we are back from in camera, I'll go to Councilor Frank to report out.
 Thank you, we are adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -695,9 +693,6 @@ Thank you, we are adjourned.
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

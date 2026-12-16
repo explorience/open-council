@@ -1786,8 +1786,6 @@ Moved by Deputy Mayor Lewis, seconded by Councillor Hopkins. This is gonna be a 
 Closing the vote, motion carries, 15, 14 to zero. Thank you, we're adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -2018,9 +2016,6 @@ Unanimous (14-0)
 **Absent (1):** [Hadleigh McAlister](/councillors/current/h-mcalister)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

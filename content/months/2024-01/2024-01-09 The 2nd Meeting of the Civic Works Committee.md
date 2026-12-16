@@ -441,8 +441,6 @@ Councillor votes, yes. Housing the vote, the motion carries five to zero. Moving
 And we can do a hand vote for that. everyone is carried and thank you.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -458,9 +456,6 @@ And we can do a hand vote for that. everyone is carried and thank you.
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

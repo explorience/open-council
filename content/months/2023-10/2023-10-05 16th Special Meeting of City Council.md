@@ -1507,8 +1507,6 @@ With that, I'll look for a motion to adjourn. Moved by Councillor Frank, seconde
 We're adjourned. Thank you.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1838,9 +1836,6 @@ Unanimous (14-0)
 **Absent (1):** [Steve Hillier](/councillors/current/s-hillier)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

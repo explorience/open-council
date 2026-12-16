@@ -387,8 +387,6 @@ I'd like to report out on confidential session that progress was made on items 6
 It confirmed we are adjourned. Thank you, everyone, and wishing you a wonderful week.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -414,9 +412,6 @@ Unanimous (6-0)
 **✅ Motion Passed (6 to 0)**
 
 Unanimous (6-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

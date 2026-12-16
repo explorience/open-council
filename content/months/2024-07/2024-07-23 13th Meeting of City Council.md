@@ -4552,8 +4552,6 @@ Thank you, colleagues, for submitting your by-law items at a time. That's one of
 All those in favor of adjournment. That motion carries. We're adjourned. Thank you.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -5044,9 +5042,6 @@ Unanimous (14-0)
 **Absent (2):** [Hadleigh McAlister](/councillors/current/h-mcalister), [Sam Trosow](/councillors/current/s-trosow)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

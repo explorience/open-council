@@ -1277,8 +1277,6 @@ That leads us to deferred matters, additional business, none, conferring with co
 All those opposed? That motion carries.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1363,9 +1361,6 @@ Unanimous (5-0)
 **Nay (5):** [Hadleigh McAlister](/councillors/current/h-mcalister), [Peter Cuddy](/councillors/current/p-cuddy), [Jerry Pribil](/councillors/current/j-pribil), [Sam Trosow](/councillors/current/s-trosow), [David Ferreira](/councillors/current/d-ferreira)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

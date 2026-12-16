@@ -541,8 +541,6 @@ Moved by Councillor Stevenson, seconded by Councillor Ferrera, and we can do thi
 We stand adjourned. And for those who haven't had enough committee work today, planning and environment committee starts at 4 p.m.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -558,9 +556,6 @@ We stand adjourned. And for those who haven't had enough committee work today, p
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

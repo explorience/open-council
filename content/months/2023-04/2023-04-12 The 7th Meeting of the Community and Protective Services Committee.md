@@ -584,8 +584,6 @@ So it's not something that we can just say that anyone can do. There are a few d
 A hand vote of all in favor of adjournment. That passes. Thank you. Have a wonderful evening.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -631,9 +629,6 @@ Unanimous (5-0)
 **✅ Motion Passed (6 to 0)**
 
 Unanimous (6-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

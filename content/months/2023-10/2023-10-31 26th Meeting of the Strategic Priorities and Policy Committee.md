@@ -2324,8 +2324,6 @@ I'm happy to report out that progress was made on the three items for which we w
 Motion carries. We are adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -2466,9 +2464,6 @@ Unanimous (15-0)
 **Absent (2):** [Paul Van Meerbergen](/councillors/current/p-van-meerbergen), [Elizabeth Peloza](/councillors/current/e-peloza)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

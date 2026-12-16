@@ -1380,8 +1380,6 @@ Seconded by Councillor Lehman. Can we do a hand vote on this one? Hand vote, eve
 But thank you very much, committee. Good work.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1417,9 +1415,6 @@ Unanimous (4-0)
 **✅ Motion Passed (4 to 0)**
 
 Unanimous (4-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

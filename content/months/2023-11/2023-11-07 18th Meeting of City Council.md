@@ -2573,8 +2573,6 @@ Okay, two hands up over there. Go to Councillor van Mirbergen. All those in favo
 Motion carries. All right, thank you very much. We're adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -2782,9 +2780,6 @@ Unanimous (14-0)
 **Absent (1):** [Hadleigh McAlister](/councillors/current/h-mcalister)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

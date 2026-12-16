@@ -1373,8 +1373,6 @@ We wanna look at what are the other amenities there. We may be if this is where 
 Chairman. Okay, but I wanna...
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1556,9 +1554,6 @@ Unanimous (4-0)
 **Absent (2):** [Josh Morgan](/councillors/current/j-morgan), [Hadleigh McAlister](/councillors/current/h-mcalister)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

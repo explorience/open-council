@@ -1060,8 +1060,6 @@ Please go ahead, just to clarify, there's the vote in supporting the staff's rec
 Council Hopkins, all in favor? Thank you, have a great day, everyone. Motion carries.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1152,9 +1150,6 @@ Unanimous (4-0)
 **Nay (1):** [David Ferreira](/councillors/current/d-ferreira)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

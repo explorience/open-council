@@ -358,8 +358,6 @@ Okay, well, gotta get back in his good books. With that, we'll look for that mot
 Opposed? - Motion carries. Thank you everyone.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -385,9 +383,6 @@ Unanimous (4-0)
 **✅ Motion Passed (4 to 0)**
 
 Unanimous (4-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

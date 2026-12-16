@@ -427,8 +427,6 @@ All those in favor with a hand vote? That motion's passed. Colleagues, thanks fo
 Bye for now.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -493,9 +491,6 @@ Unanimous (12-0)
 **Absent (2):** [Steve Hillier](/councillors/current/s-hillier), [Michael van Holst](/councillors/former/m-van-holst)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

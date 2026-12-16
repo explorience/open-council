@@ -2630,8 +2630,6 @@ A German, we had a mover in Deputy Mayor Lewis. We have a seconder and Councilor
 Motion carries.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -2980,9 +2978,6 @@ Unanimous (15-0)
 **Nay (8):** [Josh Morgan](/councillors/current/j-morgan), [Shawn Lewis](/councillors/current/s-lewis), [Peter Cuddy](/councillors/current/p-cuddy), [Jerry Pribil](/councillors/current/j-pribil), [Corrine Rahman](/councillors/current/c-rahman), [Steve Lehman](/councillors/current/s-lehman), [Paul Van Meerbergen](/councillors/current/p-van-meerbergen), [Steve Hillier](/councillors/current/s-hillier)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

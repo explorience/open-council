@@ -1259,8 +1259,6 @@ Second it. Everybody. All those in favor? Motion carries.
 This meeting is adjourned. Bravo.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1336,9 +1334,6 @@ Unanimous (15-0)
 **✅ Motion Passed (15 to 0)**
 
 Unanimous (15-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

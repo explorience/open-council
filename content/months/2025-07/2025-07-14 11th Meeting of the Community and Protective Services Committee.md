@@ -1438,8 +1438,6 @@ And that leaves us to adjournment. So looking for our motion to adjourn. Moved b
 All those opposed, adjourned. Thank you.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1532,9 +1530,6 @@ Unanimous (5-0)
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

@@ -484,8 +484,6 @@ Seeing no questions or hands raised, I will call the question. Closing the vote,
 Motion carries. Thank you everyone and have a wonderful day.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -501,9 +499,6 @@ Motion carries. Thank you everyone and have a wonderful day.
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

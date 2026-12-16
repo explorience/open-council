@@ -1306,8 +1306,6 @@ At this point, our time together has come to an end and I'm looking for a motion
 Thank you to everyone in the gallery who stayed to the very end and for everyone online and to staff for a long night and I'm sorry, next time I'll do better and provide snacks. We're adjourned and I'll see you on the 13th for sure.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1401,9 +1399,6 @@ Unanimous (5-0)
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

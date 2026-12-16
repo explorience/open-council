@@ -601,8 +601,6 @@ Okay, we're back. I'm going to just go to Deputy Mayor Lewis to report out pleas
 So I'll move to her, Lewis seconded by Councillor Cutty and we'll have a hand vote on that. Motion carries. Thank you, and we'll see you back here in 45 minutes.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -648,9 +646,6 @@ Unanimous (6-0)
 **✅ Motion Passed (6 to 0)**
 
 Unanimous (6-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

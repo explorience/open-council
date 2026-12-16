@@ -1207,8 +1207,6 @@ Councillor Trossau, posing the vote, motion carries 15 to zero. Okay colleagues,
 We also require about 10 to 15 minutes for IT to shut down the law.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1343,9 +1341,6 @@ We also require about 10 to 15 minutes for IT to shut down the law.
 **✅ Motion Passed (15 to 0)**
 
 Unanimous (15-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

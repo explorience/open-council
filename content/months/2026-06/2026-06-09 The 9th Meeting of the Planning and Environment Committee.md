@@ -3068,7 +3068,6 @@ Good, that leaves a German. Councilor Stephen, are you moving to adjourn? Second
 Thank you.
 
 </details>
-<<<<<<< HEAD
 
 ---
 

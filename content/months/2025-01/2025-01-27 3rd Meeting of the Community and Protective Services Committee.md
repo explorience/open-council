@@ -851,8 +851,6 @@ Okay, that leads us to adjournment, so I'm looking for a mover to adjourn. Counc
 Motion carries, we're adjourned. Thank you.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -938,9 +936,6 @@ Unanimous (4-0)
 **✅ Motion Passed (4 to 0)**
 
 Unanimous (4-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

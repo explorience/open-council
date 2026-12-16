@@ -425,8 +425,6 @@ I have no deferred matters, additional business. We did a little bit of addition
 Seconded by Councilor Raman, a hand vote of all in favor. I'm told that passes, have a wonderful evening regardless of where your journeys may take, you may be safe.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -462,9 +460,6 @@ Unanimous (5-0)
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

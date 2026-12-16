@@ -3816,8 +3816,6 @@ I just need a motion to adjourn. I'll look for a mover and a seconder for that. 
 Close the votes, yes. Motion carries. All right, thank you.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -4466,9 +4464,6 @@ Unanimous (14-0)
 **Absent (1):** [Paul Van Meerbergen](/councillors/current/p-van-meerbergen)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

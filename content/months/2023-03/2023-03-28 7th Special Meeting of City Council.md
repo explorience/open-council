@@ -292,8 +292,6 @@ Motion carries. Thank you. We're adjourned. I'll just make one final reminder fo
 The meeting that you're, I think you're planning on being here for is the SPPC meeting which starts at four. That was a special council meeting for a one-on-one item agenda. So that meeting will begin at four p.m.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -309,9 +307,6 @@ The meeting that you're, I think you're planning on being here for is the SPPC m
 **✅ Motion Passed (15 to 0)**
 
 Unanimous (15-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

@@ -2059,8 +2059,6 @@ Deferred matters in additional business, I'll look for any additional business o
 All those in favor? Motion carries. All right, thank you very much.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -2172,9 +2170,6 @@ Unanimous (13-0)
 **Absent (2):** [Paul Van Meerbergen](/councillors/current/p-van-meerbergen), [Steve Hillier](/councillors/current/s-hillier)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

@@ -5812,8 +5812,6 @@ I look for a motion to adjourn. Councillor Stevenson, seconded by Councillor van
 Yes, motion carries. We are adjourned. All right, thank you very much.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -6880,9 +6878,6 @@ Unanimous (15-0)
 **Nay (2):** [Sam Trosow](/councillors/current/s-trosow), [Anna Hopkins](/councillors/current/a-hopkins)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

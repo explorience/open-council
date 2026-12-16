@@ -886,8 +886,6 @@ Mr. Saleh, okay, we're adjourned. Thanks very much. Thank you, Chair.
 Thank you, Mr. Chair.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -973,9 +971,6 @@ Unanimous (6-0)
 **✅ Motion Passed (6 to 0)**
 
 Unanimous (6-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

@@ -516,8 +516,6 @@ Okay, so now we are on the as amended main motion, looking for a move or a secon
 Okay, Councillor Stevenson, Councillor Cudi, all those in favor, hand vote, any opposed? Motion passes. Okay, thanks everyone, have a good day.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -578,9 +576,6 @@ Unanimous (5-0)
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

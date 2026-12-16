@@ -3620,8 +3620,6 @@ Moved by Councillor Stevenson, seconded by Councillor Cuddy. All those in favor 
 We are adjourned. Happy Valentine's Day.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -4225,9 +4223,6 @@ Unanimous (15-0)
 **Nay (1):** [Paul Van Meerbergen](/councillors/current/p-van-meerbergen)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

@@ -1244,8 +1244,6 @@ A hand vote of all in favor of adjournment. Okay, Sam, you would need to sit dow
 Motion carries four to zero. Thank you, we're adjourned to December 16th at council for final decision. Thank you.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1330,9 +1328,6 @@ Unanimous (4-0)
 **✅ Motion Passed (4 to 0)**
 
 Unanimous (4-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

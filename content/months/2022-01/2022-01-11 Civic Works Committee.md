@@ -781,8 +781,6 @@ Okay, that takes us to adjournment then, looking for a mover for adjournment. Mo
 Motion carries. Thank you everyone for your time and I wish you a wonderful week.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -808,9 +806,6 @@ Unanimous (6-0)
 **✅ Motion Passed (6 to 0)**
 
 Unanimous (6-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

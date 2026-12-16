@@ -2618,7 +2618,6 @@ So I think that's just a motion to adjourn. I'll look from motion to turn, Counc
 Thanks everyone. My apologies for the intermittent internet.
 
 </details>
-<<<<<<< HEAD
 
 ---
 

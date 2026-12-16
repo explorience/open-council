@@ -608,8 +608,6 @@ I'll turn to Councillor Frank to report. Thank you and I'm pleased to share that
 Thanks everyone.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -642,9 +640,6 @@ Thanks everyone.
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

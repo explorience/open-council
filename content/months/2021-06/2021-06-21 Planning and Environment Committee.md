@@ -1665,8 +1665,6 @@ For adjournment, and we're going to do this by hand. Move by Councillor Lewis, s
 Thank you very much. Great meeting everyone, take care. We will see you at SPPC on Wednesday. Great job, Chair Mayor.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1760,9 +1758,6 @@ Unanimous (5-0)
 **✅ Motion Passed (6 to 0)**
 
 Unanimous (6-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

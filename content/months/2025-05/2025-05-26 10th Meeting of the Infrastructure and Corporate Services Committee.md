@@ -1264,8 +1264,6 @@ Councilor Pribble, I think you did put your hand up. Okay, we did, okay, great. 
 Have a great day.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1401,9 +1399,6 @@ Unanimous (5-0)
 **Absent (1):** [Anna Hopkins](/councillors/current/a-hopkins)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

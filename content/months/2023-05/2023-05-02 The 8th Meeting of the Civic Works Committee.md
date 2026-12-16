@@ -224,8 +224,6 @@ And we've got Councilor McAllister and Councilor Cuddy with their hands up and l
 I don't think so. Take care everyone.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -261,9 +259,6 @@ Unanimous (4-0)
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

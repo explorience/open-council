@@ -936,8 +936,6 @@ Thank you. Thank you for confirming that and I appreciate that that is the recom
 Have a great rest of your day.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1029,9 +1027,6 @@ Unanimous (12-0)
 **Absent (2):** [Susan Stevenson](/councillors/current/s-stevenson), [Skylar Franke](/councillors/current/s-franke)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

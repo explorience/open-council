@@ -384,8 +384,6 @@ Moved by Councillor Pribble, seconded by Councillor Palosa. And we'll put that u
 That's carried. We're adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -411,9 +409,6 @@ Unanimous (4-0)
 **✅ Motion Passed (4 to 0)**
 
 Unanimous (4-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

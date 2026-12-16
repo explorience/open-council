@@ -1344,8 +1344,6 @@ What have we got? How have we got six votes? We only have five people here. (lau
 Thanks, folks. Thank you.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1371,9 +1369,6 @@ Unanimous (5-0)
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

@@ -2592,8 +2592,6 @@ I will look for a motion to adjourn. Moved by Councillor McAllister, seconded by
 Okay. Thanks for adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -2797,9 +2795,6 @@ Unanimous (15-0)
 **Nay (3):** [Susan Stevenson](/councillors/current/s-stevenson), [Sam Trosow](/councillors/current/s-trosow), [Paul Van Meerbergen](/councillors/current/p-van-meerbergen)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

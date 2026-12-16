@@ -691,8 +691,6 @@ Yes. Can you just use the mic, Councillor Ferrera, so the clerk can move on it. 
 We'll just need a moment to prepare for in camera. The clerk will need to make sure that the right people are in the Zoom meeting and then we'll be ready.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -728,9 +726,6 @@ Unanimous (6-0)
 **✅ Motion Passed (6 to 0)**
 
 Unanimous (6-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

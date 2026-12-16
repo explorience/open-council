@@ -1691,8 +1691,6 @@ The motion carries 14 to zero. Thank you, colleagues. So that concludes our agen
 All those in favor. Motion carries. Thank you, everyone. We're adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1782,9 +1780,6 @@ Unanimous (15-0)
 **✅ Motion Passed (14 to 0)**
 
 Unanimous (14-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

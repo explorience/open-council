@@ -342,8 +342,6 @@ Councillor Van Merbergen, if you want to start six and state your vote now, plea
 Concludes our official agenda for today, recognizing it's also in Indigenous History Month and Pride as it's now June. I wish everyone a good day and I will see you all again soon. Thank you.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -359,9 +357,6 @@ Concludes our official agenda for today, recognizing it's also in Indigenous His
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

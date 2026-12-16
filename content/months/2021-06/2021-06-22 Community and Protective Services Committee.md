@@ -636,8 +636,6 @@ Mr. Lewis. I will vote yes. Closing the vote.
 The motion carries six to zero.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -673,9 +671,6 @@ Unanimous (6-0)
 **✅ Motion Passed (6 to 0)**
 
 Unanimous (6-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

@@ -1001,8 +1001,6 @@ So that concludes the business at hand. I'll look for a motion to adjourned. Cou
 Thank you. Motion. Committee is adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1058,9 +1056,6 @@ Unanimous (5-0)
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

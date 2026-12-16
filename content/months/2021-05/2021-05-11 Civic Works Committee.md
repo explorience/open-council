@@ -704,8 +704,6 @@ Calling the question. Oh, yes, Chair. Closing the vote, the motion. Public feed 
 And just for committee members will be a couple of moments while we get the correct people into the meeting that we need to proceed.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -768,9 +766,6 @@ Unanimous (6-0)
 **Nay (1):** [Paul Van Meerbergen](/councillors/current/p-van-meerbergen)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

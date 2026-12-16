@@ -1462,8 +1462,6 @@ Okay, so we have no items for direction, deferred matters or additional business
 Thank you, we are adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1543,9 +1541,6 @@ Unanimous (5-0)
 **Nay (1):** [Steve Hillier](/councillors/current/s-hillier)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

@@ -2193,8 +2193,6 @@ I'll call the vote. Seeing the vote, the motion carries five to zero. Look for a
 Motion carries. Thank you, folks.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -2354,9 +2352,6 @@ Unanimous (6-0)
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

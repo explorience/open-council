@@ -1982,8 +1982,6 @@ Thank you, everyone, for sticking around. And I look for a motion to adjourn. Be
 Motion carries. Thanks everyone.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -2058,9 +2056,6 @@ Unanimous (4-0)
 **✅ Motion Passed (4 to 0)**
 
 Unanimous (4-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

@@ -600,8 +600,6 @@ And with that colleagues, we will look for a motion to adjourn. Moved by Council
 Have a great rest of your afternoon.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -671,9 +669,6 @@ Unanimous (6-0)
 **✅ Motion Passed (6 to 0)**
 
 Unanimous (6-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

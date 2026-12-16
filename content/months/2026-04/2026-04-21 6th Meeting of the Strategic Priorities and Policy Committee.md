@@ -1734,7 +1734,6 @@ And with that, we'll take a motion to adjourn. Councillor McAllister and Council
 Thanks, everyone.
 
 </details>
-<<<<<<< HEAD
 
 ---
 

@@ -867,8 +867,6 @@ And it's really quite an exciting awards opportunity for us to acknowledge the g
 Not aware of any other matters unless anyone has something then I'll just need someone to move and second adjournment moved by Councillor Lewis, seconded by Councillor Hillyer and we can just do a hand vote please. Thank you very much everyone and have a wonderful evening. Thank you. Thanks, good night.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -931,9 +929,6 @@ Unanimous (6-0)
 **✅ Motion Passed (6 to 0)**
 
 Unanimous (6-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

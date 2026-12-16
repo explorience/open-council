@@ -3030,8 +3030,6 @@ Thank you, and I see no further questions, we can proceed to vote, it was Counci
 Through the chair, the reason for going in camera tonight is a matter pertaining to advice that is subject to solicitor client privilege, including communications necessary for that purpose, from the solicitor and officers and employees of the corporation. The subject matter pertains to litigation or potential litigation with respect to an appeal at the Ontario Land Tribunal, and for the purpose of providing instructions and directions to officers and employees of the corporation. And I am looking for a motion to go in camera, moved by Councillor Lehman, seconded by Councillor Lewis, And do we need a-- can we do a--
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -3194,9 +3192,6 @@ Unanimous (5-0)
 **Absent (1):** [Ed Holder](/councillors/former/e-holder)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

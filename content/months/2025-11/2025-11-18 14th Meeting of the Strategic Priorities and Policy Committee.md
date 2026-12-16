@@ -867,8 +867,6 @@ Okay for any other speakers seeing none I will ask the clerk to open the vote vo
 I sort of hear but I just wanted to say there's a couple significant birthdays in the room and I just wanted to request maybe a happy birthday for Mr. Parity and a belated birthday from this standard date over there. They both asked they both asked for a short budget meeting tonight.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -973,9 +971,6 @@ Unanimous (15-0)
 **Absent (1):** [Elizabeth Peloza](/councillors/current/e-peloza)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

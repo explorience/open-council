@@ -1904,8 +1904,6 @@ That takes care of that housekeeping measure, so we are just left with a motion 
 Thank you, everyone, and thank you for your patience as I chaired us through a rather long peck for the first time today.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -2010,9 +2008,6 @@ Unanimous (4-0)
 **✅ Motion Passed (4 to 0)**
 
 Unanimous (4-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

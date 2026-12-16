@@ -832,8 +832,6 @@ And we are into adjournment. So can I get a motion to adjourn? Councillor Cuddy,
 Motion carries. Thank you, everyone. I'll get after you.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -883,9 +881,6 @@ Motion carries. Thank you, everyone. I'll get after you.
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

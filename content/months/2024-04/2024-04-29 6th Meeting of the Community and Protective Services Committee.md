@@ -675,8 +675,6 @@ Deferred matters in additional business. I am not aware of any but looking to se
 Moved by Councillor Travsau, seconded by Councillor Ferrera and a hand vote is in favor of all in favor of adjournment today. The clerk has deemed that carried. Thank you everyone and have a wonderful day.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -759,9 +757,6 @@ Unanimous (5-0)
 **✅ Motion Passed (4 to 0)**
 
 Unanimous (4-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

@@ -617,8 +617,6 @@ The adjournment. I would need a mover. Councillor Ferra, a seconder and Councill
 That's carried, thank you. Have a good afternoon. We are adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -678,9 +676,6 @@ Unanimous (5-0)
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

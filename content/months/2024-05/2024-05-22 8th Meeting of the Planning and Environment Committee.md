@@ -1611,8 +1611,6 @@ We're now at a Germano look promotion to adjourned. Deputy Mayor and Councilor A
 Thanks, folks. We're adjourned. Thanks. Yeah, thank you.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1682,9 +1680,6 @@ Unanimous (5-0)
 **Nay (1):** [Corrine Rahman](/councillors/current/c-rahman)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

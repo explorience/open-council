@@ -1897,8 +1897,6 @@ We have nothing to be considered within a confidential session this evening, whi
 Motion carries. Thank you, we are adjourned. Maybe mine, although they're definitely mine. Thank you.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1934,9 +1932,6 @@ Unanimous (14-0)
 **✅ Motion Passed (13 to 0)**
 
 Unanimous (13-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

@@ -2597,8 +2597,6 @@ Okay, take a scare of our scheduled items. There are no items for direction. No 
 Deputy Mayor Lewis, seconded by Councilor Raman, the hand vote sufficient. Thank you everyone, thank you staff. And thank you for those that stayed in the gallery. We are adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -2725,9 +2723,6 @@ Unanimous (5-0)
 **✅ Motion Passed (6 to 0)**
 
 Unanimous (6-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

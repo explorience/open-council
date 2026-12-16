@@ -348,8 +348,6 @@ Councillor ramen. Thank you. Once again, everyone. That was a super efficient me
 Thank you. vote those in favor any opposed now we're good thank you thank you
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -365,9 +363,6 @@ Thank you. vote those in favor any opposed now we're good thank you thank you
 **✅ Motion Passed (4 to 0)**
 
 Unanimous (4-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

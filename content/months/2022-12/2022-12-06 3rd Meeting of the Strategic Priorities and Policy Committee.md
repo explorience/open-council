@@ -1191,8 +1191,6 @@ We'll look for a motion to adjourn. Moved by Councillor Ferrer and seconded by C
 Thank you everyone. Thank you everyone.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1255,9 +1253,6 @@ Unanimous (15-0)
 **Nay (1):** [Paul Van Meerbergen](/councillors/current/p-van-meerbergen)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

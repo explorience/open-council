@@ -382,8 +382,6 @@ The September 11th, 2023, meeting of the Corporate Services Committee, the commi
 Moved by Councilor Stevenson, seconded by Councilor Ferreira. Are you sure you wanna adjourn, Councilor? Okay, and by hand, then all those in favor. Closing the vote.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -409,9 +407,6 @@ Unanimous (4-0)
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

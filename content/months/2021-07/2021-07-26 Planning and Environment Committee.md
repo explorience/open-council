@@ -3040,8 +3040,6 @@ So thank you very much, enjoy the rest of your evening. What's left of it? Thank
 Good night, thank you, Chair. Thanks folks, good night.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -3168,9 +3166,6 @@ Unanimous (6-0)
 **✅ Motion Passed (6 to 0)**
 
 Unanimous (6-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

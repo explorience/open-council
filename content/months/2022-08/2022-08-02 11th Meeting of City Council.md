@@ -3821,8 +3821,6 @@ And with that, I'm going to look for a motion to adjourn. See Councilor Fife Mil
 So screen's on and since it's okay, those who want to adjourn. And that motion carries. Thanks very much. We will see you as we see you.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -4128,9 +4126,6 @@ Unanimous (14-0)
 **✅ Motion Passed (14 to 0)**
 
 Unanimous (14-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

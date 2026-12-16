@@ -1066,8 +1066,6 @@ Councillor Turner. I say I always look to Councillor Turner for this 'cause he l
 So with that, all those in favor? Show of hands, please. Motion's carried. Meeting adjourned, thank you all.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1102,9 +1100,6 @@ So with that, all those in favor? Show of hands, please. Motion's carried. Meeti
 **✅ Motion Passed (12 to 0)**
 
 Unanimous (12-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

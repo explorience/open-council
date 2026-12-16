@@ -682,8 +682,6 @@ So look for a motion to adjourn. I see a Councillor Van Mirberg and I see Counci
 Motion's carried. Meeting adjourned at 526. Thank you all.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -746,9 +744,6 @@ Unanimous (15-0)
 **Nay (3):** [Anna Hopkins](/councillors/current/a-hopkins), [Paul Van Meerbergen](/councillors/current/p-van-meerbergen), [Stephen Turner](/councillors/former/s-turner)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

@@ -637,8 +637,6 @@ Looking for a motion to adjourn. Councillor Frank seconded by. Councillor Pribbl
 Thank you, Councillor Ferreira. And with that, I adjourn the meeting.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -664,9 +662,6 @@ Unanimous (5-0)
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

@@ -2419,8 +2419,6 @@ I vote yes, vote yes. Councillor van Merebergen. Councillor van Merebergen, mark
 Thank you, I'll see you here at 9.30 to continue with item 3.11.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -2672,9 +2670,6 @@ Unanimous (15-0)
 **Absent (1):** [Paul Van Meerbergen](/councillors/current/p-van-meerbergen)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

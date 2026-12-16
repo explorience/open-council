@@ -479,8 +479,6 @@ We'll do this one by hand. All those in favor of adjournment. Motion carries. Al
 And if you celebrate going Black Friday shopping, I hope you have a good time doing that today too. So thanks so much and we'll see you next time.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -572,9 +570,6 @@ Unanimous (12-0)
 **Absent (3):** [Anna Hopkins](/councillors/current/a-hopkins), [Skylar Franke](/councillors/current/s-franke), [Elizabeth Peloza](/councillors/current/e-peloza)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

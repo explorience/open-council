@@ -3419,8 +3419,6 @@ Closing the vote motion carries 11 to 1. Okay that brings the conclusion of the 
 All those in favor of adjournment? Motion carries. All right we're adjourned thank you.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -3792,9 +3790,6 @@ Unanimous (14-0)
 **Absent (3):** [Susan Stevenson](/councillors/current/s-stevenson), [Anna Hopkins](/councillors/current/a-hopkins), [Elizabeth Peloza](/councillors/current/e-peloza)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

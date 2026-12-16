@@ -3186,8 +3186,6 @@ Okay that concludes by-laws the only thing left is a adjournment. I'll look for 
 No motion carries. Okay we're adjourned thank you.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -3652,9 +3650,6 @@ Unanimous (14-0)
 **Absent (1):** [Susan Stevenson](/councillors/current/s-stevenson)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

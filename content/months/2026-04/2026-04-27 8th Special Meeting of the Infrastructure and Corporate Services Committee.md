@@ -38,8 +38,6 @@ Closing the vote, motion carries four to zero. Okay, great, thank you everyone. 
 All those in favor, any opposed? Motion carries. Okay, thanks everyone, have a good day. Thank you.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -55,9 +53,6 @@ All those in favor, any opposed? Motion carries. Okay, thanks everyone, have a g
 **✅ Motion Passed (4 to 0)**
 
 Unanimous (4-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

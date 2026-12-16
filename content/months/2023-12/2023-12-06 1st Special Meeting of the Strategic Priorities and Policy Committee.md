@@ -518,8 +518,6 @@ Recording stopped. Back in public session, I'm going to ask Councilor Raman to r
 Moved by Councilor Cuddy, seconded by Councilor Stevenson. All those in favor, any opposed? Motion carries. All right, thank you, we're adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -544,9 +542,6 @@ Moved by Councilor Cuddy, seconded by Councilor Stevenson. All those in favor, a
 **Absent (1):** [Steve Hillier](/councillors/current/s-hillier)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

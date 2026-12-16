@@ -135,8 +135,6 @@ I will vote yes. Seeing the vote, the motion carries, five to zero. Thank you, l
 Moved by Councilor Preble, seconded by Councilor Ferreira. A hand vote or a verbal vote of all those in favor of adjournment. I vote yes, motion carries. Thank you again to staff and committee for making this special meeting possible to meet government deadlines, and I wish you all a wonderful day.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -152,9 +150,6 @@ Moved by Councilor Preble, seconded by Councilor Ferreira. A hand vote or a verb
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

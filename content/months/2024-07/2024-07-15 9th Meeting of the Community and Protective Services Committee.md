@@ -1533,8 +1533,6 @@ We can do this by hand. I'm looking for a mover to adjourn. Moved by Councillor 
 All in favor, opposed? That motion carries. We're adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1638,9 +1636,6 @@ Unanimous (4-0)
 **✅ Motion Passed (4 to 0)**
 
 Unanimous (4-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

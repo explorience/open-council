@@ -1646,7 +1646,6 @@ I'm also happy to report that it was the mayor's birthday yesterday, happy birth
 Thank you everyone, have a good evening.
 
 </details>
-<<<<<<< HEAD
 
 ---
 

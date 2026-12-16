@@ -1061,8 +1061,6 @@ Thank you, I'm pleased to announce that we made huge progress for the items for 
 Thank you, everyone.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1163,9 +1161,6 @@ Unanimous (6-0)
 **Nay (4):** [Josh Morgan](/councillors/current/j-morgan), [Corrine Rahman](/councillors/current/c-rahman), [Paul Van Meerbergen](/councillors/current/p-van-meerbergen), [Skylar Franke](/councillors/current/s-franke)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

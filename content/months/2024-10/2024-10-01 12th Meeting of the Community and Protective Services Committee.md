@@ -368,8 +368,6 @@ Chair, reporting out from confidential session that the three items identified o
 Okay, the hand vote, all those in favor for adjournment? All those opposed? That motion carries. We're adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -395,9 +393,6 @@ Unanimous (3-0)
 **✅ Motion Passed (3 to 0)**
 
 Unanimous (3-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

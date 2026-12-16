@@ -1312,8 +1312,6 @@ Moved by Councilor McAllister, seconded by Councilor Stevenson. But we can do th
 Okay, we're adjourned, thank you very much.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1407,9 +1405,6 @@ Unanimous (15-0)
 **✅ Motion Passed (15 to 0)**
 
 Unanimous (15-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

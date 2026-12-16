@@ -455,8 +455,6 @@ So committee members, I will look for a motion to adjourn. He wants to stay. Oka
 All those in favor, we can do this by hand. Motion's carried. Thank you, everyone. And if you're keen on continuing committee work planning and environment committee starts at four.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -489,9 +487,6 @@ Unanimous (6-0)
 **Nay (2):** [Shawn Lewis](/councillors/current/s-lewis), [John Fyfe-Millar](/councillors/former/j-fyfe-millar)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

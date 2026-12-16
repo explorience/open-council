@@ -3224,8 +3224,6 @@ So we only have item seven left on the agenda, which is a motion to adjourn. And
 Motion carries. Thank you, everyone. We are adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -3583,9 +3581,6 @@ Unanimous (15-0)
 **✅ Motion Passed (15 to 0)**
 
 Unanimous (15-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

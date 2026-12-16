@@ -301,8 +301,6 @@ Those in the vote, motion carries 14 to zero. Okay, that concludes bylaws. I jus
 Mad motion carries. All right, we're adjourned. Thank you.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -318,9 +316,6 @@ Mad motion carries. All right, we're adjourned. Thank you.
 **✅ Motion Passed (14 to 0)**
 
 Unanimous (14-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

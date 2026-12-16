@@ -862,8 +862,6 @@ Thank you, I'll go to Councillor McAllister to report out. Thank you through the
 Councillor Cuddy, Councillor Trozzo, hand vote. Thank you, that is carried. Thank you everyone for a productive meeting.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -945,9 +943,6 @@ Unanimous (5-0)
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

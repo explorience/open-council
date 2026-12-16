@@ -440,8 +440,6 @@ And that's our full agenda colleague, so we just need a motion to adjourn. Moved
 And for those at Planning and Environment Committee, we will see you at 4 p.m. for everyone else. Have a great day.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -487,9 +485,6 @@ Unanimous (6-0)
 **✅ Motion Passed (6 to 0)**
 
 Unanimous (6-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

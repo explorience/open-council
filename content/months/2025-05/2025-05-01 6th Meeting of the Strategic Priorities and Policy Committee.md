@@ -980,8 +980,6 @@ So I just need a motion to adjourn and Councillor Hopkins and Hillier on that on
 We are adjourned. Have a great rest of your day and go Leafs go.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1065,9 +1063,6 @@ Unanimous (14-0)
 **✅ Motion Passed (14 to 0)**
 
 Unanimous (14-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

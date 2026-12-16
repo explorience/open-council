@@ -107,8 +107,6 @@ That concludes the agenda for the eighth and special meeting of the Corporate Se
 The motion's passed. Thank you, everyone. And there's two special meetings today, so if you're really wanting to get some more committee work in, civic works is at 1 p.m.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -124,9 +122,6 @@ The motion's passed. Thank you, everyone. And there's two special meetings today
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

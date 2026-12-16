@@ -3948,8 +3948,6 @@ We're gonna do that by hand. All those in favor of adjournment. Close the vote y
 All right, thank you, we're adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -4425,9 +4423,6 @@ Unanimous (13-0)
 **Absent (1):** [Steve Lehman](/councillors/current/s-lehman)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

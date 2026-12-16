@@ -775,8 +775,6 @@ Okay, seeing no additional business, we have a German to look for a motion to ad
 Thanks for your work today.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -809,9 +807,6 @@ Thanks for your work today.
 **✅ Motion Passed (14 to 0)**
 
 Unanimous (14-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

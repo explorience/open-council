@@ -2095,7 +2095,6 @@ Motion carries 14 to zero. And second reading on that set of by-laws, any discus
 Third and final reading for that set of bylaws and on this one the third reading of bill 19 which is a drainage bylaw so same mover and seconder for all that plus the third reading of the other bylaw will open this final reading for voting. Motion carries 14 to 0. Okay that's it that means I just need a motion to adjourn. Councillor McAllister seconded by Councillor ramen we can use by hand all those in favor of adjournment thank you we're adjourned.
 
 </details>
-<<<<<<< HEAD
 
 ---
 

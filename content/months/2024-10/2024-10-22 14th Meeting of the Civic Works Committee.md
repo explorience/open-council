@@ -471,8 +471,6 @@ And moving on, we have no items for direction, deferred matters, additional busi
 Thanks everyone.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -508,9 +506,6 @@ Unanimous (5-0)
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

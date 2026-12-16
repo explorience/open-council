@@ -4340,8 +4340,6 @@ Schultz and his team for all of their hard work, often wordsmithing things for u
 Okay, a motion to adjourn moved by Deputy Mayor Lewis, seconded by Councillor Cady. All those in favor of adjournment? A motion carries. Thank you, we're adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -5060,9 +5058,6 @@ Unanimous (15-0)
 **Nay (1):** [Corrine Rahman](/councillors/current/c-rahman)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

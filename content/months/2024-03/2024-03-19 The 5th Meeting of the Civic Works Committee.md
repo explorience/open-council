@@ -954,8 +954,6 @@ Thank you. Moving on, I've not made aware of any deferred matters or additional 
 Can we do a hand vote? Thanks everyone.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1001,9 +999,6 @@ Unanimous (5-0)
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

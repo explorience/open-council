@@ -274,8 +274,6 @@ Thank you again. And now I will look for a motion to adjourn. Move by incoming C
 Motion carries. Thank you colleagues, for those who are not done with committee work today, planning and environment committee, we'll start at four p.m.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -301,9 +299,6 @@ Unanimous (5-0)
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

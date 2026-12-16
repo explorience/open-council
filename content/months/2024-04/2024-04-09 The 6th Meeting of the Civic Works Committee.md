@@ -382,8 +382,6 @@ And looking for an adjournment. Councillor Frank, seconded. Bye. Councillor Prib
 We can do this as a hand vote. That's carried. Have a great day, everyone.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -399,9 +397,6 @@ We can do this as a hand vote. That's carried. Have a great day, everyone.
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

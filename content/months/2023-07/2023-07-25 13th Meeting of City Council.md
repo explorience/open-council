@@ -6440,8 +6440,6 @@ Thank you very much. We appreciate you getting claps, so we'll be faster in the 
 We'll do this by hand, all those in favour of adjournment. That motion carries. We're adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -7270,9 +7268,6 @@ Unanimous (13-0)
 **Absent (3):** [Peter Cuddy](/councillors/current/p-cuddy), [Paul Van Meerbergen](/councillors/current/p-van-meerbergen), [Elizabeth Peloza](/councillors/current/e-peloza)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

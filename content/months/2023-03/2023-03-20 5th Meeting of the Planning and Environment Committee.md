@@ -674,8 +674,6 @@ We have motion as we moved and seconded, I will call the vote. Opposing the vote
 All in favor, hand vote, meeting is adjourned, thank you everyone.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -720,9 +718,6 @@ Unanimous (5-0)
 **Absent (1):** [Josh Morgan](/councillors/current/j-morgan)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

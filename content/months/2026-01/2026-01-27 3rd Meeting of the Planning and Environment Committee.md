@@ -2602,8 +2602,6 @@ I'm saying the vote, the motion carries 4-0. Thank you, so that leaves the Germa
 Thank you, Moshe, or adjourned. Just before.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -2678,9 +2676,6 @@ Unanimous (4-0)
 **✅ Motion Passed (4 to 0)**
 
 Unanimous (4-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

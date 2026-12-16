@@ -3534,8 +3534,6 @@ And with that, I would entertain a motion to adjourn. Councillor Van Neill, Mere
 That motion's carried. Thank you, we're adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -4372,9 +4370,6 @@ Unanimous (15-0)
 **✅ Motion Passed (15 to 0)**
 
 Unanimous (15-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

@@ -429,8 +429,6 @@ And this one we can call by hand, all those in favor. Closing the vote, motion p
 with the Planning and Environment Committee.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -485,9 +483,6 @@ Unanimous (5-0)
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

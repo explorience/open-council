@@ -888,8 +888,6 @@ Is that up on the screen or maybe we'll vote by hand, see a lot of, yeah, that's
 Chair.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -955,9 +953,6 @@ Unanimous (6-0)
 **✅ Motion Passed (6 to 0)**
 
 Unanimous (6-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

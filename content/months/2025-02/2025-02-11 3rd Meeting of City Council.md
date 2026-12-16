@@ -2210,8 +2210,6 @@ Sorry, just a minor glitch. We're good looking for a motion to adjourn. Councilo
 All those in favor. Thank you, everyone. We are adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -2450,9 +2448,6 @@ Unanimous (11-0)
 **✅ Motion Passed (10 to 0)**
 
 Unanimous (10-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

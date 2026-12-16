@@ -932,8 +932,6 @@ And with that, I'll look for motion to adjourn. Councilor Turner, second by Coun
 Thank you, colleagues, staff meeting adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -949,9 +947,6 @@ Thank you, colleagues, staff meeting adjourned.
 **✅ Motion Passed (13 to 0)**
 
 Unanimous (13-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

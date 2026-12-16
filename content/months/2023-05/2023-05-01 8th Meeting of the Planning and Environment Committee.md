@@ -870,8 +870,6 @@ Thank you. I'll look for a motion to adjourn. Councillor Frank, seconded by Coun
 We are adjourned. Thank you.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -907,9 +905,6 @@ Unanimous (5-0)
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

@@ -716,8 +716,6 @@ I'll ask Councilor McAllister to report out please. Thank you, through the chair
 Everyone have a great day. Recording stopped.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -797,9 +795,6 @@ Unanimous (5-0)
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

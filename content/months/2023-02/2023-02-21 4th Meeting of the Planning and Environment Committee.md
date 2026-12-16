@@ -901,8 +901,6 @@ I really do appreciate, he's very frank sometimes, and I do agree, we have a num
 Thank you, we have no deferred matters or additional business, and I'll look for a motion for adjournment. Councillor Frank, second. All right, Councillor Lewis, hand vote, on favor. Thank you, adjourned, thanks folks.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -948,9 +946,6 @@ Unanimous (5-0)
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

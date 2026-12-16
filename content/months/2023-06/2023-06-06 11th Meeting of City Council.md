@@ -3066,8 +3066,6 @@ Moved by Councillor Troceau, seconded by Councillor McAllister. We do this by ha
 Hope to see you at the vigil tonight.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -3488,9 +3486,6 @@ Unanimous (13-0)
 **Absent (2):** [Susan Stevenson](/councillors/current/s-stevenson), [Elizabeth Peloza](/councillors/current/e-peloza)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

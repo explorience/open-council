@@ -1928,8 +1928,6 @@ There are no deferred matters. I don't see any additional business, okay. We'll 
 All those in favor by hand for adjournment. Motion's passed. Okay, thank you, we're adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -2136,9 +2134,6 @@ Unanimous (13-0)
 **Absent (3):** [Hadleigh McAlister](/councillors/current/h-mcalister), [Susan Stevenson](/councillors/current/s-stevenson), [Paul Van Meerbergen](/councillors/current/p-van-meerbergen)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

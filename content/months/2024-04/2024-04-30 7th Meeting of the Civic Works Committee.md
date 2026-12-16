@@ -666,8 +666,6 @@ It, to me, it's something that we can go forward with, and that is all for now. 
 I see none, and I'm looking forward to a German. Councillor Ferrer is seconded by Councillor Frank. We vote, hand vote, that's carried. Thank you, everyone.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -710,9 +708,6 @@ Unanimous (5-0)
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

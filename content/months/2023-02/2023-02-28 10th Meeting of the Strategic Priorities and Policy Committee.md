@@ -2429,8 +2429,6 @@ So thank you for your work today with that. I will entertain a motion to adjourn
 That motion's passed. All right, thank you very much. We're adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -2691,9 +2689,6 @@ Unanimous (13-0)
 **Absent (2):** [Sam Trosow](/councillors/current/s-trosow), [Paul Van Meerbergen](/councillors/current/p-van-meerbergen)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

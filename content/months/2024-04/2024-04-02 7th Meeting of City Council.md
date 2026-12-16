@@ -4101,8 +4101,6 @@ Wait, any opposed? Deputy Mayor didn't vote. Is it okay? It still carries.
 Okay, all right, we're adjourned. Thank you.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -4665,9 +4663,6 @@ Unanimous (12-0)
 **Absent (3):** [Hadleigh McAlister](/councillors/current/h-mcalister), [Susan Stevenson](/councillors/current/s-stevenson), [Elizabeth Peloza](/councillors/current/e-peloza)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

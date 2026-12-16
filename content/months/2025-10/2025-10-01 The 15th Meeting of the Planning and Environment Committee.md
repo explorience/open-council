@@ -1701,8 +1701,6 @@ That brings us to the end of the agenda. I'll look for a motion to adjourn. Coun
 Motion carries. Means adjourned. Thank you.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1812,9 +1810,6 @@ Unanimous (5-0)
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

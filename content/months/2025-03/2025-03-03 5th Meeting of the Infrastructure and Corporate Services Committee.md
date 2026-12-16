@@ -312,8 +312,6 @@ Sorry, Councilor Hopkins, go ahead. Oh, just for motion to observe, okay. Counci
 Motion carries. Thanks everyone, have a great day.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -349,9 +347,6 @@ Unanimous (5-0)
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

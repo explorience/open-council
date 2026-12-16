@@ -640,8 +640,6 @@ Thank you, Councillor Hamou. That leaves just a motion to adjourn as our final i
 And we can do that by hand, all those in favor. Thank you colleagues, we're adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -714,9 +712,6 @@ Unanimous (6-0)
 **✅ Motion Passed (6 to 0)**
 
 Unanimous (6-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

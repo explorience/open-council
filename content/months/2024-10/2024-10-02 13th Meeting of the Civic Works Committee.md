@@ -592,8 +592,6 @@ And I can report that progress has made in our in-camera session. Thank you for 
 Can we do a hand vote on that? Hand vote. Thanks everyone.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -619,9 +617,6 @@ Unanimous (3-0)
 **✅ Motion Passed (3 to 0)**
 
 Unanimous (3-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

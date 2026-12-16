@@ -3044,8 +3044,6 @@ So look for a motion to adjourn. Councillor Cuddy, seconded by Councillor Steven
 All right, thank you very much. We're adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -3304,9 +3302,6 @@ Unanimous (15-0)
 **Nay (3):** [Sam Trosow](/councillors/current/s-trosow), [Corrine Rahman](/councillors/current/c-rahman), [Anna Hopkins](/councillors/current/a-hopkins)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

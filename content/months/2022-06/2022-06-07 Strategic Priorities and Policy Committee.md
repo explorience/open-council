@@ -1711,8 +1711,6 @@ Screen's on please. All those in favor? Councillor Turner. That motion's carried
 Thank you. Motion to adjourn is a successful meeting adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1748,9 +1746,6 @@ Unanimous (13-0)
 **✅ Motion Passed (15 to 0)**
 
 Unanimous (15-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

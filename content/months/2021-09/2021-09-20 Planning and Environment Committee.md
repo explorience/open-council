@@ -751,8 +751,6 @@ Chairman the urban design element was dealt with through staff last fall through
 chair i'm prepared to receive and file i'm not prepared to uh as a committee endorse their recommendations on on heritage designation on those two properties frankly there's not enough information in their report for me to make a decision on that yes committee chair i just want to point out that this matter has been dealt with previously and there is a big difference between receiving and filing going separately to endorse actions taken from a committee i will uh i gonna let the motion receive and file stand and uh we'll vote on that closing the vote the motion carries 4 to 0 all right and now we have uh matters traditional business we have confidential matters so i'm looking for a motion to go into confidential session for the first two reasons enunciated we're no longer uh meeting on the third matter which is litigation potential litigation so if i could get that motion moved by councilor hopkins seconded by councilor layman and i'll call the vote uh voting by hand and we're going to go into confidential session and i'll just they'll just take a moment
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -798,9 +796,6 @@ Unanimous (4-0)
 **✅ Motion Passed (4 to 0)**
 
 Unanimous (4-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

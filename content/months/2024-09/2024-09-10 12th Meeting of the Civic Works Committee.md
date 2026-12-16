@@ -267,8 +267,6 @@ There are none, items for direction. There are none, deferred matters, additiona
 Moved by Councillor Trussell and seconded by Councillor Frank. Can we do a hand vote? All those in favor, have a great day, everyone.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -284,9 +282,6 @@ Moved by Councillor Trussell and seconded by Councillor Frank. Can we do a hand 
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

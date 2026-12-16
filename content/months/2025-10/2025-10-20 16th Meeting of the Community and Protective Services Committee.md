@@ -1352,8 +1352,6 @@ That leaves us to adjournment looking for a motion to adjourn. Move by Councillo
 That motion carries. We're adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1449,9 +1447,6 @@ Unanimous (5-0)
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

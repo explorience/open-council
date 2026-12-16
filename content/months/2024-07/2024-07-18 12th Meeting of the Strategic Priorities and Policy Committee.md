@@ -3326,8 +3326,6 @@ Absolutely, thank God, thank you. You saved all your speaking time tonight for t
 Motion carries. We are adjourned and I appreciate the media voting to adjourn as well.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -3835,9 +3833,6 @@ Unanimous (12-0)
 **Absent (4):** [Steve Lehman](/councillors/current/s-lehman), [Skylar Franke](/councillors/current/s-franke), [Elizabeth Peloza](/councillors/current/e-peloza), [Steve Hillier](/councillors/current/s-hillier)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

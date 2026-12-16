@@ -1780,8 +1780,6 @@ the day before so they can come in, the clerk's as a courtesy to colleagues that
 I'm looking for a seconder and Councillor Stevenson. Okay, a hand votes okay, so all in favor of that recess. And that motion carries. Thank you and your snack is waiting in the side room.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -2003,9 +2001,6 @@ Unanimous (15-0)
 **Nay (4):** [Shawn Lewis](/councillors/current/s-lewis), [Peter Cuddy](/councillors/current/p-cuddy), [Susan Stevenson](/councillors/current/s-stevenson), [David Ferreira](/councillors/current/d-ferreira)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

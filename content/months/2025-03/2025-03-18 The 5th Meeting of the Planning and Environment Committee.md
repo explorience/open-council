@@ -1600,8 +1600,6 @@ Motion to adjourn. Councillor Cudi seconded by Councillor Palosa. And vote. All 
 Motion carries. Thank you folks. Thanks for giving me the good hints.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1721,9 +1719,6 @@ Unanimous (5-0)
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

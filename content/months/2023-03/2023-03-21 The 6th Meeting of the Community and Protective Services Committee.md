@@ -869,8 +869,6 @@ And I just want to, working with councillor Frank too, I know she's been watchin
 Thank you, that moved us into deferred matters and additional business, I haven't been made aware of any, but checking to see if there is any. Okay, seeing none, that would move us into an adjournment, which I would need a mover and a seconder, moved by councillor Stevenson, seconded by councillor Pribble, hand vote of all in favour of adjournment. I was told yes, that counts. So thank you and have a wonderful day, and we'll see you again soon.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -936,9 +934,6 @@ Unanimous (5-0)
 **✅ Motion Passed (6 to 0)**
 
 Unanimous (6-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

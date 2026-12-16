@@ -184,8 +184,6 @@ We have no deferred matters, no additional business. So with that, I'll look for
 Closing the vote, the motion's passed 15 to zero. Clearly meeting adjourned. We'll see you all back at four o'clock. Thank you.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -201,9 +199,6 @@ Closing the vote, the motion's passed 15 to zero. Clearly meeting adjourned. We'
 **✅ Motion Passed (15 to 0)**
 
 Unanimous (15-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

@@ -414,8 +414,6 @@ And that's moved by Councillor Fife-Milar and seconded by Councillor Hamou. And 
 This is normally the point in the meeting where I say if you're looking for another committee, PEC starts at four, but there's no PEC tonight. So happy Halloween.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -461,9 +459,6 @@ Unanimous (5-0)
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

@@ -501,8 +501,6 @@ Thank you very much. All those in favor of adjourning? That's carried, three zer
 Recording stopped.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -528,9 +526,6 @@ Unanimous (3-0)
 **✅ Motion Passed (3 to 0)**
 
 Unanimous (3-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

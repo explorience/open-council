@@ -779,8 +779,6 @@ Thank you. I'll report that progress was made on the items we went in camera for
 And now we'll look for a motion to adjourn, and Councilor Cuddy was quick on that one too, and Mayor Morgan was ready to second that one, so we will call the question, all those in favor. Motion carries. Thank you, colleagues. And for those traveling to AMO, we will see you all in Ottawa.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -815,9 +813,6 @@ And now we'll look for a motion to adjourn, and Councilor Cuddy was quick on tha
 **✅ Motion Passed (12 to 0)**
 
 Unanimous (12-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

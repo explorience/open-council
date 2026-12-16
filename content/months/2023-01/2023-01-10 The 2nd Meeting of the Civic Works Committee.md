@@ -467,8 +467,6 @@ Thanks for your patience, everyone, with that last addition to the motion. With 
 I hope you have a great, a good rest of your afternoon, and I hope to see some of you in committee later. Thanks.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -484,9 +482,6 @@ I hope you have a great, a good rest of your afternoon, and I hope to see some o
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

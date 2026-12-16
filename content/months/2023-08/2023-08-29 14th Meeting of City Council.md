@@ -4006,8 +4006,6 @@ Supposed to vote. Yes, closing the vote. Motion carries 13 to 0 with one recuse.
 With violence complete, we need a motion to adjourn moved by Councilor Stevenson seconded by Councilor Cuddy. All those in favor of adjournment. We are adjourned, thank you very much.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -4342,9 +4340,6 @@ Unanimous (15-0)
 **Absent (1):** [Paul Van Meerbergen](/councillors/current/p-van-meerbergen)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

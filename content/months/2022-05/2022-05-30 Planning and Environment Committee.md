@@ -1346,8 +1346,6 @@ Opposed in the vote. The motion carries five to zero. Thank you. Everyone, good 
 Good night.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1382,9 +1380,6 @@ Unanimous (5-0)
 **Absent (1):** [Steve Lehman](/councillors/current/s-lehman)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

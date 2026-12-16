@@ -1920,8 +1920,6 @@ You may not agree with each other, but having your presence and your work here o
 All those in favor of adjournment. That motion's carried. Thank you, we're adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -2022,9 +2020,6 @@ All those in favor of adjournment. That motion's carried. Thank you, we're adjou
 **Absent (2):** [Sam Trosow](/councillors/current/s-trosow), [Paul Van Meerbergen](/councillors/current/p-van-meerbergen)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

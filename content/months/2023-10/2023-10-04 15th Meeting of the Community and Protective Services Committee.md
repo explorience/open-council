@@ -370,8 +370,6 @@ Thank you and through you. I'd like to report that progress is made on the items
 Moved by Councillor Stevenson, seconded by Councillor ramen. A hand vote of all in favor of adjournment. Okay, that's carried unanimously. Thank you very much and have a lovely evening.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -407,9 +405,6 @@ Unanimous (5-0)
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

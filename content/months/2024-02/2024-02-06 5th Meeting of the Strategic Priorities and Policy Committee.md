@@ -825,8 +825,6 @@ By Councillor Ferrera and seconded by Councillor Cudi. We can do this by hand. A
 Thank you, everyone. Have a great rest of your day.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -876,9 +874,6 @@ Unanimous (15-0)
 **Nay (1):** [Paul Van Meerbergen](/councillors/current/p-van-meerbergen)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

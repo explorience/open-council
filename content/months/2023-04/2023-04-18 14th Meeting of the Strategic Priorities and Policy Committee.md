@@ -1718,8 +1718,6 @@ I don't see any. With that, I'll entertain a motion to adjourn. Moved by Council
 That motion's passed. Thank you, we are adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1836,9 +1834,6 @@ Unanimous (15-0)
 **Nay (1):** [Paul Van Meerbergen](/councillors/current/p-van-meerbergen)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

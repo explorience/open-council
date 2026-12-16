@@ -1149,8 +1149,6 @@ Let's call the question, closing the vote. The motion carries four to zero. That
 So that means we are here for adjournment. So looking for a motion to adjourn moved by a counselor, seconded by a counselor. and vote all those in favor, all those opposed, the state members, we're adjourned. Thank you.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1220,9 +1218,6 @@ Unanimous (4-0)
 **Nay (1):** [Peter Cuddy](/councillors/current/p-cuddy)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

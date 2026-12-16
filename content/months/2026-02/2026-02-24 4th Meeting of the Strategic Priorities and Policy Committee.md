@@ -582,8 +582,6 @@ Councilor blows the votes yes closing the vote motion carries 14 to 0. Hey that 
 Thank you everyone.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -628,9 +626,6 @@ Unanimous (14-0)
 **Absent (1):** [David Ferreira](/councillors/current/d-ferreira)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

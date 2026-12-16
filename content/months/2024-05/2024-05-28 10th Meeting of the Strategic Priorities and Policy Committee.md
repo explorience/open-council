@@ -2119,8 +2119,6 @@ Thank you, colleagues, item six, confidential. We have no items to be considered
 Thank you, colleagues. There is dinner for you in the Councillor's lounge.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -2466,9 +2464,6 @@ Unanimous (14-0)
 **Nay (6):** [Sam Trosow](/councillors/current/s-trosow), [Corrine Rahman](/councillors/current/c-rahman), [Steve Lehman](/councillors/current/s-lehman), [Anna Hopkins](/councillors/current/a-hopkins), [Skylar Franke](/councillors/current/s-franke), [Elizabeth Peloza](/councillors/current/e-peloza)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

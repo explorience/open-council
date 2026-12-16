@@ -779,8 +779,6 @@ Thank you, and through you, I'm happy to report out that we made progress on the
 Motion carries. Have a good evening.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -835,9 +833,6 @@ Unanimous (14-0)
 **✅ Motion Passed (14 to 0)**
 
 Unanimous (14-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

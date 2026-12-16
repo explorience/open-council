@@ -3068,8 +3068,6 @@ I know that's a long time, but we did very well tonight, and I appreciate the su
 I'll go just to hand vote all yay. Again, thank you very much. Have a good evening.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -3176,9 +3174,6 @@ Unanimous (6-0)
 **✅ Motion Passed (6 to 0)**
 
 Unanimous (6-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

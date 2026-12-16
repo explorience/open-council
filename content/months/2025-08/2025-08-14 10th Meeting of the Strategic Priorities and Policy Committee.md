@@ -519,8 +519,6 @@ or looking for a motion to adjourn. Moved by Councillors Van Mirberg and Ferra, 
 Thank you, everyone. Have a great one. And for those who want to see the mayor lose in basketball, I believe he's going to be playing some horse with shade and sharp over at LMCH's facility later this afternoon.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -581,9 +579,6 @@ Unanimous (14-0)
 **Absent (1):** [Susan Stevenson](/councillors/current/s-stevenson)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

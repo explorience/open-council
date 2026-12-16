@@ -1510,8 +1510,6 @@ So that deals with the final item on our agenda. And with that, I'll look for a 
 Thank you to staff for the very long meeting.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1698,9 +1696,6 @@ Unanimous (6-0)
 **Absent (1):** [Shawn Lewis](/councillors/current/s-lewis)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

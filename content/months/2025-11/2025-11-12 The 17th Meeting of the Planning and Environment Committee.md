@@ -1985,8 +1985,6 @@ I'll call that vote. Closing the vote, the motion carries five to zero. Thank yo
 Our motion first, Councillor Deputy Mayor Lewis, seconded by Councillor Cudi, a hand vote. All in favor? Motion carries. Thank you, everyone.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -2081,9 +2079,6 @@ Unanimous (5-0)
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

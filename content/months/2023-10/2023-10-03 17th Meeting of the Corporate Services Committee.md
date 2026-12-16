@@ -669,8 +669,6 @@ I'm just gonna ask Councilor Stevenson to report out from our confidential sessi
 And that concludes our agenda today. So I just need a motion to adjourn. Moved by Councilor Stevenson, seconded by everybody, all those in favor. Motion carries.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -705,9 +703,6 @@ And that concludes our agenda today. So I just need a motion to adjourn. Moved b
 **✅ Motion Passed (4 to 0)**
 
 Unanimous (4-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

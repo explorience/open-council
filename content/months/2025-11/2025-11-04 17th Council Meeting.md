@@ -3449,8 +3449,6 @@ And it's apparently 84 degrees, according to Ms. Smith, so a lovely temperature 
 As she opposed. Motion carries.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -4208,9 +4206,6 @@ Unanimous (15-0)
 **Absent (1):** [Paul Van Meerbergen](/councillors/current/p-van-meerbergen)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

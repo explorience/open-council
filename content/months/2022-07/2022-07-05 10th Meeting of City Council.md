@@ -3096,8 +3096,6 @@ And our silent heroes are our tech folks who we never say thank you to officiall
 I see Councillor Hopkins, I see second of bite. Councillor Hamou, let's do a big show of hands, those in favor. And that motion carries. Thanks very much, meeting adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -3497,9 +3495,6 @@ Unanimous (13-0)
 **Absent (2):** [Mo Salih](/councillors/former/m-salih), [Stephen Turner](/councillors/former/s-turner)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

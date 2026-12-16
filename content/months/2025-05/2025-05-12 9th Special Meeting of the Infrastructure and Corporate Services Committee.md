@@ -118,8 +118,6 @@ And thank you to staff for that report and for RBC for being with us online as w
 Motion carries. Thanks everyone, have a great rest of your day.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -135,9 +133,6 @@ Motion carries. Thanks everyone, have a great rest of your day.
 **✅ Motion Passed (4 to 0)**
 
 Unanimous (4-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

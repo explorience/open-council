@@ -318,8 +318,6 @@ I just need a motion to adjourn. Moved by Councilor McAllister, seconded by Coun
 Thank you for those looking for more committee excitement, planning and environment committee begins at 4 p.m.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -365,9 +363,6 @@ Unanimous (5-0)
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

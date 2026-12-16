@@ -748,8 +748,6 @@ All those opposed. That motion carries. Thank you Deputy Mayor. We're adjourned.
 Thank you.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -794,9 +792,6 @@ Unanimous (3-0)
 **✅ Motion Passed (3 to 0)**
 
 Unanimous (3-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

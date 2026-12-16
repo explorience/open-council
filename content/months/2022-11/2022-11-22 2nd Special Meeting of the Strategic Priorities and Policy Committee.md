@@ -414,8 +414,6 @@ That's when I'll call the council meeting to order. With that, I'll look for a m
 Okay, we are adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -441,9 +439,6 @@ Unanimous (15-0)
 **✅ Motion Passed (15 to 0)**
 
 Unanimous (15-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

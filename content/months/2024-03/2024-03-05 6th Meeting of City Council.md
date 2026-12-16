@@ -2832,8 +2832,6 @@ Motion carries 14 to 0 with 1 with 1 with 2. Okay, that concludes the by-laws, w
 All right, thank you. We are adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -3191,9 +3189,6 @@ Unanimous (15-0)
 **Nay (1):** [Susan Stevenson](/councillors/current/s-stevenson)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

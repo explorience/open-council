@@ -1062,8 +1062,6 @@ Just a moment as we prepare. Thank you, I will go to Councillor McAllister to re
 Councillor Stevenson, Councillor McAllister, and by hand, all in favor, motion carries. Thanks, everyone.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1143,9 +1141,6 @@ Unanimous (6-0)
 **Nay (3):** [Josh Morgan](/councillors/current/j-morgan), [Susan Stevenson](/councillors/current/s-stevenson), [Skylar Franke](/councillors/current/s-franke)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

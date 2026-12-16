@@ -2454,8 +2454,6 @@ Well, that's nice, and I understand I can contact the clerk, but I think they're
 Building the vote, motion carries 11 to four. Thank you, the meeting is concluded.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -2777,9 +2775,6 @@ Unanimous (15-0)
 **Nay (4):** [Sam Trosow](/councillors/current/s-trosow), [Corrine Rahman](/councillors/current/c-rahman), [Anna Hopkins](/councillors/current/a-hopkins), [David Ferreira](/councillors/current/d-ferreira)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

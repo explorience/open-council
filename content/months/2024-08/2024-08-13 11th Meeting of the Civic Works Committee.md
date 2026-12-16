@@ -578,8 +578,6 @@ It's really up to the committee members to make that decision. I don't, I'm not 
 And with that, I am looking for a chairman, Councillor Frank and Councillor Ferrera. Hand vote, it's carried, thank you.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -632,9 +630,6 @@ Unanimous (6-0)
 **Nay (1):** [Josh Morgan](/councillors/current/j-morgan)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

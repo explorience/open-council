@@ -277,8 +277,6 @@ We'll do that by hand. All those in favor of adjournment? No motion carries. The
 Deputy Mayor, this afternoon. I will not rise to that challenge.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -294,9 +292,6 @@ Deputy Mayor, this afternoon. I will not rise to that challenge.
 **✅ Motion Passed (14 to 0)**
 
 Unanimous (14-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

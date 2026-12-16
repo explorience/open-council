@@ -1252,8 +1252,6 @@ We have two items by which we are going in camera, and those items are outlined 
 Reporting that Committee went into closed session, that progress was made on all items for which we went into camera. Thank you, with that, I'll look for a motion to adjourn. Councillor Stevenson, Councillor Frank, thank you, all those in favor by hand, motion carries. Thanks everyone.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1409,9 +1407,6 @@ Unanimous (5-0)
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

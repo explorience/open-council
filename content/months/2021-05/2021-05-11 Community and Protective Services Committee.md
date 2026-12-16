@@ -518,8 +518,6 @@ All those in favor, okay. Thank you, we're adjourned. Thank you, Chair. Thank yo
 Chair. Thank you, Chair.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -555,9 +553,6 @@ Unanimous (6-0)
 **✅ Motion Passed (6 to 0)**
 
 Unanimous (6-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

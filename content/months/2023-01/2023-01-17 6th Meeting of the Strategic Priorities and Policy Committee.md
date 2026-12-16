@@ -1529,8 +1529,6 @@ Seeing none, then all we have is a motion to adjourn moved by Councilor Hopkins,
 We're adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1624,9 +1622,6 @@ Unanimous (15-0)
 <summary>View roll call</summary>
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

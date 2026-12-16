@@ -404,8 +404,6 @@ Thank you, and I would like to report it. We went into a camera to deal with con
 Motion carries. Great day.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -438,9 +436,6 @@ Motion carries. Great day.
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

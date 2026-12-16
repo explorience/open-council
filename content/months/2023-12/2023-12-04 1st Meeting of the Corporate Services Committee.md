@@ -206,8 +206,6 @@ Councillor van Merbergen, okay. All those, oh, we just do it by hand. All those 
 Motion carries.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -223,9 +221,6 @@ Motion carries.
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

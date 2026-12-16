@@ -2080,8 +2080,6 @@ Deputy Mayor, can you report out, please? I am happy chair to report out that we
 Councillor Stevenson, seconded by Deputy Mayor Lewis. Call the vote. Motion carries. We are adjourned, thanks.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -2201,9 +2199,6 @@ Unanimous (5-0)
 **✅ Motion Passed (6 to 0)**
 
 Unanimous (6-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

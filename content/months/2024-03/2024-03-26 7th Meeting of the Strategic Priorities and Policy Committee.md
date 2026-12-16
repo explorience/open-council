@@ -2535,8 +2535,6 @@ The vote motion carries 13 to zero. And the good news is I have no emergent moti
 All those in favor? By motion carries. He had his hand up so, okay.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -2828,9 +2826,6 @@ Unanimous (14-0)
 **✅ Motion Passed (13 to 0)**
 
 Unanimous (13-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

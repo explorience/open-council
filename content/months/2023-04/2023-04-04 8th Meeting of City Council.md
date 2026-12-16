@@ -2811,8 +2811,6 @@ And we can do this by hand. All those in favor. Motion carries. Thank you everyo
 Thanks for your patience. Good conversation today. Thanks as always to our fantastic staff for their hard work and their patience with us. And we look forward to seeing you again all soon.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -3062,9 +3060,6 @@ Unanimous (14-0)
 **Absent (1):** [Josh Morgan](/councillors/current/j-morgan)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

@@ -195,8 +195,6 @@ With that, can we do a show of hands, Clerk? So we need you to shine, we need to
 Meeting is adjourned. We will see you at the next committee meetings council before.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -222,9 +220,6 @@ Unanimous (14-0)
 **✅ Motion Passed (15 to 0)**
 
 Unanimous (15-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

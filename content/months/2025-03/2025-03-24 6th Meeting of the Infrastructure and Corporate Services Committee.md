@@ -1096,8 +1096,6 @@ Thank you. I'll go to Councillor Frank to report out from in camera. Thank you, 
 Councillor Frank and Councillor Hopkins, Remember in seconder and by hand. All in favor, thanks everyone. Motion carries.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1201,9 +1199,6 @@ Unanimous (5-0)
 **Nay (1):** [Paul Van Meerbergen](/councillors/current/p-van-meerbergen)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

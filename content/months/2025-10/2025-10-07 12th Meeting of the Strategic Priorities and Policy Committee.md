@@ -499,8 +499,6 @@ Thank you Vice Chair Raman. That concludes the business of the committee other t
 All those in favor? Motion carries. And we are adjourned. Enjoy the rest of your afternoon everyone.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -533,9 +531,6 @@ Unanimous (15-0)
 **Nay (1):** [Skylar Franke](/councillors/current/s-franke)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

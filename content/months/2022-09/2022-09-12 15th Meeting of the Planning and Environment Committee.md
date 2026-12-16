@@ -393,8 +393,6 @@ Opposing the vote, the motion carries five to zero. Being two members to adjourn
 Hand vote. The motion carries. Thanks, everyone. Yeah, compared to last time, that's for sure.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -410,9 +408,6 @@ Hand vote. The motion carries. Thanks, everyone. Yeah, compared to last time, th
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

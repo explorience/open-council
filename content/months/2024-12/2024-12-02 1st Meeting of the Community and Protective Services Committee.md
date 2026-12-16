@@ -820,8 +820,6 @@ Looking for a motion to adjourn. Councillor McAllister moved, seconded by myself
 All those opposed? That motion carries. Where is your?
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -888,9 +886,6 @@ Unanimous (4-0)
 **Nay (1):** [Sam Trosow](/councillors/current/s-trosow)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

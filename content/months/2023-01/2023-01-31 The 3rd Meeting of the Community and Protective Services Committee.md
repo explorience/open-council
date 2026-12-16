@@ -773,8 +773,6 @@ We flex that during the winter months, we have resting spaces, but we do not cur
 Seeing none, we've already dealt with confidential section 6.1 that moves us to seven for adjournments, I need a mover. Councillor ramen, seconder, Councillor Prabble, a hand vote of all those in favor of adjourning for the today, the clerk advised me it's carried. Thank you and have a lovely evening.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -857,9 +855,6 @@ Unanimous (5-0)
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

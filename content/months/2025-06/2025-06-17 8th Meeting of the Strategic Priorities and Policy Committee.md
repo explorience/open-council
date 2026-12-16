@@ -1867,8 +1867,6 @@ We have no items for confidential sessions, so I'm just looking for a motion to 
 I know a special gallery. and it was a long afternoon waiting to get through this. Thank you for your patience with us.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -2009,9 +2007,6 @@ Unanimous (13-0)
 **✅ Motion Passed (14 to 0)**
 
 Unanimous (14-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

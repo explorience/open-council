@@ -1255,8 +1255,6 @@ By a show of hands, screen's on. Let's just all do it with energy. Motion's pass
 Meeting adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1365,9 +1363,6 @@ Unanimous (13-0)
 **Absent (2):** [Stephen Turner](/councillors/former/s-turner), [Arielle Kayabaga](/councillors/former/a-kayabaga)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

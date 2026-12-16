@@ -1161,8 +1161,6 @@ Okay as we make a change to that I think the clerk has that information if I can
 I would say that we can at least receive the the report or receive the letter from the community that doesn't preclude us from doing anything at a future time. Thank you with that I would that is a motion to receive the secondary Councillor Layman I'll go around the table to receive the correspondence Councillor Turner yes Councillor Hillyer yes Mr. Mayor yes Councillor Lewis yes Councillor Layman yes and I vote yes closing the vote the motion carries six to zero and with that I'll go to five deferred matters additional business committee members I see none and I will look for an adjournment in Councillor Turner seconded by Councillor Hillyer can we do a hand vote or do we need a verbal hand vote everyone thanks I vote yes thank you Mr. Mayor thanks everyone good night
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1205,9 +1203,6 @@ Unanimous (6-0)
 **Nay (3):** [Anna Hopkins](/councillors/current/a-hopkins), [Ed Holder](/councillors/former/e-holder), [Stephen Turner](/councillors/former/s-turner)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

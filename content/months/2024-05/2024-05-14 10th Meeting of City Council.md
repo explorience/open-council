@@ -2671,8 +2671,6 @@ We're on to German, I look for a motion to adjourn. Moved by Deputy Mayor Lewis,
 Great, we're adjourned. Thank you.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -3023,9 +3021,6 @@ Unanimous (14-0)
 **Absent (2):** [Paul Van Meerbergen](/councillors/current/p-van-meerbergen), [Elizabeth Peloza](/councillors/current/e-peloza)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

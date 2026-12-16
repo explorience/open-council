@@ -1044,8 +1044,6 @@ Opposing the vote, the motion carries four to zero. Moving on, deferred matters,
 That's carried, thanks everyone.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1100,9 +1098,6 @@ Unanimous (4-0)
 **✅ Motion Passed (4 to 0)**
 
 Unanimous (4-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

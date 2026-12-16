@@ -1760,8 +1760,6 @@ That leads us to adjournment, looking for a motion to adjourn. Moved by Councill
 Motion carries, we're adjourned. Thank you.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1902,9 +1900,6 @@ Unanimous (5-0)
 **Nay (4):** [Josh Morgan](/councillors/current/j-morgan), [Hadleigh McAlister](/councillors/current/h-mcalister), [Peter Cuddy](/councillors/current/p-cuddy), [Jerry Pribil](/councillors/current/j-pribil)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

@@ -687,8 +687,6 @@ It feels a little interesting too, because as we thank our staff, because it fee
 But that creates challenges as well as opportunities. So with that, Ms. Livingston, please, again, from all of us as council members, thank you and your team for helping us get through this summer. We appreciate it very kindly at this meeting's adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -787,9 +785,6 @@ Unanimous (14-0)
 **✅ Motion Passed (13 to 0)**
 
 Unanimous (13-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

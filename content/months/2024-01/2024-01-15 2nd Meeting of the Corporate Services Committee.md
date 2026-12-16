@@ -686,8 +686,6 @@ Councillor Stevenson, seconder. Councillor ramen. and we'll do a hand vote, all 
 Motion carries.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -732,9 +730,6 @@ Unanimous (4-0)
 **Absent (1):** [Peter Cuddy](/councillors/current/p-cuddy)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

@@ -139,8 +139,6 @@ So looking for a motion to adjourn moved by Councillor McAllister, seconded by C
 We are adjourned. Thank you.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -156,9 +154,6 @@ We are adjourned. Thank you.
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

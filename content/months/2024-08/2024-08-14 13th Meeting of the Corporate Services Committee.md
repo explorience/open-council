@@ -687,8 +687,6 @@ Councillor Cutty, Councillor ramen. All those in favor? Any opposed? Motion carr
 Thank you everyone.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -744,9 +742,6 @@ Unanimous (6-0)
 **✅ Motion Passed (6 to 0)**
 
 Unanimous (6-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

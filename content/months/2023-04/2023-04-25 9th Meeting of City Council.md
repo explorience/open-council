@@ -2897,8 +2897,6 @@ This is by hand, all those in favor of adjournment? Motion carries. All right, t
 We'll see you when I get back.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -3099,9 +3097,6 @@ Unanimous (15-0)
 **✅ Motion Passed (15 to 0)**
 
 Unanimous (15-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

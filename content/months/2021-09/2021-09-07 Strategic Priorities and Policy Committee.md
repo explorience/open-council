@@ -701,8 +701,6 @@ I see Councillor and Mirberg and seconded by Councillor Hopkins. Let's just do a
 Colleagues, thanks very much. We'll see you all soon.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -821,9 +819,6 @@ Unanimous (14-0)
 **✅ Motion Passed (14 to 0)**
 
 Unanimous (14-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

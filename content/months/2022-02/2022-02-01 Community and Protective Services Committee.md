@@ -675,8 +675,6 @@ Moved by Councilor Halmer, seconded by Councilor Hillier. All those in favor by 
 I've been advised that the motion passed. Thank you, everybody. Have a wonderful afternoon.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -712,9 +710,6 @@ Unanimous (6-0)
 **✅ Motion Passed (6 to 0)**
 
 Unanimous (6-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

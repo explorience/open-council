@@ -440,8 +440,6 @@ I wanna thank staff for always being there and answering the questions and the c
 And can we do a hand vote? Hand vote, with that, we adjourn. Thanks, everyone.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -467,9 +465,6 @@ Unanimous (5-0)
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

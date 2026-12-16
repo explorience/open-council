@@ -1318,8 +1318,6 @@ Thank you, Deputy Mayor. brings us to a general of promotion to adjourn. Council
 Thank you for the remaining staff who are here. As always and for committee members for your work this evening.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1374,9 +1372,6 @@ Unanimous (5-0)
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

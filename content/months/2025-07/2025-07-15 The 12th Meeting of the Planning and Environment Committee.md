@@ -2055,8 +2055,6 @@ Thank you. I'll look for a motion to adjourn. Councillor Hillier, second by Coun
 Motion carries.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -2146,9 +2144,6 @@ Unanimous (6-0)
 **Nay (1):** [Elizabeth Peloza](/councillors/current/e-peloza)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

@@ -2311,8 +2311,6 @@ So, I'll use a Germano for motion to adjourn. Oh, they don't want to go home. Oh
 Field goal, no miss right. (laughs) Second by Deputy Mayor Lewis, a hand vote. (mumbles) Motion carries. Okay.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -2388,9 +2386,6 @@ Unanimous (5-0)
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

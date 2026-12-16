@@ -1469,8 +1469,6 @@ I see no further hands in chambers or online, so calling the vote of all in favo
 And I see that from Councillor Hillier, seconded by Councillor Cuddy and by hand, all those in favor. All in favor. That carries, we are adjourned, thank you everyone. Have a great rest of your day.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1565,9 +1563,6 @@ Unanimous (4-0)
 **✅ Motion Passed (4 to 0)**
 
 Unanimous (4-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

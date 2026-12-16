@@ -1487,8 +1487,6 @@ Mr. Murray stated we're back here mid-June. So if you have things that you would
 Motion to adjourn moved by Councillor Ferris. Seconded by Councillor Cady, a hell and vote of all in favor. Motion carries. Thank you everyone, have a good day.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1798,9 +1796,6 @@ Motion to adjourn moved by Councillor Ferris. Seconded by Councillor Cady, a hel
 **Absent (1):** [Shawn Lewis](/councillors/current/s-lewis)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

@@ -713,8 +713,6 @@ Closing the vote, the motion carries five to zero. Moving on to number five, whi
 Councillor Hill here, seconded by Councillor Turner. And with that, can we have a hand vote? Everyone in favor? Thanks everyone, have a nice evening.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -759,9 +757,6 @@ Unanimous (5-0)
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

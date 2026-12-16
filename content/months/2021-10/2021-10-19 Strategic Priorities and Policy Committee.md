@@ -674,8 +674,6 @@ So with that in mind, I'll look for a motion to adjourn. I see Councillor Van Me
 Thank you, colleagues meeting adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -711,9 +709,6 @@ Unanimous (12-0)
 **✅ Motion Passed (10 to 0)**
 
 Unanimous (10-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

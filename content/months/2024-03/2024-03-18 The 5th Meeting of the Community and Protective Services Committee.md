@@ -1320,8 +1320,6 @@ That concludes all business that we had on the agenda to deal with. It would be 
 All in favor of adjournment via a show of hands. That motion is carried. We are adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1486,9 +1484,6 @@ Unanimous (5-0)
 **Nay (4):** [Hadleigh McAlister](/councillors/current/h-mcalister), [Sam Trosow](/councillors/current/s-trosow), [Elizabeth Peloza](/councillors/current/e-peloza), [David Ferreira](/councillors/current/d-ferreira)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

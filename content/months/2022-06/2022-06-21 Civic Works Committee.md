@@ -930,8 +930,6 @@ Seconded by Councilor Van Merberg and looking to see if there's any questions on
 Mr. Van Hosta verbal motion carries five to zero. Thank you everyone.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -977,9 +975,6 @@ Unanimous (5-0)
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

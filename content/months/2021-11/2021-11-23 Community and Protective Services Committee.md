@@ -705,8 +705,6 @@ So the Harris, but there's lots and lots of people working on these issues out i
 All those in favor, adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -792,9 +790,6 @@ Unanimous (6-0)
 **✅ Motion Passed (6 to 0)**
 
 Unanimous (6-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

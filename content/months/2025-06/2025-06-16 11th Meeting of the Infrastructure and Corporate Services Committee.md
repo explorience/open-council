@@ -544,8 +544,6 @@ Thank you, I will, we're now back in our public session meeting. I will go to Co
 Have a great day.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -571,9 +569,6 @@ Unanimous (5-0)
 **✅ Motion Passed (4 to 0)**
 
 Unanimous (4-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

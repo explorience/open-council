@@ -852,8 +852,6 @@ Seeing nothing further from committee, I will look for a german and a mover and 
 Thank you everyone for your time today in discussion and I wish you a wonderful week.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -926,9 +924,6 @@ Unanimous (6-0)
 **Nay (1):** [Michael van Holst](/councillors/former/m-van-holst)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

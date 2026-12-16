@@ -475,8 +475,6 @@ With that, I will look for a motion to adjourn moved by. Councilor Vanholz, seco
 Good afternoon, everyone. Have a great one, see you later. Thank you, Chair.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -532,9 +530,6 @@ Unanimous (5-0)
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

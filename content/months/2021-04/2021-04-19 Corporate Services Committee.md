@@ -643,8 +643,6 @@ Move by Councillor Vanholst. And seconded by, I'm gonna get a drum here so I can
 Closing the vote, the motion's passed, five to zero. We'll just get things set up to go in camera and get a 30 second break or something.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -793,9 +791,6 @@ Unanimous (5-0)
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

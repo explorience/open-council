@@ -411,8 +411,6 @@ I know there was a committee yesterday, but we weren't all here. So I think on b
 And we can do that one by hand. That motion carries. Thank you colleagues. We are adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -428,9 +426,6 @@ And we can do that one by hand. That motion carries. Thank you colleagues. We ar
 **✅ Motion Passed (13 to 0)**
 
 Unanimous (13-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

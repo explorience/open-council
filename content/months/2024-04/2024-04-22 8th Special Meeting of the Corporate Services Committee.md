@@ -116,8 +116,6 @@ Thank you, colleagues. We are now adjourned. Take it personally that no one came
 We'll take that under consideration.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -133,9 +131,6 @@ We'll take that under consideration.
 **✅ Motion Passed (4 to 0)**
 
 Unanimous (4-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

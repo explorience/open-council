@@ -891,8 +891,6 @@ Clerk? Motion's passed. Thanks. Have a very good evening, ladies and gentlemen.
 Thank you.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -917,9 +915,6 @@ Thank you.
 **Absent (1):** [Arielle Kayabaga](/councillors/former/a-kayabaga)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

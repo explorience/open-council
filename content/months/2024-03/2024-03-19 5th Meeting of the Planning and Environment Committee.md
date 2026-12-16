@@ -2199,8 +2199,6 @@ I'll call the vote. Closing the vote, the motion carries, five to zero. Okay, I 
 Motion carries. Thank you, folks, for adjourned. (muffled speaking)
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -2358,9 +2356,6 @@ Unanimous (5-0)
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

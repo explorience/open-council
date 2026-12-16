@@ -1026,8 +1026,6 @@ No, there's no speaking procedurally to a motion to recess. So if you want to ke
 Okay, you're recessed, have a good afternoon.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1084,9 +1082,6 @@ Okay, you're recessed, have a good afternoon.
 **Nay (6):** [Hadleigh McAlister](/councillors/current/h-mcalister), [Shawn Lewis](/councillors/current/s-lewis), [Peter Cuddy](/councillors/current/p-cuddy), [Steve Lehman](/councillors/current/s-lehman), [Elizabeth Peloza](/councillors/current/e-peloza), [Steve Hillier](/councillors/current/s-hillier)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

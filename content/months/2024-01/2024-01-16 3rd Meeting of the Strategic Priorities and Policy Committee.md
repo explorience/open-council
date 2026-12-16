@@ -994,8 +994,6 @@ Okay, we have no deferred matters or additional business. There's no confidentia
 We could do this one by hand, all those in favor of adjournment. Motion carries. I wasn't sure how long the meeting would go, so there are some snacks if you wanna grab them before they depart for the day and the council's lunch.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1116,9 +1114,6 @@ Unanimous (14-0)
 **✅ Motion Passed (14 to 0)**
 
 Unanimous (14-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

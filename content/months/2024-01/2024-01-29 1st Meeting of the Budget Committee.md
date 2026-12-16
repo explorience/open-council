@@ -1084,8 +1084,6 @@ The motion to adjourn was purple moved by Deputy Mayor Lewis. Seconded by counse
 Motion carries. Okay good night everyone. Look forward to my email coming to your inbox as soon.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1101,9 +1099,6 @@ Motion carries. Okay good night everyone. Look forward to my email coming to you
 **✅ Motion Passed (14 to 0)**
 
 Unanimous (14-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

@@ -365,8 +365,6 @@ And as our vice chairs away, I will call on Councillor McAllister to report out 
 Looking for a mover, moved by Councillor Ferreira, seconded by Councillor McAllister. All those in favor, by hand. That motion's carried. We stand adjourned and as always, those who are looking for more committee excitement can tune in at 4pm for planning and environment committee.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -402,9 +400,6 @@ Unanimous (3-0)
 **✅ Motion Passed (3 to 0)**
 
 Unanimous (3-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

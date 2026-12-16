@@ -305,8 +305,6 @@ So thank you. And with that, I will look for adjournment. Councilor Frank, secon
 And that is by everyone.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -322,9 +320,6 @@ And that is by everyone.
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

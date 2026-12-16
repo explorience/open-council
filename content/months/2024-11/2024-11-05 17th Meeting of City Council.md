@@ -3900,8 +3900,6 @@ Okay, that brings us to the end of this particular meeting. I'll look for a moti
 All those in favor of adjournment. Motion carries. Thank you, we're adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -4319,9 +4317,6 @@ Unanimous (15-0)
 **Absent (2):** [Sam Trosow](/councillors/current/s-trosow), [Paul Van Meerbergen](/councillors/current/p-van-meerbergen)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

@@ -542,8 +542,6 @@ So to the end of the 12th meeting, the Civic Works Committee looking for a motio
 Thank you very much, and I wish you a wonderful week.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -579,9 +577,6 @@ Unanimous (6-0)
 **✅ Motion Passed (6 to 0)**
 
 Unanimous (6-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

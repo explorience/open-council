@@ -499,8 +499,6 @@ We'll be a mover and a seconder, thank you. Mayor Morgan and Councilor McAlliste
 Seeing none, we're on item number six, adjournment. Councilor Troso and Councilor Cuddy, all in favor. And thank you, have a great rest of your day, everyone.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -536,9 +534,6 @@ Unanimous (6-0)
 **✅ Motion Passed (6 to 0)**
 
 Unanimous (6-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

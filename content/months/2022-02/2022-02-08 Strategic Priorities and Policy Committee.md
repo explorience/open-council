@@ -1908,8 +1908,6 @@ Colleagues moved by Councillor Vameerberg and seconded by Councillor Hillier. Al
 We're adjourned. Thank you for a great evening.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -2012,9 +2010,6 @@ Unanimous (13-0)
 **✅ Motion Passed (14 to 0)**
 
 Unanimous (14-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

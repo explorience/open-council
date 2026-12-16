@@ -1196,8 +1196,6 @@ All those in favor? Any opposed? Motion carries. Thank you.
 We're adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1314,9 +1312,6 @@ Unanimous (13-0)
 **Absent (2):** [Anna Hopkins](/councillors/current/a-hopkins), [Elizabeth Peloza](/councillors/current/e-peloza)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

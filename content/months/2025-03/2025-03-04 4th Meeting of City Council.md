@@ -2662,8 +2662,6 @@ I'll look for a mover and a seconder for that. I see Councillor Hopkins and Coun
 Okay, we're adjourned. Thank you for your time today.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -2851,9 +2849,6 @@ Unanimous (15-0)
 **✅ Motion Passed (15 to 0)**
 
 Unanimous (15-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

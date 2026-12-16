@@ -1205,8 +1205,6 @@ And there are no confidential items, so I just need a motion to adjourn. Moved b
 All those in favor, and that motion carries. Thanks everybody. Have a good afternoon. Thank you.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1291,9 +1289,6 @@ Unanimous (5-0)
 **✅ Motion Passed (4 to 0)**
 
 Unanimous (4-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

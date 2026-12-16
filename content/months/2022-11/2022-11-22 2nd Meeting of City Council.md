@@ -1664,8 +1664,6 @@ With that, I'll entertain a motion to adjourn. Moved by Councillor Ben Mirbergen
 My motion carries. We're adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1809,9 +1807,6 @@ Unanimous (15-0)
 **✅ Motion Passed (15 to 0)**
 
 Unanimous (15-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

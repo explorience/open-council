@@ -3029,8 +3029,6 @@ And I will need a motion to adjourn if you wish to part waste. Moved by Councill
 Thank you so much. And tomorrow is now your day to reallocate as you wish. Thank you kindly.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -3394,9 +3392,6 @@ Unanimous (14-0)
 **✅ Motion Passed (14 to 0)**
 
 Unanimous (14-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

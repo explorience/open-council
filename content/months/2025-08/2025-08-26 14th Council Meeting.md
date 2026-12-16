@@ -3298,8 +3298,6 @@ We'll do that by hand. Okay, we're doing it by hand. All those in favor of a Ger
 Okay, thank you. We're adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -3701,9 +3699,6 @@ Unanimous (15-0)
 **Nay (2):** [Sam Trosow](/councillors/current/s-trosow), [Corrine Rahman](/councillors/current/c-rahman)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

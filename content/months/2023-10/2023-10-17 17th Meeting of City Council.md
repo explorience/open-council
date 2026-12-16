@@ -3158,8 +3158,6 @@ Thank you colleagues. I'll now look for a motion to adjourn. Moved by Councilor 
 By motion carries. We are adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -3654,9 +3652,6 @@ Unanimous (13-0)
 **Absent (2):** [Anna Hopkins](/councillors/current/a-hopkins), [Steve Hillier](/councillors/current/s-hillier)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

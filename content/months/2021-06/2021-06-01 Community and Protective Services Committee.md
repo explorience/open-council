@@ -377,8 +377,6 @@ We're going to open up the vote using the vote. The motion carries six to zero. 
 That's earlier. Seconded by Councillor Lewis. All those in favor in favor for adjourned. Thank you.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -404,9 +402,6 @@ Unanimous (6-0)
 **✅ Motion Passed (6 to 0)**
 
 Unanimous (6-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

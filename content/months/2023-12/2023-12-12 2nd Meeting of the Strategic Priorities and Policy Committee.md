@@ -1928,8 +1928,6 @@ Okay, with that, we've concluded the items of our agenda. I look for a motion to
 Motion carries. No one, can you even give me a chance to say opposed? All right, thanks, we're adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -2067,9 +2065,6 @@ Unanimous (15-0)
 **Nay (1):** [Susan Stevenson](/councillors/current/s-stevenson)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

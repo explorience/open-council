@@ -1525,8 +1525,6 @@ So with that, and I'm talking about incidents as it relates to River Road, among
 And colleagues, let me also say thank you to you. It's been busy and it's been trying, but I'm extremely grateful for the work that you all do on behalf of the city, with that meeting adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1635,9 +1633,6 @@ Unanimous (13-0)
 **✅ Motion Passed (13 to 0)**
 
 Unanimous (13-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

@@ -470,8 +470,6 @@ I'll call a hand vote on that. All those in favor? And that motion carries. Than
 Have a good evening.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -524,9 +522,6 @@ Unanimous (5-0)
 **✅ Motion Passed (6 to 0)**
 
 Unanimous (6-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

@@ -719,8 +719,6 @@ A few colleagues, that brings us to the end of our deferred matters, that leaves
 Thank you and pleased to report that progress was made on the matters of which we win camera. And with that colleagues, we are at the end of our agenda, so I will look for a mover and a seconder for adjournment, Councillor Stevenson and Ferreira, and by hand, all those in favor. Motion carries. Thank you everyone.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -839,9 +837,6 @@ Unanimous (14-0)
 **✅ Motion Passed (14 to 0)**
 
 Unanimous (14-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

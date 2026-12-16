@@ -1555,8 +1555,6 @@ Councilor Frank and Councilor Hillier move in second. And we can do this by hand
 Thank you, everyone. Have a great evening.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1611,9 +1609,6 @@ Unanimous (4-0)
 **Absent (2):** [Josh Morgan](/councillors/current/j-morgan), [Steve Lehman](/councillors/current/s-lehman)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

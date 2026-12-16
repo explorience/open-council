@@ -774,8 +774,6 @@ Mayor. Closing the vote, the motion carries 4 to 1. There are no deferred matter
 Mayor, you don't say anything to put up your hand? Excellent. All right, where adjourned, have a great evening, everyone. Thanks for your help, and thank you very much for the very, very good debate.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -820,9 +818,6 @@ Unanimous (5-0)
 **Absent (1):** [Steve Hillier](/councillors/current/s-hillier)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

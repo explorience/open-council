@@ -2940,8 +2940,6 @@ Deputy Mayor Lewis, Councilor Cuddy, seconds. All those, we do that in the syste
 All those in favor of adjournment. And motion carries. All right, thank you. We're adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -3343,9 +3341,6 @@ Unanimous (15-0)
 **Nay (2):** [Susan Stevenson](/councillors/current/s-stevenson), [Paul Van Meerbergen](/councillors/current/p-van-meerbergen)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

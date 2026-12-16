@@ -490,8 +490,6 @@ Thank you. All those in favor of adjournment? Any opposed? Motion carries.
 Thank you. Everyone have a good afternoon.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -541,9 +539,6 @@ Unanimous (5-0)
 **Nay (2):** [Susan Stevenson](/councillors/current/s-stevenson), [Paul Van Meerbergen](/councillors/current/p-van-meerbergen)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

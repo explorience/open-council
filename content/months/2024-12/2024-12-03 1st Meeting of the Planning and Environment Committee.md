@@ -2868,8 +2868,6 @@ Cuddy votes, yes. Lame and votes, yes. Closing the vote, the motion carries five
 Thank you, I'll look for a motion to adjourn. Deputy Mayor Lewis, seconded by Councilor Cuddy, all in favor. Closing the vote, the motion carries five to zero. Thanks everyone, good job.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -2963,9 +2961,6 @@ Unanimous (5-0)
 **Nay (1):** [Elizabeth Peloza](/councillors/current/e-peloza)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

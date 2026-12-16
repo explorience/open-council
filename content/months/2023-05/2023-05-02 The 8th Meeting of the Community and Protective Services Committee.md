@@ -206,8 +206,6 @@ Moved by Councillor ramen, seconded by Councillor Ferrer, a hand vote of all in 
 Thank you.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -223,9 +221,6 @@ Thank you.
 **✅ Motion Passed (4 to 0)**
 
 Unanimous (4-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

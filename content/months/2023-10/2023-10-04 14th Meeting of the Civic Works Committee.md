@@ -367,8 +367,6 @@ Thank you, onto item five. Deferred matters in additional business. I have not b
 I'll be looking to item six, motion to adjourn. Councillor McCallister, Councillor Cuddy, by hand. Thanks, everyone. Great rest of your day.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -384,9 +382,6 @@ I'll be looking to item six, motion to adjourn. Councillor McCallister, Councill
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

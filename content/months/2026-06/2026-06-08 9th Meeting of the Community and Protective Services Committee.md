@@ -1087,7 +1087,6 @@ Thank you, Chair, and I would like to report that progress has been made in the 
 Okay, Councillor Joceau, Councillor Hopkins, thank you by hand, all in favor. Motion carries. Thank you, everyone. [BLANK_AUDIO]
 
 </details>
-<<<<<<< HEAD
 
 ---
 

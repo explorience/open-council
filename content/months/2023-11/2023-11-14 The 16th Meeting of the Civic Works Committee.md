@@ -928,8 +928,6 @@ Looking for a motion to adjourn. I'll move adjournment. Thank you, Councillor Gr
 Thank you, we are adjourned. Thank you everyone for your cooperation today, thanks. And thank you, Chair.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1002,9 +1000,6 @@ Unanimous (4-0)
 **Absent (1):** [Josh Morgan](/councillors/current/j-morgan)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

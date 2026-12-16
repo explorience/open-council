@@ -2164,8 +2164,6 @@ Councillor Layman, seconded by Councillor Lewis. Chair, I'll vote yes. Closing t
 Make some changes.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -2248,9 +2246,6 @@ Unanimous (6-0)
 **✅ Motion Passed (6 to 0)**
 
 Unanimous (6-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

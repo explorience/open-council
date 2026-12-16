@@ -768,8 +768,6 @@ And I will go to Councilor Raman to fill in for me as the Vice Chair to report o
 And we can do this one by hand, all those in favor. Opposing the vote, the motion carries four to zero. A great rest of your day.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -795,9 +793,6 @@ Unanimous (4-0)
 **✅ Motion Passed (4 to 0)**
 
 Unanimous (4-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

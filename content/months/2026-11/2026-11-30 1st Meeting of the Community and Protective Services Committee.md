@@ -642,3 +642,184 @@ The meeting adjourned at 3:56 PM.
 
 ****
 
+---
+
+## Votes
+
+*14 substantive votes at this meeting (5 contested, 9 unanimous). Procedural motions excluded.*
+
+### 1.2. Election of Vice Chair for the term ending November 30, 2027
+
+<div id="motion-1-2-0" class="motion-anchor"></div>
+
+> That Councillor D. Ferreira BE APPOINTED Vice Chair of the Community and Protective Services Committee for the term ending November 30, 2027.
+
+**✅ Motion Passed (5 to 0)**
+
+Unanimous (5-0)
+
+### 1.2. Election of Vice Chair for the term ending November 30, 2027
+
+<div id="motion-1-2-1" class="motion-anchor"></div>
+
+> That, pursuant to section 27.6 of the Council Procedure By-law, a change in order of the 1st Community and Protective Services Committee Agenda BE APPROVED, to provide for Items 6.1 to 6.7 in Stage 6, Confidential, to be considered after Stage 1, Call to Order.
+
+**✅ Motion Passed (5 to 0)**
+
+Unanimous (5-0)
+
+### 2. Consent
+
+<div id="motion-2-0" class="motion-anchor"></div>
+
+> That Items 2.1, 2.2, 2.4 and 2.7 to 2.10 BE APPROVED.
+
+**✅ Motion Passed (5 to 0)**
+
+Unanimous (5-0)
+
+### 2.5. Federation of Canadian Municipalities: Green Municipal Fund Agreement for Growing Canada's Community Canopies - Urban Forest Study
+
+<div id="motion-2-5-1" class="motion-anchor"></div>
+
+> That the motion BE AMENDED to add a new part c) to read as follows: c) the Civic Administration BE DIRECTED to transfer funding of $175,000 to the Urban Forestry Renewal Reserve Fund.
+
+**✅ Motion Passed (5 to 0)**
+
+Unanimous (5-0)
+
+### 2.5. Federation of Canadian Municipalities: Green Municipal Fund Agreement for Growing Canada's Community Canopies - Urban Forest Study
+
+<div id="motion-2-5-2" class="motion-anchor"></div>
+
+> That the motion, as amended, BE APPROVED.
+
+**✅ Motion Passed (5 to 0)**
+
+Unanimous (5-0)
+
+### 2.6. Parking Enforcement Technology Upgrades  ̶  Limited Tender Procurement Award
+
+<div id="motion-2-6-0" class="motion-anchor"></div>
+
+> That the staff report, dated November 30, 2026, with respect to Parking Enforcement Technology Upgrades Limited Tender Procurement Award, BE REFERRED back to the Civic Administration to bring a report to a future meeting of the Community and Protective Services Committee to outline the extent tha...
+
+**✅ Motion Passed (3 to 2) 🔥**
+
+<details>
+<summary>View roll call</summary>
+
+**Yea (3):** [Hadleigh McAlister](/councillors/current/h-mcalister), [Sam Trosow](/councillors/current/s-trosow), [David Ferreira](/councillors/current/d-ferreira)
+
+**Nay (2):** [Corrine Rahman](/councillors/current/c-rahman), [Elizabeth Peloza](/councillors/current/e-peloza)
+
+</details>
+
+### 3.2. Health and Homelessness Partnership - 2026 Research and Evaluation Update
+
+<div id="motion-3-2-1" class="motion-anchor"></div>
+
+> That the requests for delegation status from G. Henderson, CEO, London Chamber of Commerce and M. Wallace, Health and Homelessness Partnership Leadership Table, BE APPROVED.
+
+**✅ Motion Passed (5 to 0)**
+
+Unanimous (5-0)
+
+### 3.2. Health and Homelessness Partnership - 2026 Research and Evaluation Update
+
+<div id="motion-3-2-3" class="motion-anchor"></div>
+
+> That, pursuant to section 32.5 of the Council Procedure By-law, “shall the ruling of the Chair BE SUSTAINED?”
+
+**❌ Motion Failed (2 to 3) 🔥**
+
+<details>
+<summary>View roll call</summary>
+
+**Yea (2):** [Hadleigh McAlister](/councillors/current/h-mcalister), [Corrine Rahman](/councillors/current/c-rahman)
+
+**Nay (3):** [Sam Trosow](/councillors/current/s-trosow), [Elizabeth Peloza](/councillors/current/e-peloza), [David Ferreira](/councillors/current/d-ferreira)
+
+</details>
+
+### 3.2. Health and Homelessness Partnership - 2026 Research and Evaluation Update
+
+<div id="motion-3-2-4" class="motion-anchor"></div>
+
+> That the Committee recess at this time, for 5 minutes.
+
+**✅ Motion Passed (5 to 0)**
+
+Unanimous (5-0)
+
+### 3.2. Health and Homelessness Partnership - 2026 Research and Evaluation Update
+
+<div id="motion-3-2-5" class="motion-anchor"></div>
+
+> That the Committee recess at this time, for 5 minutes.
+
+**✅ Motion Passed (4 to 1) 🔥**
+
+<details>
+<summary>View roll call</summary>
+
+**Yea (4):** [Hadleigh McAlister](/councillors/current/h-mcalister), [Sam Trosow](/councillors/current/s-trosow), [Elizabeth Peloza](/councillors/current/e-peloza), [David Ferreira](/councillors/current/d-ferreira)
+
+**Nay (1):** [Corrine Rahman](/councillors/current/c-rahman)
+
+</details>
+
+### 3.2. Health and Homelessness Partnership - 2026 Research and Evaluation Update
+
+<div id="motion-3-2-6" class="motion-anchor"></div>
+
+> That the motion BE FURTHER AMENDED to delete the word “work” and replace it with “collaborate” in part b) and add a new part that reads as follows: e) the Civic Administration BE DIRECTED to provide resources to hold these discussions.
+
+**✅ Motion Passed (5 to 0)**
+
+Unanimous (5-0)
+
+### 3.2. Health and Homelessness Partnership - 2026 Research and Evaluation Update
+
+<div id="motion-3-2-7" class="motion-anchor"></div>
+
+> That the amendment to the motion, as amended, BE APPROVED.
+
+**✅ Motion Passed (3 to 2) 🔥**
+
+<details>
+<summary>View roll call</summary>
+
+**Yea (3):** [Sam Trosow](/councillors/current/s-trosow), [Elizabeth Peloza](/councillors/current/e-peloza), [David Ferreira](/councillors/current/d-ferreira)
+
+**Nay (2):** [Hadleigh McAlister](/councillors/current/h-mcalister), [Corrine Rahman](/councillors/current/c-rahman)
+
+</details>
+
+### 3.2. Health and Homelessness Partnership - 2026 Research and Evaluation Update
+
+<div id="motion-3-2-8" class="motion-anchor"></div>
+
+> That part a) of the motion, as well as the portion reading as follows, BE APPROVED: it being noted that the following items, with respect to this matter, were received: -    a Presentation by K. Barnes, Centre for Research on Health Equity & Social Inclusion;  -    a Communication from A. McIntos...
+
+**✅ Motion Passed (5 to 0)**
+
+Unanimous (5-0)
+
+### 3.2. Health and Homelessness Partnership - 2026 Research and Evaluation Update
+
+<div id="motion-3-2-9" class="motion-anchor"></div>
+
+> That the remainder of the motion, as amended, BE APPROVED
+
+**✅ Motion Passed (3 to 2) 🔥**
+
+<details>
+<summary>View roll call</summary>
+
+**Yea (3):** [Sam Trosow](/councillors/current/s-trosow), [Elizabeth Peloza](/councillors/current/e-peloza), [David Ferreira](/councillors/current/d-ferreira)
+
+**Nay (2):** [Hadleigh McAlister](/councillors/current/h-mcalister), [Corrine Rahman](/councillors/current/c-rahman)
+
+</details>
+

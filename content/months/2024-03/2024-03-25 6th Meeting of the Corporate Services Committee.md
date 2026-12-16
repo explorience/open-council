@@ -361,8 +361,6 @@ So looking for a vote in terms of adjournment of motion. Okay, Councillor Cudi, 
 Okay, thank you, everyone. Motion carries.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -388,9 +386,6 @@ Unanimous (5-0)
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

@@ -1083,8 +1083,6 @@ Stafford and the folks at Westlines. So with that, colleagues, I'll look for a m
 And with that, are we good with the hand vote? So if you're really are anxious by a show of hands, We're going to adjourn. Motion carries. Thank you.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1159,9 +1157,6 @@ Unanimous (14-0)
 **✅ Motion Passed (14 to 0)**
 
 Unanimous (14-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

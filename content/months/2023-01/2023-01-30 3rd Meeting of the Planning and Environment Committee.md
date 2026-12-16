@@ -1730,8 +1730,6 @@ This is Echo, Councillor Hopkins, sentiments here. Habitat for Humanity is a ter
 There's nothing more rewarding than participating in that, and this is, I know, the community probably didn't, weren't too pleased to see their school goal, but I think, as was mentioned tonight, by those that live there, it's a good consolation prize, I guess, second place prize, and I hope that it'll become a first place prize once that's done, so well done. And now we have a motion that's been moved and seconded, and I will call the vote. And the vote, the motion carries 5-0.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1785,9 +1783,6 @@ Unanimous (5-0)
 **Absent (1):** [Josh Morgan](/councillors/current/j-morgan)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

@@ -266,8 +266,6 @@ I'll look for mover and seconder, Councilor Hillier, seconder by Councilor Ferre
 All right, thank you. We're adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -292,9 +290,6 @@ All right, thank you. We're adjourned.
 **Absent (1):** [Susan Stevenson](/councillors/current/s-stevenson)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

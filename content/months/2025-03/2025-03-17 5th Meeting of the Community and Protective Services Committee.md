@@ -2192,8 +2192,6 @@ Closing the vote. The motion carries. 4-0. Okay, we made it.
 All those in favor? We are adjourned. Thank you, everyone.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -2411,9 +2409,6 @@ Unanimous (4-0)
 **✅ Motion Passed (4 to 0)**
 
 Unanimous (4-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

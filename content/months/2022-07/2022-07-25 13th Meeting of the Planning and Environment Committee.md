@@ -2734,8 +2734,6 @@ I'd like to report out the progress was made on the matter to go into camera in 
 Can we do a hand vote? All those in favor? Thank you and enjoy your evening, good night. Glad I didn't miss it.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -2817,9 +2815,6 @@ Unanimous (5-0)
 **✅ Motion Passed (6 to 0)**
 
 Unanimous (6-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

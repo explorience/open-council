@@ -656,8 +656,6 @@ Thank you, Vice Chair Trussow. And that concludes our agenda colleagues. We now 
 That's a hand vote. All those in favor? That motion's passed. Thank you, everyone, and if you haven't had enough of committee work today, planning and environment committee begins at 4 p.m.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -713,9 +711,6 @@ Unanimous (5-0)
 **✅ Motion Passed (4 to 0)**
 
 Unanimous (4-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

@@ -2927,8 +2927,6 @@ I'll look for someone to move that. Councillor Ferra, seconded by Councillor Fra
 No, motion carries. All right, we're adjourned. Thank you.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -3357,9 +3355,6 @@ Unanimous (13-0)
 **Absent (2):** [Hadleigh McAlister](/councillors/current/h-mcalister), [Anna Hopkins](/councillors/current/a-hopkins)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

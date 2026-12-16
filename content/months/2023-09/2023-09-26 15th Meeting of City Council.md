@@ -3080,8 +3080,6 @@ I look for a motion to adjourn. Moved by Councillor Stevenson, seconded by Counc
 Motion carries. Thank you very much. We're adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -3550,9 +3548,6 @@ Unanimous (14-0)
 **Absent (1):** [David Ferreira](/councillors/current/d-ferreira)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

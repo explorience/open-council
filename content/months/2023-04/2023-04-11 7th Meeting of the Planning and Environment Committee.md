@@ -1194,8 +1194,6 @@ Thank you, I look for a motion to close the meeting. Councillor Frank, seconded 
 Thanks, folks.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1231,9 +1229,6 @@ Unanimous (5-0)
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

@@ -366,8 +366,6 @@ Part of this is a review of contracted services so until we have that report bac
 and we have dispensed with our agenda so I'm looking for a motion to adjourn moved by Councillor Hillyer and Councillor Hopkins seconds by hand all those in favor that motion carries thank you we are adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -421,9 +419,6 @@ and we have dispensed with our agenda so I'm looking for a motion to adjourn mov
 **✅ Motion Passed (12 to 0)**
 
 Unanimous (12-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

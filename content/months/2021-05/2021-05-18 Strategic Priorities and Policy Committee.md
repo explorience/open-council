@@ -1303,8 +1303,6 @@ Livingston, we'd ask that you pass it on to both all of our staff as we deal in 
 Motion carries. Thanks very much, median adjourned. Thank you all.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1394,9 +1392,6 @@ Unanimous (15-0)
 **✅ Motion Passed (15 to 0)**
 
 Unanimous (15-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

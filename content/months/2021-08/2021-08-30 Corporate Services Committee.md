@@ -1022,8 +1022,6 @@ Today is City Manager Lynn Livingston's birthday. So I have prepared a certifica
 Livingston. Thank you very much and it was a pleasure to spend all this time with all of you. Great, so I did take that as Deputy Mayor Morgan moved adjournment and seconded by Councillor Palosa and we'll do a show of hands, all those in favor. And I'm gonna say that motion carries.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1113,9 +1111,6 @@ Unanimous (4-0)
 **Absent (2):** [Ed Holder](/councillors/former/e-holder), [Arielle Kayabaga](/councillors/former/a-kayabaga)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

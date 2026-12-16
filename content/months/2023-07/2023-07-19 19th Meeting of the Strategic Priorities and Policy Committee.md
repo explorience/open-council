@@ -1611,8 +1611,6 @@ There is a motion to refer. So you do need to vote one way or the other. Closing
 That concludes the items on our agenda. I'm looking for a motion to adjourned. Yes, moved by Councillor Vameer-Vergen, seconded by Councillor Cuddy. All those in favor by hand, we are adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1749,9 +1747,6 @@ Unanimous (15-0)
 **✅ Motion Passed (15 to 0)**
 
 Unanimous (15-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

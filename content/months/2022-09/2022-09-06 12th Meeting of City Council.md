@@ -2595,8 +2595,6 @@ So I just want to say, thank you to staff for all that you do. You make us so da
 Can I see who would like to depart from this meeting? I'm curious. This meeting is adjourned. Thank you all.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -2824,9 +2822,6 @@ Unanimous (15-0)
 **Nay (4):** [Anna Hopkins](/councillors/current/a-hopkins), [Jesse Helmer](/councillors/former/j-helmer), [Maureen Cassidy](/councillors/former/m-cassidy), [Stephen Turner](/councillors/former/s-turner)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

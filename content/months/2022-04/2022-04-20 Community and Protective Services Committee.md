@@ -910,8 +910,6 @@ Staff and committee and visiting Councillors, we had a pretty full house today a
 All those in favor, I'm seeing everybody clerk. That motion carries, we are adjourned, thank you.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1006,9 +1004,6 @@ Unanimous (5-0)
 **✅ Motion Passed (4 to 0)**
 
 Unanimous (4-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

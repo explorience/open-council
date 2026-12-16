@@ -394,8 +394,6 @@ I will need a mover and a seconder to adjourn. Moved by Councillor McAllister, s
 We are adjourned and thank you to everyone in the gallery for joining us and have a wonderful day.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -421,9 +419,6 @@ Unanimous (6-0)
 **✅ Motion Passed (6 to 0)**
 
 Unanimous (6-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

@@ -479,8 +479,6 @@ Holding the vote the motion carries 5 to 0. Moving on to items for direction I d
 Thanks everyone.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -496,9 +494,6 @@ Thanks everyone.
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

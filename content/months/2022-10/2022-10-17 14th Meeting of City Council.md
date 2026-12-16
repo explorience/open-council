@@ -2211,8 +2211,6 @@ I will look for a motion to adjourn the meeting. Councilor Turner, seconded by C
 That motion's carried. Thanks, meeting adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -2379,9 +2377,6 @@ Unanimous (15-0)
 **✅ Motion Passed (15 to 0)**
 
 Unanimous (15-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

@@ -1305,8 +1305,6 @@ Moved by Councillor Van Mereberg and online, seconded by Councillor Stevenson. W
 Okay, thank you, we're adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1392,9 +1390,6 @@ Unanimous (15-0)
 **Absent (1):** [Peter Cuddy](/councillors/current/p-cuddy)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

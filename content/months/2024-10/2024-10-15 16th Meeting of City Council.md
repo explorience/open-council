@@ -2078,8 +2078,6 @@ Okay, and that only leaves us with motion to adjourn. I have Councilor Ferrer wi
 Any opposed? Got motion to turn. Okay, thank you, we're adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -2267,9 +2265,6 @@ Unanimous (15-0)
 **Nay (1):** [Paul Van Meerbergen](/councillors/current/p-van-meerbergen)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

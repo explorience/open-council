@@ -2268,8 +2268,6 @@ We're done, I just need a motion to adjourn. I'll go by Councillor Cuddy and Cou
 All right, thank you, we're adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -2553,9 +2551,6 @@ Unanimous (14-0)
 **Absent (1):** [Sam Trosow](/councillors/current/s-trosow)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

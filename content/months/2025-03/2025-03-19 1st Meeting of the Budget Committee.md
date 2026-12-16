@@ -1006,8 +1006,6 @@ Seconded by Deputy Mayor Lewis. A hand vote of all in favor. Motion carries. Tha
 We are adjourned.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1087,9 +1085,6 @@ Unanimous (15-0)
 **Nay (1):** [Jerry Pribil](/councillors/current/j-pribil)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

@@ -1164,8 +1164,6 @@ Closing the vote, the motion carries five to zero. That's a really good meeting.
 Councillor Turner, Councillor Cassidy, we're allowed to do a hand vote of all in favor of parting ways. Okay, we're good to go. Thank you everyone and enjoy the rest of your day. And for those who have committee later, good luck.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1210,9 +1208,6 @@ Unanimous (6-0)
 **✅ Motion Passed (6 to 0)**
 
 Unanimous (6-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

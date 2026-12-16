@@ -2253,8 +2253,6 @@ I don't see any. I'll look for a motion to adjourn by Councillor Hopkins, second
 That motion's carried. Okay, we're adjourned. Thank you for your time today.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -2447,9 +2445,6 @@ Unanimous (13-0)
 **✅ Motion Passed (13 to 0)**
 
 Unanimous (13-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

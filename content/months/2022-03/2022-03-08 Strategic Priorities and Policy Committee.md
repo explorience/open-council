@@ -1261,8 +1261,6 @@ I will look for a motion to adjourn. Councillor Van Hal seconded by Councillor H
 Okay, thank you everyone. Have a great night.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -1364,9 +1362,6 @@ Unanimous (12-0)
 **Absent (3):** [Ed Holder](/councillors/former/e-holder), [Mo Salih](/councillors/former/m-salih), [Mariam Hamou](/councillors/former/m-hamou)
 
 </details>
-
-=======
->>>>>>> origin/main
 
 ---
 

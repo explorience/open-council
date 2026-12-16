@@ -190,8 +190,6 @@ Councillor Halmer that's yes Councillor Van Merbergen. I'm in favor yes. Motion 
 Congratulations Chair. Couldn't do it without you. Wow.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -207,9 +205,6 @@ Congratulations Chair. Couldn't do it without you. Wow.
 **✅ Motion Passed (5 to 0)**
 
 Unanimous (5-0)
-
-=======
->>>>>>> origin/main
 
 ---
 

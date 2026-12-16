@@ -416,8 +416,6 @@ Moving on to scheduled items. There are none, items for direction. There are non
 Councillor Preble and seconded by Councillor Frank. And hand vote, don't leave yet, hand vote. And that is carried, have a great day, everyone.
 
 </details>
-<<<<<<< HEAD
-
 ---
 
 ## Votes
@@ -433,9 +431,6 @@ Councillor Preble and seconded by Councillor Frank. And hand vote, don't leave y
 **✅ Motion Passed (4 to 0)**
 
 Unanimous (4-0)
-
-=======
->>>>>>> origin/main
 
 ---
 
