@@ -2,11 +2,11 @@
   "councillor": "Josh Morgan",
   "slug": "j-morgan",
   "attendance": {
-    "totalMeetings": 798,
-    "present": 737,
+    "totalMeetings": 809,
+    "present": 748,
     "absent": 61,
     "remote": 1,
-    "attendanceRate": 92.35588972431079,
+    "attendanceRate": 92.45982694684795,
     "trend": [
       {
         "period": "2014",
@@ -83,98 +83,152 @@
       {
         "period": "2026",
         "attendanceRate": 100,
-        "meetingsAttended": 27,
-        "meetingsTotal": 27
+        "meetingsAttended": 38,
+        "meetingsTotal": 38
       }
     ],
     "trendDirection": "improving"
   },
   "voting": {
-    "totalVotes": 12634,
-    "yeas": 10406,
-    "nays": 666,
-    "absent": 1010,
-    "participationRate": 87.63653633053666,
-    "yeaRate": 93.98482658959537,
-    "contestedDissentRate": 10.681955340977671,
-    "contestedVotes": 3314,
-    "substantiveVotes": 9108,
-    "substantiveYeas": 7453,
-    "substantiveNays": 666,
-    "substantiveParticipationRate": 89.14141414141415,
-    "substantiveYeaRate": 91.79701933735683
+    "totalVotes": 12848,
+    "yeas": 10590,
+    "nays": 679,
+    "absent": 1019,
+    "participationRate": 87.7101494396015,
+    "yeaRate": 93.97462064069572,
+    "contestedDissentRate": 10.641442506650902,
+    "contestedVotes": 3383,
+    "substantiveVotes": 9266,
+    "substantiveYeas": 7582,
+    "substantiveNays": 679,
+    "substantiveParticipationRate": 89.15389596373839,
+    "substantiveYeaRate": 91.78065609490376
   },
   "budgetVoting": {
-    "totalBudgetVotes": 1412,
-    "budgetYeas": 1203,
+    "totalBudgetVotes": 1416,
+    "budgetYeas": 1207,
     "budgetNays": 186,
     "budgetAbsent": 21
   },
   "topAlignments": [
     {
       "councillor": "Steve Lehman",
-      "sharedVotes": 3140,
-      "agreedVotes": 3024,
-      "alignmentRate": 96.30573248407643
+      "sharedVotes": 3251,
+      "agreedVotes": 3133,
+      "alignmentRate": 96.37034758535835
     },
     {
       "councillor": "Shawn Lewis",
-      "sharedVotes": 3248,
-      "agreedVotes": 3124,
-      "alignmentRate": 96.18226600985221
+      "sharedVotes": 3353,
+      "agreedVotes": 3228,
+      "alignmentRate": 96.2719952281539
     },
     {
       "councillor": "Peter Cuddy",
-      "sharedVotes": 1629,
-      "agreedVotes": 1551,
-      "alignmentRate": 95.21178637200737
+      "sharedVotes": 1683,
+      "agreedVotes": 1603,
+      "alignmentRate": 95.2465834818776
     },
     {
       "councillor": "Jerry Pribil",
-      "sharedVotes": 1621,
-      "agreedVotes": 1539,
-      "alignmentRate": 94.94139420111043
+      "sharedVotes": 1675,
+      "agreedVotes": 1592,
+      "alignmentRate": 95.04477611940298
     },
     {
       "councillor": "Hadleigh McAlister",
-      "sharedVotes": 1559,
-      "agreedVotes": 1475,
-      "alignmentRate": 94.6119307248236
+      "sharedVotes": 1674,
+      "agreedVotes": 1589,
+      "alignmentRate": 94.92234169653524
     }
   ],
   "bottomAlignments": [
     {
       "councillor": "Sam Trosow",
-      "sharedVotes": 1544,
-      "agreedVotes": 1316,
-      "alignmentRate": 85.23316062176166
+      "sharedVotes": 1646,
+      "agreedVotes": 1405,
+      "alignmentRate": 85.3584447144593
     },
     {
       "councillor": "Susan Stevenson",
-      "sharedVotes": 1534,
-      "agreedVotes": 1321,
-      "alignmentRate": 86.11473272490223
+      "sharedVotes": 1590,
+      "agreedVotes": 1372,
+      "alignmentRate": 86.28930817610063
     },
     {
       "councillor": "Paul Van Meerbergen",
-      "sharedVotes": 3074,
-      "agreedVotes": 2796,
-      "alignmentRate": 90.95640858815875
+      "sharedVotes": 3183,
+      "agreedVotes": 2900,
+      "alignmentRate": 91.10901665095822
     },
     {
       "councillor": "David Ferreira",
-      "sharedVotes": 1606,
-      "agreedVotes": 1464,
-      "alignmentRate": 91.15815691158157
+      "sharedVotes": 1701,
+      "agreedVotes": 1553,
+      "alignmentRate": 91.29923574368019
     },
     {
       "councillor": "Skylar Franke",
-      "sharedVotes": 1565,
-      "agreedVotes": 1448,
-      "alignmentRate": 92.52396166134186
+      "sharedVotes": 1680,
+      "agreedVotes": 1561,
+      "alignmentRate": 92.91666666666667
     }
   ],
   "notableDissents": [
+    {
+      "date": "2026-11-24",
+      "meetingTitle": "2nd Meeting of Council",
+      "itemTitle": "(4.36) Consideration of Appointments to the London Public Library Board",
+      "motionText": "That the motion BE AMENDED to remove Scott Andrew Collyer from appointment to the London Public Library Board.",
+      "vote": "nay",
+      "result": "Motion Passed (14 to 1)",
+      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=4501dbf4-9460-4b5d-8707-12f6e3e5edef&Agenda=PostMinutes&lang=English"
+    },
+    {
+      "date": "2026-11-24",
+      "meetingTitle": "2nd Meeting of Council",
+      "itemTitle": "(4.36) Consideration of Appointments to the London Public Library Board",
+      "motionText": "That appointment to the London Public Library Board be determined by run off ballot between Wonder Afua Hiadzi and Ethan Hickey BE APPROVED.",
+      "vote": "nay",
+      "result": "Motion Passed (13 to 2)",
+      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=4501dbf4-9460-4b5d-8707-12f6e3e5edef&Agenda=PostMinutes&lang=English"
+    },
+    {
+      "date": "2026-10-14",
+      "meetingTitle": "15th Meeting of Council",
+      "itemTitle": "(3.4) 954 Gainsborough Road - Z-26089",
+      "motionText": "That the application dated September 29, 2026, from Royal Premier Homes, care of Zelinka Priamo Ltd. related to the property located at 954 Gainsborough Road BE REFERRED to December 1, 2026, meeting o...",
+      "vote": "nay",
+      "result": "Motion Passed (8 to 6)",
+      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=bad379f2-e4e6-4fd2-940d-197c45f74d87&Agenda=PostMinutes&lang=English"
+    },
+    {
+      "date": "2026-08-25",
+      "meetingTitle": "13th Meeting of Council",
+      "itemTitle": "(2.2) Proposed Winter Response for 2026-2027 (Relates to Bill No. 301)",
+      "motionText": "That the following part BE APPROVED: iii)   all proposed locations be subject to fire and by-law compliance review and sign-off by the appropriate City officials prior to the execution of any related ...",
+      "vote": "nay",
+      "result": "Motion Passed (10 to 5)",
+      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=7383f3f3-51de-4153-8776-6e7bab9ab9d6&Agenda=PostMinutes&lang=English"
+    },
+    {
+      "date": "2026-08-25",
+      "meetingTitle": "13th Meeting of Council",
+      "itemTitle": "(2.3) Housing Stability Services Procurement  and Delivery Framework - Emergency Shelter Guidelines 2011 vs. 2026 Comparative Analysis",
+      "motionText": "That the following part BE APPROVED: d) the Civic Administration BE DIRECTED to amend the Emergency Shelter Guidelines, as appended to the above-noted staff report as Appendix “A”, to: i. remove any p...",
+      "vote": "yea",
+      "result": "Motion Failed (7 to 8)",
+      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=7383f3f3-51de-4153-8776-6e7bab9ab9d6&Agenda=PostMinutes&lang=English"
+    },
+    {
+      "date": "2026-08-25",
+      "meetingTitle": "13th Meeting of Council",
+      "itemTitle": "By-laws",
+      "motionText": "That the motion to refer BE AMENDED to bring forward Bill No. 306 to the October 14th, 2026 meeting of Municipal Council.",
+      "vote": "nay",
+      "result": "Motion Passed (7 to 6)",
+      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=7383f3f3-51de-4153-8776-6e7bab9ab9d6&Agenda=PostMinutes&lang=English"
+    },
     {
       "date": "2026-07-13",
       "meetingTitle": "11th Meeting of the Community and Protective Services Committee",
@@ -210,76 +264,22 @@
       "vote": "yea",
       "result": "Motion Failed (9 to 4)",
       "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=4ded2b07-9300-45c5-9b86-489f66930984&Agenda=PostMinutes&lang=English"
-    },
-    {
-      "date": "2026-06-09",
-      "meetingTitle": "The 9th Meeting of the Planning and Environment Committee",
-      "itemTitle": "Councillor C. Rahman - Third-Party Appeal Mechanism ",
-      "motionText": "That the submission dated June 9, 2026, from Councillor C. Rahman related to Third-Party Appeal Mechanism, BE RECEIVED; \n\n\n\nit being noted that the Planning and Environment Committee received the foll...",
-      "vote": "nay",
-      "result": "Motion Passed (3 to 2)",
-      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=ff301408-3802-4bf4-80b0-8796af8fd0fd&Agenda=PostMinutes&lang=English"
-    },
-    {
-      "date": "2026-06-02",
-      "meetingTitle": "9th Meeting of Council",
-      "itemTitle": "(3.3) 1103 & 1111 Westdel Bourne - OZ-25072",
-      "motionText": "That the application of Westdell Development Corporation (c/o MHBC Planning, Urban Design & Landscape Architecture) relating to the property located at 1103 & 1111 Westdel Bourne BE REFERRED to a futu...",
-      "vote": "yea",
-      "result": "Motion Failed (7 to 7)",
-      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=7241e2a5-5faa-4da2-87e3-5aa7366fda9f&Agenda=PostMinutes&lang=English"
-    },
-    {
-      "date": "2026-03-24",
-      "meetingTitle": "5th Meeting of the Strategic Priorities and Policy Committee",
-      "itemTitle": "Mayoral Direction 2026-001: Creation of an Affordable Home Ownership Incentive Program - Report Back on Program Options",
-      "motionText": "That the motion BE AMENDED to have the report back to the Strategic Priorities and Policy Committee.",
-      "vote": "nay",
-      "result": "Motion Passed (10 to 4)",
-      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=5b8ccf34-419e-4480-af6f-4160e9259405&Agenda=PostMinutes&lang=English"
-    },
-    {
-      "date": "2026-03-09",
-      "meetingTitle": "4th Meeting of the Community and Protective Services Committee",
-      "itemTitle": "Request to Expedite the Review of the Property Standards By-law CP-24 as it Pertains to Property Conditions that Enable Rat Infestations",
-      "motionText": "That the motion BE AMENDED to add a new part d) to read as follows: The Civic Administration BE DIRECTED to consult with the Environmental Stewardship and Action Community Advisory Committee about the...",
-      "vote": "nay",
-      "result": "Motion Passed (5 to 1)",
-      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=0f86effb-a62a-473d-a937-36ca9a9f4d4a&Agenda=PostMinutes&lang=English"
-    },
-    {
-      "date": "2026-02-10",
-      "meetingTitle": "3rd Council Meeting",
-      "itemTitle": "(2.3) System Area Update: Supports for Those Living Unsheltered: Basic Needs and Pathway Options",
-      "motionText": "That, the staff report dated January 26, 2026 with respect to the System Area Update: Supports for Those Living Unsheltered: Basic Needs and Pathway Options, BE REFERRED to a future meeting of the Com...",
-      "vote": "nay",
-      "result": "Motion Passed (8 to 7)",
-      "meetingUrl": "https://pub-london.escribemeetings.com/Meeting.aspx?Id=b6c5d586-4a93-4c11-a4fe-af8e68db64d4&Agenda=PostMinutes&lang=English"
-    },
-    {
-      "date": "2026-02-10",
-      "meetingTitle": "3rd Council Meeting",
-      "itemTitle": "(3.4) 767 Fanshawe Park Road East and 679 Dunboyne Crescent - Z-25151 (Relates to Bill No. 82)",
-      "motionText": "vi) the sidewalk and/or access on/through 679 Dunboyne Crescent from the apartment complex development at 767 Fanshawe Park Road East to Dunboyne Crescent shall be prohibited.",
-      "vote": "nay",
-      "result": "Motion Passed (10 to 5)",
-      "meetingUrl": "https://pub-london.escribemeetings.com/Meeting.aspx?Id=b6c5d586-4a93-4c11-a4fe-af8e68db64d4&Agenda=PostMinutes&lang=English"
     }
   ],
   "committeeActivity": [
     {
       "committee": "Council",
-      "totalVotes": 6691,
-      "yeas": 6134,
-      "nays": 368,
-      "participationRate": 97.17531011806905
+      "totalVotes": 6818,
+      "yeas": 6247,
+      "nays": 381,
+      "participationRate": 97.21325902024054
     },
     {
       "committee": "Strategic Priorities and Policy Committee",
-      "totalVotes": 2947,
-      "yeas": 2259,
+      "totalVotes": 3013,
+      "yeas": 2318,
       "nays": 176,
-      "participationRate": 82.62639972853749
+      "participationRate": 82.77464321274476
     },
     {
       "committee": "Corporate Services Committee",
@@ -318,10 +318,10 @@
     },
     {
       "committee": "Infrastructure and Corporate Services Committee",
-      "totalVotes": 67,
-      "yeas": 46,
+      "totalVotes": 88,
+      "yeas": 58,
       "nays": 4,
-      "participationRate": 74.6268656716418
+      "participationRate": 70.45454545454545
     }
   ]
 }

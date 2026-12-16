@@ -2,11 +2,11 @@
   "councillor": "Corrine Rahman",
   "slug": "c-rahman",
   "attendance": {
-    "totalMeetings": 243,
-    "present": 242,
+    "totalMeetings": 254,
+    "present": 253,
     "absent": 1,
     "remote": 0,
-    "attendanceRate": 99.58847736625515,
+    "attendanceRate": 99.60629921259843,
     "trend": [
       {
         "period": "2022",
@@ -35,203 +35,203 @@
       {
         "period": "2026",
         "attendanceRate": 100,
-        "meetingsAttended": 26,
-        "meetingsTotal": 26
+        "meetingsAttended": 37,
+        "meetingsTotal": 37
       }
     ],
     "trendDirection": "stable"
   },
   "voting": {
-    "totalVotes": 4263,
-    "yeas": 3563,
-    "nays": 393,
+    "totalVotes": 4484,
+    "yeas": 3756,
+    "nays": 413,
     "absent": 48,
-    "participationRate": 92.79849870982876,
-    "yeaRate": 90.06572295247724,
-    "contestedDissentRate": 16.634676903390915,
-    "contestedVotes": 1563,
-    "substantiveVotes": 2988,
-    "substantiveYeas": 2306,
-    "substantiveNays": 393,
-    "substantiveParticipationRate": 90.32797858099063,
-    "substantiveYeaRate": 85.43905150055576
+    "participationRate": 92.9750223015165,
+    "yeaRate": 90.09354761333654,
+    "contestedDissentRate": 16.737935247403787,
+    "contestedVotes": 1637,
+    "substantiveVotes": 3156,
+    "substantiveYeas": 2446,
+    "substantiveNays": 413,
+    "substantiveParticipationRate": 90.5893536121673,
+    "substantiveYeaRate": 85.55438964672962
   },
   "budgetVoting": {
-    "totalBudgetVotes": 471,
-    "budgetYeas": 371,
+    "totalBudgetVotes": 477,
+    "budgetYeas": 377,
     "budgetNays": 99,
     "budgetAbsent": 1
   },
   "topAlignments": [
     {
       "councillor": "Josh Morgan",
-      "sharedVotes": 1619,
-      "agreedVotes": 1522,
-      "alignmentRate": 94.00864731315627
-    },
-    {
-      "councillor": "Jerry Pribil",
-      "sharedVotes": 1719,
-      "agreedVotes": 1607,
-      "alignmentRate": 93.48458406050028
+      "sharedVotes": 1728,
+      "agreedVotes": 1630,
+      "alignmentRate": 94.32870370370371
     },
     {
       "councillor": "Steve Lehman",
-      "sharedVotes": 1667,
-      "agreedVotes": 1557,
-      "alignmentRate": 93.40131973605278
+      "sharedVotes": 1776,
+      "agreedVotes": 1663,
+      "alignmentRate": 93.63738738738738
     },
     {
       "councillor": "Hadleigh McAlister",
-      "sharedVotes": 1636,
-      "agreedVotes": 1527,
-      "alignmentRate": 93.33740831295843
+      "sharedVotes": 1752,
+      "agreedVotes": 1640,
+      "alignmentRate": 93.60730593607306
+    },
+    {
+      "councillor": "Jerry Pribil",
+      "sharedVotes": 1781,
+      "agreedVotes": 1667,
+      "alignmentRate": 93.59910162829871
     },
     {
       "councillor": "Skylar Franke",
-      "sharedVotes": 1769,
-      "agreedVotes": 1643,
-      "alignmentRate": 92.87733182589034
+      "sharedVotes": 1878,
+      "agreedVotes": 1751,
+      "alignmentRate": 93.23748668796593
     }
   ],
   "bottomAlignments": [
     {
       "councillor": "Susan Stevenson",
-      "sharedVotes": 1603,
-      "agreedVotes": 1377,
-      "alignmentRate": 85.90143480973175
+      "sharedVotes": 1657,
+      "agreedVotes": 1425,
+      "alignmentRate": 85.9987929993965
     },
     {
       "councillor": "Sam Trosow",
-      "sharedVotes": 1589,
-      "agreedVotes": 1373,
-      "alignmentRate": 86.40654499685337
+      "sharedVotes": 1706,
+      "agreedVotes": 1476,
+      "alignmentRate": 86.51817116060961
     },
     {
       "councillor": "Paul Van Meerbergen",
-      "sharedVotes": 1618,
-      "agreedVotes": 1427,
-      "alignmentRate": 88.19530284301607
+      "sharedVotes": 1721,
+      "agreedVotes": 1524,
+      "alignmentRate": 88.55316676350958
     },
     {
       "councillor": "David Ferreira",
-      "sharedVotes": 1646,
-      "agreedVotes": 1494,
-      "alignmentRate": 90.76549210206562
+      "sharedVotes": 1756,
+      "agreedVotes": 1597,
+      "alignmentRate": 90.94533029612755
     },
     {
       "councillor": "Elizabeth Peloza",
-      "sharedVotes": 1500,
-      "agreedVotes": 1364,
-      "alignmentRate": 90.93333333333334
+      "sharedVotes": 1602,
+      "agreedVotes": 1460,
+      "alignmentRate": 91.13607990012484
     }
   ],
   "notableDissents": [
     {
-      "date": "2026-07-21",
-      "meetingTitle": "12th Meeting of Council",
-      "itemTitle": "By-laws",
-      "motionText": "That Introduction and First Reading of Revised Bill No. 285 BE APPROVED.",
+      "date": "2026-11-30",
+      "meetingTitle": "1st Meeting of the Community and Protective Services Committee",
+      "itemTitle": "Parking Enforcement Technology Upgrades  ̶  Limited Tender Procurement Award",
+      "motionText": "That the staff report, dated November 30, 2026, with respect to Parking Enforcement Technology Upgrades Limited Tender Procurement Award, BE REFERRED back to the Civic Administration to bring a report...",
       "vote": "nay",
-      "result": "Motion Passed (10 to 2)",
-      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=62bb49c2-d761-4de8-9a00-8c409a042a4f&Agenda=PostMinutes&lang=English"
+      "result": "Motion Passed (3 to 2)",
+      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=b9357acd-aefc-4720-b78a-c7fea9276716&Agenda=PostMinutes&lang=English"
     },
     {
-      "date": "2026-07-21",
-      "meetingTitle": "12th Meeting of Council",
-      "itemTitle": "By-laws",
-      "motionText": "That Second Reading of Revised Bill No. 285 BE APPROVED.",
-      "vote": "nay",
-      "result": "Motion Passed (10 to 2)",
-      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=62bb49c2-d761-4de8-9a00-8c409a042a4f&Agenda=PostMinutes&lang=English"
+      "date": "2026-11-30",
+      "meetingTitle": "1st Meeting of the Community and Protective Services Committee",
+      "itemTitle": "Health and Homelessness Partnership - 2026 Research and Evaluation Update",
+      "motionText": "That, pursuant to section 32.5 of the Council Procedure By-law, “shall the ruling of the Chair BE SUSTAINED?”",
+      "vote": "yea",
+      "result": "Motion Failed (2 to 3)",
+      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=b9357acd-aefc-4720-b78a-c7fea9276716&Agenda=PostMinutes&lang=English"
     },
     {
-      "date": "2026-07-21",
-      "meetingTitle": "12th Meeting of Council",
-      "itemTitle": "By-laws",
-      "motionText": "That Third Reading and Enactment of Revised Bill No. 285 BE APPROVED.",
-      "vote": "nay",
-      "result": "Motion Passed (10 to 2)",
-      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=62bb49c2-d761-4de8-9a00-8c409a042a4f&Agenda=PostMinutes&lang=English"
-    },
-    {
-      "date": "2026-07-13",
-      "meetingTitle": "11th Meeting of the Community and Protective Services Committee",
-      "itemTitle": "Proposed Winter Response for 2026-2027",
-      "motionText": "That parts b), c) and d) of the motion BE APPROVED.",
+      "date": "2026-11-30",
+      "meetingTitle": "1st Meeting of the Community and Protective Services Committee",
+      "itemTitle": "Health and Homelessness Partnership - 2026 Research and Evaluation Update",
+      "motionText": "That the Committee recess at this time, for 5 minutes.",
       "vote": "nay",
       "result": "Motion Passed (4 to 1)",
-      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=53c2a71a-1940-4b5f-95c0-1bf896263d61&Agenda=PostMinutes&lang=English"
+      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=b9357acd-aefc-4720-b78a-c7fea9276716&Agenda=PostMinutes&lang=English"
     },
     {
-      "date": "2026-07-13",
-      "meetingTitle": "11th Meeting of the Community and Protective Services Committee",
-      "itemTitle": "City of London Special Constable Program",
-      "motionText": "That the motion BE AMENDED by replacing the words \"establishing a City of London Special Constable Program\" with \"implementing a permanent City of London Special Constable Program\"; and amending claus...",
-      "vote": "yea",
-      "result": "Motion Failed (3 to 3)",
-      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=53c2a71a-1940-4b5f-95c0-1bf896263d61&Agenda=PostMinutes&lang=English"
-    },
-    {
-      "date": "2026-07-13",
-      "meetingTitle": "11th Meeting of the Community and Protective Services Committee",
-      "itemTitle": "By-law Enforcement Administrative Fees",
-      "motionText": "That the motion be amended to add \"and any cost recovery associated\" after the words \"administrative fee\".",
+      "date": "2026-11-30",
+      "meetingTitle": "1st Meeting of the Community and Protective Services Committee",
+      "itemTitle": "Health and Homelessness Partnership - 2026 Research and Evaluation Update",
+      "motionText": "That the amendment to the motion, as amended, BE APPROVED.",
       "vote": "nay",
-      "result": "Motion Passed (4 to 1)",
-      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=53c2a71a-1940-4b5f-95c0-1bf896263d61&Agenda=PostMinutes&lang=English"
+      "result": "Motion Passed (3 to 2)",
+      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=b9357acd-aefc-4720-b78a-c7fea9276716&Agenda=PostMinutes&lang=English"
     },
     {
-      "date": "2026-06-23",
-      "meetingTitle": "11th Meeting of Council",
-      "itemTitle": "(3.6) 1057-1061 Richmond Street - Z-26051 (Relates to Bill No. 259)",
-      "motionText": "That, pursuant to section 10.5 of the Council Procedure By-law, “shall the ruling of the Chair BE SUSTAINED?”",
-      "vote": "yea",
-      "result": "Motion Failed (5 to 8)",
-      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=948470cd-fe8f-491c-afab-0012197b9009&Agenda=PostMinutes&lang=English"
+      "date": "2026-11-30",
+      "meetingTitle": "1st Meeting of the Community and Protective Services Committee",
+      "itemTitle": "Health and Homelessness Partnership - 2026 Research and Evaluation Update",
+      "motionText": "That the remainder of the motion, as amended, BE APPROVED",
+      "vote": "nay",
+      "result": "Motion Passed (3 to 2)",
+      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=b9357acd-aefc-4720-b78a-c7fea9276716&Agenda=PostMinutes&lang=English"
     },
     {
-      "date": "2026-06-23",
-      "meetingTitle": "11th Meeting of Council",
-      "itemTitle": "(3.6) 1057-1061 Richmond Street - Z-26051 (Relates to Bill No. 259)",
-      "motionText": "That, on the recommendation of the Director, Planning and Development, the following actions be taken with respect to the application of 1001436158 Ontario Inc. (Royal Premier Homes) relating to the p...",
+      "date": "2026-10-14",
+      "meetingTitle": "15th Meeting of Council",
+      "itemTitle": "(2.6) Designation Under Part IV of the Ontario Heritage Act for the Heritage Listed Property at 4307 Colonel Talbot Road",
+      "motionText": "That notwithstanding the recommendation of the Director, Planning and Development, the staff report dated September 21, 2026, related to the Designation Under Part IV of the Ontario Heritage Act for t...",
+      "vote": "nay",
+      "result": "Motion Passed (9 to 6)",
+      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=bad379f2-e4e6-4fd2-940d-197c45f74d87&Agenda=PostMinutes&lang=English"
+    },
+    {
+      "date": "2026-10-14",
+      "meetingTitle": "15th Meeting of Council",
+      "itemTitle": "(3.4) 954 Gainsborough Road - Z-26089",
+      "motionText": "That the application dated September 29, 2026, from Royal Premier Homes, care of Zelinka Priamo Ltd. related to the property located at 954 Gainsborough Road BE REFERRED to December 1, 2026, meeting o...",
+      "vote": "nay",
+      "result": "Motion Passed (8 to 6)",
+      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=bad379f2-e4e6-4fd2-940d-197c45f74d87&Agenda=PostMinutes&lang=English"
+    },
+    {
+      "date": "2026-10-14",
+      "meetingTitle": "15th Meeting of Council",
+      "itemTitle": "By-laws",
+      "motionText": "That Introduction and First Reading of Bill No. 352, BE APPROVED.",
       "vote": "nay",
       "result": "Motion Passed (10 to 3)",
-      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=948470cd-fe8f-491c-afab-0012197b9009&Agenda=PostMinutes&lang=English"
+      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=bad379f2-e4e6-4fd2-940d-197c45f74d87&Agenda=PostMinutes&lang=English"
     },
     {
-      "date": "2026-06-23",
-      "meetingTitle": "11th Meeting of Council",
-      "itemTitle": "(3.7) 36 Wethered Street - Z-26050 (Relates to Bill No. 260)",
-      "motionText": "That, on the recommendation of the Director, Planning and Development, the following actions be taken with respect to the application of Monteith Brown Planning Consultants Ltd. (c/o Jay McGuffin) rel...",
-      "vote": "nay",
-      "result": "Motion Passed (10 to 3)",
-      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=948470cd-fe8f-491c-afab-0012197b9009&Agenda=PostMinutes&lang=English"
-    },
-    {
-      "date": "2026-06-23",
-      "meetingTitle": "11th Meeting of Council",
-      "itemTitle": "(3.8) 929 Cheapside Street - Z-26003 (Relates to Bill No. 261)",
-      "motionText": "That, on the recommendation of the Director, Planning and Development, the following actions be taken with respect to the application of 929 Cheapside Inc. (c/o Monteith Brown Planning Consultants) re...",
+      "date": "2026-10-14",
+      "meetingTitle": "15th Meeting of Council",
+      "itemTitle": "By-laws",
+      "motionText": "That Second Reading of Bill No. 352, BE APPROVED.",
       "vote": "nay",
       "result": "Motion Passed (9 to 4)",
-      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=948470cd-fe8f-491c-afab-0012197b9009&Agenda=PostMinutes&lang=English"
+      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=bad379f2-e4e6-4fd2-940d-197c45f74d87&Agenda=PostMinutes&lang=English"
+    },
+    {
+      "date": "2026-10-14",
+      "meetingTitle": "15th Meeting of Council",
+      "itemTitle": "By-laws",
+      "motionText": "That Third Reading and Enactment of Bill No. 352, BE APPROVED.",
+      "vote": "nay",
+      "result": "Motion Passed (9 to 4)",
+      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=bad379f2-e4e6-4fd2-940d-197c45f74d87&Agenda=PostMinutes&lang=English"
     }
   ],
   "committeeActivity": [
     {
       "committee": "Council",
-      "totalVotes": 2119,
-      "yeas": 1830,
-      "nays": 218,
-      "participationRate": 96.64936290703162
+      "totalVotes": 2246,
+      "yeas": 1940,
+      "nays": 234,
+      "participationRate": 96.79430097951915
     },
     {
       "committee": "Strategic Priorities and Policy Committee",
-      "totalVotes": 1092,
-      "yeas": 776,
+      "totalVotes": 1158,
+      "yeas": 835,
       "nays": 91,
-      "participationRate": 79.3956043956044
+      "participationRate": 79.96545768566494
     },
     {
       "committee": "Planning and Environment Committee",
@@ -249,10 +249,10 @@
     },
     {
       "committee": "Community and Protective Services Committee",
-      "totalVotes": 157,
-      "yeas": 148,
-      "nays": 8,
-      "participationRate": 99.36305732484077
+      "totalVotes": 185,
+      "yeas": 172,
+      "nays": 12,
+      "participationRate": 99.45945945945947
     },
     {
       "committee": "Infrastructure and Corporate Services Committee",

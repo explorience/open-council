@@ -80,7 +80,7 @@ That Council convenes In Closed Session, from 1:17 PM to 1:46 PM.
 
 ## 5.1&nbsp;&nbsp;&nbsp;8th Meeting held on May 12, 2026
 
-[2026-05-12 Council Minutes](</2026-05/2026-05-12 8th Meeting of Council>)
+[2026-05-12 Council Minutes](</2026-05/2026-05-12 - Council>)
 
 > Motion made by P. Van Meerbergen
 
@@ -315,7 +315,7 @@ None.
 
 ### 6.8.1&nbsp;&nbsp;&nbsp;8th Report of the Planning and Environment Committee
 
-[2026-05-26 PEC Report](</2026-05/2026-05-26 - Planning and Environment Committee>)
+[2026-05-26 PEC Report](</2026-05/2026-05-26 The 8th Meeting of the Planning and Environment Committee>)
 
 > Motion made by S. Lehman
 
@@ -353,7 +353,7 @@ That it BE NOTED that no pecuniary interests were disclosed.
 
 ****
 
-#### 6.8.1.2&nbsp;&nbsp;&nbsp;(2.1) 5th Report of the Community Advisory Committee on Planning
+#### 6.8.1.2&nbsp;&nbsp;&nbsp;[(2.1)](</2026-05/2026-05-26 The 8th Meeting of the Planning and Environment Committee#21added-5th-report-of-the-community-advisory-committee-on-planning>) 5th Report of the Community Advisory Committee on Planning
 
 > Motion made by S. Lehman
 
@@ -363,7 +363,7 @@ That the 5th Report of the Community Advisory Committee on Planning, from its me
 
 ****
 
-#### 6.8.1.3&nbsp;&nbsp;&nbsp;(3.1) 198-200 Maitland Street - OZ-26026 (Relates to Bill No.'s 222 and 234)
+#### 6.8.1.3&nbsp;&nbsp;&nbsp;[(3.1)](</2026-05/2026-05-26 The 8th Meeting of the Planning and Environment Committee#31198-200-maitland-street---oz-26026>) 198-200 Maitland Street - OZ-26026 (Relates to Bill No.'s 222 and 234)
 
 > Motion made by S. Lehman
 
@@ -397,7 +397,7 @@ it being acknowledged that any and all oral and written submissions from the pub
 
 ****
 
-#### 6.8.1.4&nbsp;&nbsp;&nbsp;(3.2) 119 & 127 Centre Street - OZ-26029
+#### 6.8.1.4&nbsp;&nbsp;&nbsp;[(3.2)](</2026-05/2026-05-26 The 8th Meeting of the Planning and Environment Committee#32119--127-centre-street---oz-26029>) 119 & 127 Centre Street - OZ-26029
 
 > Motion made by S. Lehman
 
@@ -461,7 +461,7 @@ it being acknowledged that any and all oral and written submissions from the pub
 
 ****
 
-#### 6.8.1.6&nbsp;&nbsp;&nbsp;(5.1) Deferred Matters List
+#### 6.8.1.6&nbsp;&nbsp;&nbsp;[(5.1)](</2026-05/2026-05-26 The 8th Meeting of the Planning and Environment Committee#51deferred-matters-list>) Deferred Matters List
 
 > Motion made by S. Lehman
 
@@ -471,7 +471,7 @@ That the Deferred Matters List BE RECEIVED.
 
 ****
 
-#### 6.8.1.5&nbsp;&nbsp;&nbsp;(3.3) 1103 & 1111 Westdel Bourne - OZ-25072
+#### 6.8.1.5&nbsp;&nbsp;&nbsp;[(3.3)](</2026-05/2026-05-26 The 8th Meeting of the Planning and Environment Committee#331103--1111-westdel-bourne---oz-25072>) 1103 & 1111 Westdel Bourne - OZ-25072
 
 > Motion made by S. Lehman
 
@@ -745,7 +745,7 @@ d)    AUTHORIZE the Deputy City Manager, Neighbourhood and Community-Wide Serv
 
 ### 6.8.3&nbsp;&nbsp;&nbsp;7th Report of the Strategic Priorities and Policy Committee
 
-[2026-05-28 SPPC Report 7](</2026-05/2026-05-28 7th Meeting of the Strategic Priorities and Policy Committee>)
+[2026-05-28 SPPC Report 7](</2026-05/2026-05-28 - Strategic Priorities and Policy Committee>)
 
 > Motion made by C. Rahman
 
@@ -783,7 +783,7 @@ That it BE NOTED that no pecuniary interests were disclosed.
 
 ****
 
-#### 6.8.3.2&nbsp;&nbsp;&nbsp;[(2.1)](</2026-05/2026-05-28 7th Meeting of the Strategic Priorities and Policy Committee#212026-corporate-asset-management-plan-progress-review>) 2026 Corporate Asset Management Plan Progress Review
+#### 6.8.3.2&nbsp;&nbsp;&nbsp;(2.1) 2026 Corporate Asset Management Plan Progress Review
 
 > Motion made by C. Rahman
 
@@ -793,7 +793,7 @@ That, on the recommendation of the Deputy City Manager, Finance Supports, the re
 
 ****
 
-#### 6.8.3.3&nbsp;&nbsp;&nbsp;[(2.2)](</2026-05/2026-05-28 7th Meeting of the Strategic Priorities and Policy Committee#22request-for-shareholders-meeting---london--middlesex-community-housing>) Request for Shareholder's Meeting - London & Middlesex Community Housing
+#### 6.8.3.3&nbsp;&nbsp;&nbsp;(2.2) Request for Shareholder's Meeting - London & Middlesex Community Housing
 
 > Motion made by C. Rahman
 
@@ -815,7 +815,7 @@ it being noted that the Strategic Priorities and Policy Committee received a com
 
 ****
 
-#### 6.8.3.4&nbsp;&nbsp;&nbsp;[(2.3)](</2026-05/2026-05-28 7th Meeting of the Strategic Priorities and Policy Committee#23request-for-shareholders-meeting---housing-development-corporation-london>) Request for Shareholder's Meeting - Housing Development Corporation, London
+#### 6.8.3.4&nbsp;&nbsp;&nbsp;(2.3) Request for Shareholder's Meeting - Housing Development Corporation, London
 
 > Motion made by C. Rahman
 
@@ -837,7 +837,7 @@ it being noted that the Strategic Priorities and Policy Committee received a com
 
 ****
 
-#### 6.8.3.5&nbsp;&nbsp;&nbsp;[(2.4)](</2026-05/2026-05-28 7th Meeting of the Strategic Priorities and Policy Committee#24strategic-plan-implementation-update-mid-year-2026>) Strategic Plan Implementation Update: Mid-Year 2026
+#### 6.8.3.5&nbsp;&nbsp;&nbsp;(2.4) Strategic Plan Implementation Update: Mid-Year 2026
 
 > Motion made by C. Rahman
 
@@ -847,7 +847,7 @@ That, on the recommendation of the City Manager, the report including the 2026 M
 
 ****
 
-#### 6.8.3.6&nbsp;&nbsp;&nbsp;[(2.5)](</2026-05/2026-05-28 7th Meeting of the Strategic Priorities and Policy Committee#25rbc-place-london-steam-transition>) RBC Place London Steam Transition
+#### 6.8.3.6&nbsp;&nbsp;&nbsp;(2.5) RBC Place London Steam Transition
 
 > Motion made by C. Rahman
 
@@ -869,7 +869,7 @@ c)    the Civic Administration BE DIRECTED to provide a report to the Strategi
 
 ****
 
-#### 6.8.3.7&nbsp;&nbsp;&nbsp;[(2.6)](</2026-05/2026-05-28 7th Meeting of the Strategic Priorities and Policy Committee#26review-of-rfpq-2025-056-redevelopment-of-city-hall-campus-procurement-and-related-information>) Review of RFPQ 2025-056 Redevelopment of City Hall Campus Procurement and Related Information
+#### 6.8.3.7&nbsp;&nbsp;&nbsp;(2.6) Review of RFPQ 2025-056 Redevelopment of City Hall Campus Procurement and Related Information
 
 > Motion made by C. Rahman
 
@@ -879,7 +879,7 @@ That, on the recommendation of the Deputy City Manager, Finance Supports, the re
 
 ****
 
-#### 6.8.3.8&nbsp;&nbsp;&nbsp;[(3.1)](</2026-05/2026-05-28 7th Meeting of the Strategic Priorities and Policy Committee#31not-to-be-heard-before-105-pm---london-hydro-inc---2025-annual-general-meeting-of-the-shareholder-annual-resolutions>) London Hydro Inc. - 2025 Annual General Meeting of the Shareholder Annual Resolutions (Relates to Bill No. 219)
+#### 6.8.3.8&nbsp;&nbsp;&nbsp;(3.1) London Hydro Inc. - 2025 Annual General Meeting of the Shareholder Annual Resolutions (Relates to Bill No. 219)
 
 > Motion made by C. Rahman
 
@@ -905,7 +905,7 @@ d)   the communication regarding the Draft Shareholder Resolution BE RECEIVED.
 
 ****
 
-#### 6.8.3.9&nbsp;&nbsp;&nbsp;[(3.2)](</2026-05/2026-05-28 7th Meeting of the Strategic Priorities and Policy Committee#32delegation---ysni-semsedini-chief-executive-officer-london-hydro-inc---london-hydro-holdings-inc-newco>) London Hydro Holdings Inc. ("NewCo")
+#### 6.8.3.9&nbsp;&nbsp;&nbsp;(3.2) London Hydro Holdings Inc. ("NewCo")
 
 > Motion made by C. Rahman
 
@@ -931,7 +931,7 @@ it being noted that the Strategic Priorities and Policy Committee heard a verbal
 
 ****
 
-#### 6.8.3.10&nbsp;&nbsp;&nbsp;[(3.3)](</2026-05/2026-05-28 7th Meeting of the Strategic Priorities and Policy Committee#33delegation---kelly-paleczny-general-manager-london-transit-commission---2025-london-transit-commission-annual-report>) 2025 London Transit Commission Annual Report
+#### 6.8.3.10&nbsp;&nbsp;&nbsp;(3.3) 2025 London Transit Commission Annual Report
 
 > Motion made by C. Rahman
 
@@ -941,7 +941,7 @@ That the London Transit Commission 2025 Annual Report BE RECEIVED; it being note
 
 ****
 
-#### 6.8.3.11&nbsp;&nbsp;&nbsp;[(3.4)](</2026-05/2026-05-28 7th Meeting of the Strategic Priorities and Policy Committee#34delegation---paul-chisholm-chief-executive-officer-and-phil-squire-board-chair-london--middlesex-community-housing---lmch-master-regeneration-plan>) LMCH MasterRegeneration Plan
+#### 6.8.3.11&nbsp;&nbsp;&nbsp;(3.4) LMCH MasterRegeneration Plan
 
 > Motion made by C. Rahman
 
@@ -951,7 +951,7 @@ That the London & Middlesex Community Housing's 15-Year Regeneration Plan BE REC
 
 ****
 
-#### 6.8.3.13&nbsp;&nbsp;&nbsp;[(4.2)](</2026-05/2026-05-28 7th Meeting of the Strategic Priorities and Policy Committee#42london-transit-commission-governance-review-findings-and-recommendations>) London Transit Commission Governance Review: Findings and Recommendations
+#### 6.8.3.13&nbsp;&nbsp;&nbsp;(4.2) London Transit Commission Governance Review: Findings and Recommendations
 
 > Motion made by C. Rahman
 
@@ -985,7 +985,7 @@ it being noted that the Strategic Priorities and Policy Committee heard a delega
 
 ****
 
-#### 6.8.3.14&nbsp;&nbsp;&nbsp;[(4.3)](</2026-05/2026-05-28 7th Meeting of the Strategic Priorities and Policy Committee#43request-to-maintain-the-size-of-the-london-police-service-board-at-seven-members>) Request to Maintain the Size of the London Police Service Board at Seven Members
+#### 6.8.3.14&nbsp;&nbsp;&nbsp;(4.3) Request to Maintain the Size of the London Police Service Board at Seven Members
 
 > Motion made by C. Rahman
 
@@ -1003,7 +1003,7 @@ b)  the communication dated May 12, 2026, from R. Gauss Chair, London Police Se
 
 ****
 
-#### 6.8.3.12&nbsp;&nbsp;&nbsp;[(4.1)](</2026-05/2026-05-28 7th Meeting of the Strategic Priorities and Policy Committee#41review-of-the-london--middlesex-community-housing-master-regeneration-plan>) Review of the London & Middlesex Community Housing Master Regeneration Plan
+#### 6.8.3.12&nbsp;&nbsp;&nbsp;(4.1) Review of the London & Middlesex Community Housing Master Regeneration Plan
 
 At 2:43 PM, Councillor S. Hillier leaves the meeting.
 
@@ -1300,7 +1300,7 @@ e)     the Mayor and the City Clerk BE AUTHORIZED to execute any contract or o
 
 ### 6.8.5&nbsp;&nbsp;&nbsp;2nd Report of the Audit Committee
 
-[2026-05-13 Special Audit Report 2](</2026-05/2026-05-13 2nd Special Meeting of the Audit Committee>)
+[2026-05-13 Special Audit Report 2](</2026-05/2026-05-13 - Audit Committee>)
 
 > Motion made by E. Peloza
 
@@ -1749,204 +1749,6 @@ The meeting adjourned at 2:52 PM.
 > **Bill No. 19**
 > 
 > By-law No. DR-112-180 - A by-law to provide for Drainage Works in the City of London (Holtby Drain Report)  (2.7/1/ICSC) (Third Reading Only)
-
----
-
-## Votes
-
-*15 substantive votes at this meeting (8 contested, 7 unanimous). Procedural motions excluded.*
-
-### 6.1. Expropriation of Lands - Wellington Gateway Project - Civil Works – Phase 2 – Report 2
-
-> That Council convene as the Approving Authority pursuant to the provisions of the Expropriations Act, R.S.O. 1990, c.E.26, as amended, for the purpose of considering Communication No. 1 from the Deputy City Manager, Environment and Infrastructure with respect to the expropriation of the lands as ...
-
-**✅ Motion Passed (13 to 1)**
-
-<details>
-<summary>View roll call</summary>
-
-**Yea (13):** [Josh Morgan](/councillors/current/j-morgan), [Hadleigh McAlister](/councillors/current/h-mcalister), [Shawn Lewis](/councillors/current/s-lewis), [Peter Cuddy](/councillors/current/p-cuddy), [Jerry Pribil](/councillors/current/j-pribil), [Sam Trosow](/councillors/current/s-trosow), [Corrine Rahman](/councillors/current/c-rahman), [Steve Lehman](/councillors/current/s-lehman), [Anna Hopkins](/councillors/current/a-hopkins), [Skylar Franke](/councillors/current/s-franke), [Elizabeth Peloza](/councillors/current/e-peloza), [David Ferreira](/councillors/current/d-ferreira), [Steve Hillier](/councillors/current/s-hillier)
-
-**Nay (1):** [Paul Van Meerbergen](/councillors/current/p-van-meerbergen)
-
-**Absent (1):** [Susan Stevenson](/councillors/current/s-stevenson)
-
-</details>
-
-### 6.1. Expropriation of Lands - Wellington Gateway Project - Civil Works – Phase 2 – Report 2
-
-> That, on the recommendation of the Deputy City Manager, Environment and Infrastructure, with the concurrence of the Director, Construction and Infrastructure Services, on the advice of the Director, Realty Services, with respect to the expropriation of lands as may be required for the project kno...
-
-**✅ Motion Passed (13 to 1)**
-
-<details>
-<summary>View roll call</summary>
-
-**Yea (13):** [Josh Morgan](/councillors/current/j-morgan), [Hadleigh McAlister](/councillors/current/h-mcalister), [Shawn Lewis](/councillors/current/s-lewis), [Peter Cuddy](/councillors/current/p-cuddy), [Jerry Pribil](/councillors/current/j-pribil), [Sam Trosow](/councillors/current/s-trosow), [Corrine Rahman](/councillors/current/c-rahman), [Steve Lehman](/councillors/current/s-lehman), [Anna Hopkins](/councillors/current/a-hopkins), [Skylar Franke](/councillors/current/s-franke), [Elizabeth Peloza](/councillors/current/e-peloza), [David Ferreira](/councillors/current/d-ferreira), [Steve Hillier](/councillors/current/s-hillier)
-
-**Nay (1):** [Paul Van Meerbergen](/councillors/current/p-van-meerbergen)
-
-**Absent (1):** [Susan Stevenson](/councillors/current/s-stevenson)
-
-</details>
-
-### 6.2. Expropriation of Lands - Wellington Gateway Project - Civil Works – Phase 3 – Report 3 (Relates to Bill No. 235)
-
-> That, on the recommendation of the Deputy City Manager, Environment and Infrastructure, with the concurrence of the Director, Construction and Infrastructure Services, on the advice of the Director, Realty Services, with respect to the expropriation of lands as may be required for the project kno...
-
-**✅ Motion Passed (13 to 1)**
-
-<details>
-<summary>View roll call</summary>
-
-**Yea (13):** [Josh Morgan](/councillors/current/j-morgan), [Hadleigh McAlister](/councillors/current/h-mcalister), [Shawn Lewis](/councillors/current/s-lewis), [Peter Cuddy](/councillors/current/p-cuddy), [Jerry Pribil](/councillors/current/j-pribil), [Sam Trosow](/councillors/current/s-trosow), [Corrine Rahman](/councillors/current/c-rahman), [Steve Lehman](/councillors/current/s-lehman), [Anna Hopkins](/councillors/current/a-hopkins), [Skylar Franke](/councillors/current/s-franke), [Elizabeth Peloza](/councillors/current/e-peloza), [David Ferreira](/councillors/current/d-ferreira), [Steve Hillier](/councillors/current/s-hillier)
-
-**Nay (1):** [Paul Van Meerbergen](/councillors/current/p-van-meerbergen)
-
-**Absent (1):** [Susan Stevenson](/councillors/current/s-stevenson)
-
-</details>
-
-### 6.8.1. 8th Report of the Planning and Environment Committee
-
-> That the 8th Report of the Planning and Environment Committee BE APPROVED with the exception of item 5 (3.3).
-
-**✅ Motion Passed (14 to 0)**
-
-Unanimous (14-0)
-
-### 6.8.1.5. (3.3) 1103 & 1111 Westdel Bourne - OZ-25072
-
-> That the application of Westdell Development Corporation (c/o MHBC Planning, Urban Design & Landscape Architecture) relating to the property located at 1103 & 1111 Westdel Bourne BE REFERRED to a future meeting of the Planning and Environment Committee to allow the applicant to consider the conso...
-
-**❌ Motion Failed (7 to 7) 🔥**
-
-<details>
-<summary>View roll call</summary>
-
-**Yea (7):** [Josh Morgan](/councillors/current/j-morgan), [Shawn Lewis](/councillors/current/s-lewis), [Peter Cuddy](/councillors/current/p-cuddy), [Jerry Pribil](/councillors/current/j-pribil), [Steve Lehman](/councillors/current/s-lehman), [Paul Van Meerbergen](/councillors/current/p-van-meerbergen), [Steve Hillier](/councillors/current/s-hillier)
-
-**Nay (7):** [Hadleigh McAlister](/councillors/current/h-mcalister), [Sam Trosow](/councillors/current/s-trosow), [Corrine Rahman](/councillors/current/c-rahman), [Anna Hopkins](/councillors/current/a-hopkins), [Skylar Franke](/councillors/current/s-franke), [Elizabeth Peloza](/councillors/current/e-peloza), [David Ferreira](/councillors/current/d-ferreira)
-
-**Absent (1):** [Susan Stevenson](/councillors/current/s-stevenson)
-
-</details>
-
-### 6.8.1.5. (3.3) 1103 & 1111 Westdel Bourne - OZ-25072
-
-> That, on the recommendation of the Director, Planning and Development, the following actions be taken with respect to the application of Westdell Development Corporation (c/o MHBC Planning, Urban Design & Landscape Architecture) relating to the property located at 1103 & 1111 Westdel Bourne:  a) ...
-
-**✅ Motion Passed (14 to 0)**
-
-Unanimous (14-0)
-
-### 6.8.2. 8th Report of the Community and Protective Services Committee
-
-> That the 8th Report of the Community and Protective Services Committee BE APPROVED with the exception of item 5 (2.4).
-
-**✅ Motion Passed (14 to 0)**
-
-Unanimous (14-0)
-
-### 6.8.2.5. (2.4) Thames Valley District School Board and City of London Joint Use of Facilities Agreement (Relates to Bill No. 218)
-
-> That on the recommendation of the Deputy City Manager, Neighbourhood and Community-Wide Services, the proposed by-law, as appended to the staff report dated May 25, 2026, as Appendix “A”, BE INTRODUCED at the Municipal Council meeting to be held on June 2, 2026, to:    a)    AUTHORIZE and APPROVE...
-
-**✅ Motion Passed (13 to 0)**
-
-Unanimous (13-0)
-
-### 6.8.3. 7th Report of the Strategic Priorities and Policy Committee
-
-> That the 7th Report of the Strategic Priorities and Policy Committee BE APPROVED with the exception of item 12 (4.1).
-
-**✅ Motion Passed (14 to 0)**
-
-Unanimous (14-0)
-
-### 6.8.3.12. (4.1) Review of the London & Middlesex Community Housing Master Regeneration Plan
-
-> That, on the recommendation of the Deputy City Manager, Finance Supports and the Deputy City Manager, Housing and Community Growth, the report on the London and Middlesex Community Housing Master Regeneration Plan BE RECEIVED for information. At 2:43 PM, Councillor S. Hillier leaves the meeting.
-
-**✅ Motion Passed (12 to 1)**
-
-<details>
-<summary>View roll call</summary>
-
-**Yea (12):** [Josh Morgan](/councillors/current/j-morgan), [Hadleigh McAlister](/councillors/current/h-mcalister), [Shawn Lewis](/councillors/current/s-lewis), [Peter Cuddy](/councillors/current/p-cuddy), [Jerry Pribil](/councillors/current/j-pribil), [Corrine Rahman](/councillors/current/c-rahman), [Steve Lehman](/councillors/current/s-lehman), [Anna Hopkins](/councillors/current/a-hopkins), [Paul Van Meerbergen](/councillors/current/p-van-meerbergen), [Skylar Franke](/councillors/current/s-franke), [Elizabeth Peloza](/councillors/current/e-peloza), [David Ferreira](/councillors/current/d-ferreira)
-
-**Nay (1):** [Sam Trosow](/councillors/current/s-trosow)
-
-**Absent (2):** [Susan Stevenson](/councillors/current/s-stevenson), [Steve Hillier](/councillors/current/s-hillier)
-
-</details>
-
-### 6.8.4. 10th Report of the Infrastructure and Corporate Services Committee
-
-> That the 10th Report of the Infrastructure and Corporate Services Committee BE APPROVED.
-
-**✅ Motion Passed (13 to 0)**
-
-Unanimous (13-0)
-
-### 6.8.5. 2nd Report of the Audit Committee
-
-> That the 2nd Report of the Audit Committee BE APPROVED.
-
-**✅ Motion Passed (13 to 0)**
-
-Unanimous (13-0)
-
-### 6.13. By-laws
-
-> That Introduction and First Reading of Bill No. 235 BE APPROVED.
-
-**✅ Motion Passed (13 to 1)**
-
-<details>
-<summary>View roll call</summary>
-
-**Yea (13):** [Josh Morgan](/councillors/current/j-morgan), [Hadleigh McAlister](/councillors/current/h-mcalister), [Shawn Lewis](/councillors/current/s-lewis), [Peter Cuddy](/councillors/current/p-cuddy), [Jerry Pribil](/councillors/current/j-pribil), [Sam Trosow](/councillors/current/s-trosow), [Corrine Rahman](/councillors/current/c-rahman), [Steve Lehman](/councillors/current/s-lehman), [Anna Hopkins](/councillors/current/a-hopkins), [Skylar Franke](/councillors/current/s-franke), [Elizabeth Peloza](/councillors/current/e-peloza), [David Ferreira](/councillors/current/d-ferreira), [Steve Hillier](/councillors/current/s-hillier)
-
-**Nay (1):** [Paul Van Meerbergen](/councillors/current/p-van-meerbergen)
-
-**Absent (1):** [Susan Stevenson](/councillors/current/s-stevenson)
-
-</details>
-
-### 6.13. By-laws
-
-> That Second Reading of Bill No. 235 BE APPROVED.
-
-**✅ Motion Passed (13 to 1)**
-
-<details>
-<summary>View roll call</summary>
-
-**Yea (13):** [Josh Morgan](/councillors/current/j-morgan), [Hadleigh McAlister](/councillors/current/h-mcalister), [Shawn Lewis](/councillors/current/s-lewis), [Peter Cuddy](/councillors/current/p-cuddy), [Jerry Pribil](/councillors/current/j-pribil), [Sam Trosow](/councillors/current/s-trosow), [Corrine Rahman](/councillors/current/c-rahman), [Steve Lehman](/councillors/current/s-lehman), [Anna Hopkins](/councillors/current/a-hopkins), [Skylar Franke](/councillors/current/s-franke), [Elizabeth Peloza](/councillors/current/e-peloza), [David Ferreira](/councillors/current/d-ferreira), [Steve Hillier](/councillors/current/s-hillier)
-
-**Nay (1):** [Paul Van Meerbergen](/councillors/current/p-van-meerbergen)
-
-**Absent (1):** [Susan Stevenson](/councillors/current/s-stevenson)
-
-</details>
-
-### 6.13. By-laws
-
-> That Third Reading and Enactment of Bill No. 235 BE APPROVED.
-
-**✅ Motion Passed (13 to 1)**
-
-<details>
-<summary>View roll call</summary>
-
-**Yea (13):** [Josh Morgan](/councillors/current/j-morgan), [Hadleigh McAlister](/councillors/current/h-mcalister), [Shawn Lewis](/councillors/current/s-lewis), [Peter Cuddy](/councillors/current/p-cuddy), [Jerry Pribil](/councillors/current/j-pribil), [Sam Trosow](/councillors/current/s-trosow), [Corrine Rahman](/councillors/current/c-rahman), [Steve Lehman](/councillors/current/s-lehman), [Anna Hopkins](/councillors/current/a-hopkins), [Skylar Franke](/councillors/current/s-franke), [Elizabeth Peloza](/councillors/current/e-peloza), [David Ferreira](/councillors/current/d-ferreira), [Steve Hillier](/councillors/current/s-hillier)
-
-**Nay (1):** [Paul Van Meerbergen](/councillors/current/p-van-meerbergen)
-
-**Absent (1):** [Susan Stevenson](/councillors/current/s-stevenson)
-
-</details>
 ---
 
 ## Full Transcript
