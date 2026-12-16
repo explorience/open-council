@@ -2,11 +2,11 @@
   "councillor": "Josh Morgan",
   "slug": "j-morgan",
   "attendance": {
-    "totalMeetings": 806,
-    "present": 745,
+    "totalMeetings": 809,
+    "present": 748,
     "absent": 61,
     "remote": 1,
-    "attendanceRate": 92.4317617866005,
+    "attendanceRate": 92.45982694684795,
     "trend": [
       {
         "period": "2014",
@@ -83,45 +83,45 @@
       {
         "period": "2026",
         "attendanceRate": 100,
-        "meetingsAttended": 35,
-        "meetingsTotal": 35
+        "meetingsAttended": 38,
+        "meetingsTotal": 38
       }
     ],
     "trendDirection": "improving"
   },
   "voting": {
-    "totalVotes": 12808,
-    "yeas": 10562,
-    "nays": 677,
-    "absent": 1010,
-    "participationRate": 87.74984384759526,
-    "yeaRate": 93.97633241391583,
-    "contestedDissentRate": 10.607407407407408,
-    "contestedVotes": 3375,
-    "substantiveVotes": 9240,
-    "substantiveYeas": 7567,
-    "substantiveNays": 677,
-    "substantiveParticipationRate": 89.22077922077922,
-    "substantiveYeaRate": 91.78796700630761
+    "totalVotes": 12848,
+    "yeas": 10590,
+    "nays": 679,
+    "absent": 1019,
+    "participationRate": 87.7101494396015,
+    "yeaRate": 93.97462064069572,
+    "contestedDissentRate": 10.641442506650902,
+    "contestedVotes": 3383,
+    "substantiveVotes": 9266,
+    "substantiveYeas": 7582,
+    "substantiveNays": 679,
+    "substantiveParticipationRate": 89.15389596373839,
+    "substantiveYeaRate": 91.78065609490376
   },
   "budgetVoting": {
-    "totalBudgetVotes": 1415,
-    "budgetYeas": 1206,
+    "totalBudgetVotes": 1416,
+    "budgetYeas": 1207,
     "budgetNays": 186,
     "budgetAbsent": 21
   },
   "topAlignments": [
     {
       "councillor": "Steve Lehman",
-      "sharedVotes": 3230,
-      "agreedVotes": 3112,
-      "alignmentRate": 96.3467492260062
+      "sharedVotes": 3251,
+      "agreedVotes": 3133,
+      "alignmentRate": 96.37034758535835
     },
     {
       "councillor": "Shawn Lewis",
-      "sharedVotes": 3331,
-      "agreedVotes": 3206,
-      "alignmentRate": 96.24737316121285
+      "sharedVotes": 3353,
+      "agreedVotes": 3228,
+      "alignmentRate": 96.2719952281539
     },
     {
       "councillor": "Peter Cuddy",
@@ -137,17 +137,17 @@
     },
     {
       "councillor": "Hadleigh McAlister",
-      "sharedVotes": 1655,
-      "agreedVotes": 1570,
-      "alignmentRate": 94.86404833836858
+      "sharedVotes": 1674,
+      "agreedVotes": 1589,
+      "alignmentRate": 94.92234169653524
     }
   ],
   "bottomAlignments": [
     {
       "councillor": "Sam Trosow",
-      "sharedVotes": 1630,
-      "agreedVotes": 1392,
-      "alignmentRate": 85.39877300613496
+      "sharedVotes": 1646,
+      "agreedVotes": 1405,
+      "alignmentRate": 85.3584447144593
     },
     {
       "councillor": "Susan Stevenson",
@@ -157,24 +157,42 @@
     },
     {
       "councillor": "Paul Van Meerbergen",
-      "sharedVotes": 3164,
-      "agreedVotes": 2882,
-      "alignmentRate": 91.08723135271808
+      "sharedVotes": 3183,
+      "agreedVotes": 2900,
+      "alignmentRate": 91.10901665095822
     },
     {
       "councillor": "David Ferreira",
-      "sharedVotes": 1682,
-      "agreedVotes": 1534,
-      "alignmentRate": 91.20095124851368
+      "sharedVotes": 1701,
+      "agreedVotes": 1553,
+      "alignmentRate": 91.29923574368019
     },
     {
       "councillor": "Skylar Franke",
-      "sharedVotes": 1661,
-      "agreedVotes": 1542,
-      "alignmentRate": 92.83564118001205
+      "sharedVotes": 1680,
+      "agreedVotes": 1561,
+      "alignmentRate": 92.91666666666667
     }
   ],
   "notableDissents": [
+    {
+      "date": "2026-11-24",
+      "meetingTitle": "2nd Meeting of Council",
+      "itemTitle": "(4.36) Consideration of Appointments to the London Public Library Board",
+      "motionText": "That the motion BE AMENDED to remove Scott Andrew Collyer from appointment to the London Public Library Board.",
+      "vote": "nay",
+      "result": "Motion Passed (14 to 1)",
+      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=4501dbf4-9460-4b5d-8707-12f6e3e5edef&Agenda=PostMinutes&lang=English"
+    },
+    {
+      "date": "2026-11-24",
+      "meetingTitle": "2nd Meeting of Council",
+      "itemTitle": "(4.36) Consideration of Appointments to the London Public Library Board",
+      "motionText": "That appointment to the London Public Library Board be determined by run off ballot between Wonder Afua Hiadzi and Ethan Hickey BE APPROVED.",
+      "vote": "nay",
+      "result": "Motion Passed (13 to 2)",
+      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=4501dbf4-9460-4b5d-8707-12f6e3e5edef&Agenda=PostMinutes&lang=English"
+    },
     {
       "date": "2026-10-14",
       "meetingTitle": "15th Meeting of Council",
@@ -246,40 +264,22 @@
       "vote": "yea",
       "result": "Motion Failed (9 to 4)",
       "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=4ded2b07-9300-45c5-9b86-489f66930984&Agenda=PostMinutes&lang=English"
-    },
-    {
-      "date": "2026-06-09",
-      "meetingTitle": "The 9th Meeting of the Planning and Environment Committee",
-      "itemTitle": "Councillor C. Rahman - Third-Party Appeal Mechanism ",
-      "motionText": "That the submission dated June 9, 2026, from Councillor C. Rahman related to Third-Party Appeal Mechanism, BE RECEIVED; \n\n\n\nit being noted that the Planning and Environment Committee received the foll...",
-      "vote": "nay",
-      "result": "Motion Passed (3 to 2)",
-      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=ff301408-3802-4bf4-80b0-8796af8fd0fd&Agenda=PostMinutes&lang=English"
-    },
-    {
-      "date": "2026-06-02",
-      "meetingTitle": "9th Meeting of Council",
-      "itemTitle": "(3.3) 1103 & 1111 Westdel Bourne - OZ-25072",
-      "motionText": "That the application of Westdell Development Corporation (c/o MHBC Planning, Urban Design & Landscape Architecture) relating to the property located at 1103 & 1111 Westdel Bourne BE REFERRED to a futu...",
-      "vote": "yea",
-      "result": "Motion Failed (7 to 7)",
-      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=7241e2a5-5faa-4da2-87e3-5aa7366fda9f&Agenda=PostMinutes&lang=English"
     }
   ],
   "committeeActivity": [
     {
       "committee": "Council",
-      "totalVotes": 6801,
-      "yeas": 6233,
-      "nays": 379,
-      "participationRate": 97.2209969122188
+      "totalVotes": 6818,
+      "yeas": 6247,
+      "nays": 381,
+      "participationRate": 97.21325902024054
     },
     {
       "committee": "Strategic Priorities and Policy Committee",
-      "totalVotes": 3002,
-      "yeas": 2307,
+      "totalVotes": 3013,
+      "yeas": 2318,
       "nays": 176,
-      "participationRate": 82.71152564956695
+      "participationRate": 82.77464321274476
     },
     {
       "committee": "Corporate Services Committee",
@@ -318,10 +318,10 @@
     },
     {
       "committee": "Infrastructure and Corporate Services Committee",
-      "totalVotes": 76,
-      "yeas": 55,
+      "totalVotes": 88,
+      "yeas": 58,
       "nays": 4,
-      "participationRate": 77.63157894736842
+      "participationRate": 70.45454545454545
     }
   ]
 }
