@@ -120,6 +120,8 @@ The meeting adjourned at 3:46 PM.
 
 ### 4.1. Micro-Modular Shelter Site
 
+<div id="motion-4-1-1" class="motion-anchor"></div>
+
 > That part b) of the motion BE APPROVED.
 
 **✅ Motion Passed (5 to 1)**
@@ -134,6 +136,8 @@ The meeting adjourned at 3:46 PM.
 </details>
 
 ### 4.1. Micro-Modular Shelter Site
+
+<div id="motion-4-1-2" class="motion-anchor"></div>
 
 > That the remainder of the motion BE APPROVED.
 

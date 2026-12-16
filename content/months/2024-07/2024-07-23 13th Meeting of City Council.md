@@ -3557,6 +3557,8 @@ The meeting adjourned at 5:21 PM.
 
 ### 8.1. 12th Report of the Strategic Priorities and Policy Committee
 
+<div id="motion-8-1-0" class="motion-anchor"></div>
+
 > That the 12th Report of the Strategic Priorities and Policy Committee BE APPROVED with the exception of items 3 (2.1), 4 (2.3), 6 (4.2) and 8 (4.4)
 
 **✅ Motion Passed (15 to 0)**
@@ -3565,6 +3567,8 @@ Unanimous (15-0)
 
 ### 8.1.4. (2.3) 11th Report of the Governance Working Group (Relates to Bill No. 242)
 
+<div id="motion-8-1-4-0" class="motion-anchor"></div>
+
 > That the following actions be taken with respect to the 11th Report of the Governance Working Group from its meeting held on June 24, 2024: a) the following actions be taken with respect to the report dated June 24, 2024, Councillor Role Description, as amended: i) the document BE REVISED to incl...
 
 **✅ Motion Passed (15 to 0)**
@@ -3572,6 +3576,8 @@ Unanimous (15-0)
 Unanimous (15-0)
 
 ### 8.1.4. (2.3) 11th Report of the Governance Working Group (Relates to Bill No. 242)
+
+<div id="motion-8-1-4-1" class="motion-anchor"></div>
 
 > That the Civic Administration BE DIRECTED to bring forward a by-law to a future meeting of Municipal Council to amend CPOL.-228-480, as amended, to amend the Council Members’ Expense Policy to reduce the annual budget allocation in section 4.1 from $15,000 to $13,500 commencing in 2025;
 
@@ -3588,6 +3594,8 @@ Unanimous (15-0)
 
 ### 8.1.6. (4.2) 1st Report of the Strategic Opportunities Review Working Group
 
+<div id="motion-8-1-6-0" class="motion-anchor"></div>
+
 > That the following actions be taken with respect to the 1st Report of the Strategic Opportunities Review Working from its meeting held on June 26, 2024: a) the following actions be taken with respect to the Community Grants - Neighbourhood Decision Making communication received from Deputy Mayor ...
 
 **✅ Motion Passed (10 to 5)**
@@ -3602,6 +3610,8 @@ Unanimous (15-0)
 </details>
 
 ### 8.1.6. (4.2) 1st Report of the Strategic Opportunities Review Working Group
+
+<div id="motion-8-1-6-1" class="motion-anchor"></div>
 
 > That the Civic Administration BE DIRECTED to report back on the potential to eliminate snow plowing of sidewalks on residential class streets by passing a by-law requiring property owners to clear the sidewalk along their property;
 
@@ -3618,6 +3628,8 @@ Unanimous (15-0)
 
 ### 8.1.6. (4.2) 1st Report of the Strategic Opportunities Review Working Group
 
+<div id="motion-8-1-6-2" class="motion-anchor"></div>
+
 > That in lieu of the current Neighbourhood Decision Making Program, the Civic Administration BE DIRECTED to explore options to fund parks improvements through a participatory decision-making model through the Get Involved program while a parks improvement project moves forward. This initiative is ...
 
 **❌ Motion Failed (3 to 12)**
@@ -3632,6 +3644,8 @@ Unanimous (15-0)
 </details>
 
 ### 8.1.6. (4.2) 1st Report of the Strategic Opportunities Review Working Group
+
+<div id="motion-8-1-6-3" class="motion-anchor"></div>
 
 > That the Civic Administration BE DIRECTED to bring forward a Business Case to the Annual Budget Update for the Mayor's consideration to pause funding for the Neighbourhood Decision Making program for the remainder of the 2025-2027 Multi-Year Budget.
 
@@ -3648,6 +3662,8 @@ Unanimous (15-0)
 
 ### 8.1.8. (4.4) SS-2024-237 Single Source Award for Year-Round Ark Aid Mission Strategy
 
+<div id="motion-8-1-8-0" class="motion-anchor"></div>
+
 > That, on the recommendation of the Deputy City Manager, Social and Health Development, the following actions be taken with respect to the July 18, 2024, SS-2024-237 Single Source Award for Year-Round Ark Aid Street Mission Inc. Strategy report; a)    a single source award to Ark Aid Street Missio...
 
 **✅ Motion Passed (12 to 3)**
@@ -3663,6 +3679,8 @@ Unanimous (15-0)
 
 ### 8.1.8. (4.4) SS-2024-237 Single Source Award for Year-Round Ark Aid Mission Strategy
 
+<div id="motion-8-1-8-1" class="motion-anchor"></div>
+
 > That the following motion BE APPROVED f)     the Mayor BE REQUESTED to advocate the Provincial and Federal governments to offset the costs that could be incurred related to the award to the Ark Aid Street Mission Inc. Year-Round Stable Responsive Services strategy in the 2025 budget year and beyo...
 
 **✅ Motion Passed (15 to 0)**
@@ -3671,6 +3689,8 @@ Unanimous (15-0)
 
 ### 8.2. 11th Report of the Planning and Environment Committee
 
+<div id="motion-8-2-0" class="motion-anchor"></div>
+
 > That the11th Report of the Planning and Environment Committee BE APPROVED with the exception of item 4 (2.3) and 10 (3.3)
 
 **✅ Motion Passed (15 to 0)**
@@ -3678,6 +3698,8 @@ Unanimous (15-0)
 Unanimous (15-0)
 
 ### 8.2.4. (2.3) The London Plan Heights Review
+
+<div id="motion-8-2-4-0" class="motion-anchor"></div>
 
 > That the staff report dated July 16, 2024 entitled "The London Plan Heights Review" BE RECEIVED for information. (2024-D22)
 
@@ -3694,6 +3716,8 @@ Unanimous (15-0)
 
 ### 8.3. 12th Report of the Corporate Services Committee
 
+<div id="motion-8-3-0" class="motion-anchor"></div>
+
 > That the 12th Report of the Corporate Services Committee BE APPROVED.
 
 **✅ Motion Passed (15 to 0)**
@@ -3701,6 +3725,8 @@ Unanimous (15-0)
 Unanimous (15-0)
 
 ### 8.4. 9th Report of the Community and Protective Services Committee
+
+<div id="motion-8-4-0" class="motion-anchor"></div>
 
 > That the 9th Report of the Community and Protective Services Committee BE APPROVED with the exception of items 8 (2.8), 12 (2.11), 13 (3.1) and 14 (4.1)
 
@@ -3710,6 +3736,8 @@ Unanimous (15-0)
 
 ### 8.4. 9th Report of the Community and Protective Services Committee
 
+<div id="motion-8-4-1" class="motion-anchor"></div>
+
 > That the Council recess at this time, for 10 minutes.
 
 **✅ Motion Passed (15 to 0)**
@@ -3717,6 +3745,8 @@ Unanimous (15-0)
 Unanimous (15-0)
 
 ### 8.4.8. (2.8) Vision SOHO - Amendment to Contribution Agreement with Chelsea Green Community Homes Society
+
+<div id="motion-8-4-8-1" class="motion-anchor"></div>
 
 > That the motion be amended to read as follows: That with respect to the Vision SoHo Amendment to the Contribution Agreement with Chelsea Green Community Homes Society, the following actions be taken: a)    the Civic Administration BE AUTHORIZED to release funds attributed to the Roadmap grant and...
 
@@ -3726,6 +3756,8 @@ Unanimous (15-0)
 
 ### 8.4.8. (2.8) Vision SOHO - Amendment to Contribution Agreement with Chelsea Green Community Homes Society
 
+<div id="motion-8-4-8-2" class="motion-anchor"></div>
+
 > That the motion, as amended, BE APPROVED
 
 **✅ Motion Passed (15 to 0)**
@@ -3733,6 +3765,8 @@ Unanimous (15-0)
 Unanimous (15-0)
 
 ### 8.4.12. (2.11) Draft Advocacy Message Sign By-law
+
+<div id="motion-8-4-12-0" class="motion-anchor"></div>
 
 > That the following actions be taken with respect to the staff report, dated July 15, 2024, related to a Draft Advocacy Message Sign By-law: a)    a public participation meeting BE HELD at a future meeting of the Community and Protective Services Committee with respect to the draft Advocacy Messag...
 
@@ -3749,6 +3783,8 @@ Unanimous (15-0)
 
 ### 8.4.13. (3.1) Renovictions - Renovation License and Relocation By-law Changes - Public Comments Received (To Date)
 
+<div id="motion-8-4-13-2" class="motion-anchor"></div>
+
 > That part c) BE APPROVED and reads as follows: c)    the Civic Administration BE DIRECTED to report back to the Community and Protective Services Committee on draft language that would apply the protection in the by-law to residents who have already received the N13 Notice;
 
 **❌ Motion Failed (5 to 10)**
@@ -3763,6 +3799,8 @@ Unanimous (15-0)
 </details>
 
 ### 8.4.13. (3.1) Renovictions - Renovation License and Relocation By-law Changes - Public Comments Received (To Date)
+
+<div id="motion-8-4-13-3" class="motion-anchor"></div>
 
 > That part b) BE APPROVED and reads as follows: b)    the Civic Administration BE DIRECTED to report back to the Community and Protective Services Committee on possible temporary alternate accommodations for displaced tenants or short-term rental top up; and,
 
@@ -3779,6 +3817,8 @@ Unanimous (15-0)
 
 ### 8.4.14. (4.1) Councillors H. McAlister and D. Ferreira - City-Operated Long Term Care Facility (Dearness Home)
 
+<div id="motion-8-4-14-0" class="motion-anchor"></div>
+
 > That the following actions be taken with respect to the communication, dated May 28, 2024, from Councillors H. McAlister and D. Ferreira, with respect to the City-Operated Long Term Care Facility (Dearness Home): a)    the Civic Administration BE DIRECTED to explore options for expanding the faci...
 
 **❌ Motion Failed (4 to 11)**
@@ -3794,6 +3834,8 @@ Unanimous (15-0)
 
 ### 8.5. 10th Report of the Civic Works Committee
 
+<div id="motion-8-5-0" class="motion-anchor"></div>
+
 > That the 10th Report of the Civic Works Committee BE APPROVED with the exception of items 8 (2.7) and 11 (5.2)
 
 **✅ Motion Passed (14 to 0)**
@@ -3801,6 +3843,8 @@ Unanimous (15-0)
 Unanimous (14-0)
 
 ### 8.5.8. (2.7) School Zone Speed Limit Reductions on Major Streets Amendments to the Traffic and Parking By-law (Relates to Bill No. 247)
+
+<div id="motion-8-5-8-0" class="motion-anchor"></div>
 
 > That, on the recommendation of the Deputy City Manager, Environment and Infrastructure, the proposed by-law, as appended to the staff report dated July 16, 2024, BE INTRODUCED at the Municipal Council meeting to be held on July 23, 2024 for the purpose of amending the Traffic and Parking By-law (...
 
@@ -3819,6 +3863,8 @@ Unanimous (14-0)
 
 ### 8.5.11. (5.2) Service London Portal Request
 
+<div id="motion-8-5-11-0" class="motion-anchor"></div>
+
 > That the Civic Administration BE DIRECTED to report back to a future meeting of the Community and Protective Services Committee on the feasibility of having a request button on the Service London Portal to report property standards violations and/or property naturalization violations.
 
 **❌ Motion Failed (0 to 14)**
@@ -3834,6 +3880,8 @@ Unanimous (14-0)
 
 ### 8.5.11. (5.2) Service London Portal Request
 
+<div id="motion-8-5-11-1" class="motion-anchor"></div>
+
 > That the Civic Administration BE DIRECTED to setup a request button on the Service London Portal to report possible violations of the Yard and Lot Maintenance By-law including but not limited to: lawns, vegetative growth (natural gardens), graffiti, inoperative vehicles and refuse.
 
 **✅ Motion Passed (14 to 0)**
@@ -3841,6 +3889,8 @@ Unanimous (14-0)
 Unanimous (14-0)
 
 ### 9.1. 13th Report of Council in Closed Session
+
+<div id="motion-9-1-1" class="motion-anchor"></div>
 
 > That Clause 3 of the Report of Council in Closed Session BE APPROVED.
 
@@ -3859,6 +3909,8 @@ Unanimous (14-0)
 
 ### 9.1. 13th Report of Council in Closed Session
 
+<div id="motion-9-1-3" class="motion-anchor"></div>
+
 > That Clauses 4 and 7 of the 13th Report of Council in Closed Session BE APPROVED.
 
 **✅ Motion Passed (11 to 2)**
@@ -3875,6 +3927,8 @@ Unanimous (14-0)
 </details>
 
 ### 13. By-laws
+
+<div id="motion-13-6" class="motion-anchor"></div>
 
 > That Introduction and First Reading of Added Bill No. 265 BE APPROVED
 
@@ -3893,6 +3947,8 @@ Unanimous (14-0)
 
 ### 13. By-laws
 
+<div id="motion-13-7" class="motion-anchor"></div>
+
 > That Second Reading of Added Bill No. 265 BE APPROVED
 
 **✅ Motion Passed (11 to 1)**
@@ -3909,6 +3965,8 @@ Unanimous (14-0)
 </details>
 
 ### 13. By-laws
+
+<div id="motion-13-8" class="motion-anchor"></div>
 
 > That Third Reading and Enactment of Added Bill No. 265 BE APPROVED
 
@@ -3927,6 +3985,8 @@ Unanimous (14-0)
 
 ### 13. By-laws
 
+<div id="motion-13-9" class="motion-anchor"></div>
+
 > That Introduction and First Reading of Added Bill No. 266 and 269 BE APPROVED
 
 **✅ Motion Passed (11 to 2)**
@@ -3944,6 +4004,8 @@ Unanimous (14-0)
 
 ### 13. By-laws
 
+<div id="motion-13-10" class="motion-anchor"></div>
+
 > That Second Reading of Added Bill No. 266 and 269 BE APPROVED
 
 **✅ Motion Passed (11 to 2)**
@@ -3960,6 +4022,8 @@ Unanimous (14-0)
 </details>
 
 ### 13. By-laws
+
+<div id="motion-13-11" class="motion-anchor"></div>
 
 > That Third Reading and Enactment of Added Bill No. 266 and 269 BE APPROVED
 

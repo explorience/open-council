@@ -296,6 +296,8 @@ The meeting adjourned at 5:40 PM.
 
 ### 2. Consent
 
+<div id="motion-2-0" class="motion-anchor"></div>
+
 > That Items 2.1, 2.2 and 2.4 to 2.7 BE APPROVED.
 
 **✅ Motion Passed (5 to 0)**
@@ -303,6 +305,8 @@ The meeting adjourned at 5:40 PM.
 Unanimous (5-0)
 
 ### 2.3. Housing Stability Services – Rent-Geared-to-Income (RGI) Waitlist Placement Ratio
+
+<div id="motion-2-3-1" class="motion-anchor"></div>
 
 > That pursuant to section 31.6 of the Council Procedure By-law, Councillor S. Stevenson BE PERMITTED to speak an additional 5 minutes with respect to this matter.
 

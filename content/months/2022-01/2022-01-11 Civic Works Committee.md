@@ -338,6 +338,8 @@ The meeting adjourned at 1:38 PM.
 
 ### 2. Consent
 
+<div id="motion-2-0" class="motion-anchor"></div>
+
 > That Items 2.1, 2.2, 2.3, 2.4, and 2.5 BE APPROVED.
 
 **✅ Motion Passed (6 to 0)**
@@ -345,6 +347,8 @@ The meeting adjourned at 1:38 PM.
 Unanimous (6-0)
 
 ### 4.1. Investing in Canada Infrastructure Program: Public Transit Stream Intake 3
+
+<div id="motion-4-1-0" class="motion-anchor"></div>
 
 > That, on the recommendation of the Deputy City Manager, Environment and Infrastructure, the Civic Administration BE DIRECTED to submit the projects identified in the staff report dated January 11, 2022 to Intake 3 of the Public Transit Stream of the Investing in Canada Infrastructure Program (ICI...
 

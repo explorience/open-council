@@ -2067,6 +2067,8 @@ The meeting adjourned at 5:38 PM.
 
 ### 8.1. 27th Report of the Strategic Priorities and Policy Committee
 
+<div id="motion-8-1-0" class="motion-anchor"></div>
+
 > That the 27th Report of the Strategic Priorities and Policy Committee BE APPROVED, with the exception of items 10 (2.4) and 17 (4.2).
 
 **✅ Motion Passed (15 to 0)**
@@ -2074,6 +2076,8 @@ The meeting adjourned at 5:38 PM.
 Unanimous (15-0)
 
 ### 8.1.10. (2.4) 2023-2027 City of London Strategic Plan: Core Area
+
+<div id="motion-8-1-10-0" class="motion-anchor"></div>
 
 > That with respect to the 2023-2027 City of London Strategic Plan: Core Area, the following actions be taken:  a)    the 2023-2027 City of London Strategic Plan: Core Area BE REFERRED back to Civic Administration;  b)    the Civic Administration BE DIRECTED to undertake a comprehensive review cons...
 
@@ -2083,6 +2087,8 @@ Unanimous (14-0)
 
 ### 8.1.17. (4.2) Community Cold Weather Response Update
 
+<div id="motion-8-1-17-1" class="motion-anchor"></div>
+
 > Motion to approve part b) as follows: b)    the Civic Administration BE DIRECTED by Municipal Council to proceed with the following contracts for overnight spaces to support the cold weather plan: i)    the Civic Administration BE DIRECTED to enter into a contract with The Ark Aid Street Mission ...
 
 **✅ Motion Passed (15 to 0)**
@@ -2090,6 +2096,8 @@ Unanimous (14-0)
 Unanimous (15-0)
 
 ### 8.1.17. (4.2) Community Cold Weather Response Update
+
+<div id="motion-8-1-17-2" class="motion-anchor"></div>
 
 > Motion to approve part b) as follows: b)    the Civic Administration BE DIRECTED by Municipal Council to proceed with the following contracts for overnight spaces to support the cold weather plan:  ii)    the Civic Administration BE DIRECTED to enter into a contract with The Ark Aid Street Missio...
 
@@ -2106,6 +2114,8 @@ Unanimous (15-0)
 
 ### 8.1.17. (4.2) Community Cold Weather Response Update
 
+<div id="motion-8-1-17-3" class="motion-anchor"></div>
+
 > Motion to approve part b) as follows: b)    the Civic Administration BE DIRECTED by Municipal Council to proceed with the following contracts for overnight spaces to support the cold weather plan:  iii)    the Civic Administration BE DIRECTED to enter into a contract with The Ark Aid Street Missi...
 
 **✅ Motion Passed (14 to 1)**
@@ -2121,6 +2131,8 @@ Unanimous (15-0)
 
 ### 8.1.17. (4.2) Community Cold Weather Response Update
 
+<div id="motion-8-1-17-4" class="motion-anchor"></div>
+
 > Motion to approve part b) as follows: b)    the Civic Administration BE DIRECTED by Municipal Council to proceed with the following contracts for overnight spaces to support the cold weather plan:  iv)    the Civic Administration BE DIRECTED to enter into a contract with The Ark Aid Street Missio...
 
 **✅ Motion Passed (15 to 0)**
@@ -2129,6 +2141,8 @@ Unanimous (15-0)
 
 ### 8.2. 18th Report of the Planning and Environment Committee
 
+<div id="motion-8-2-0" class="motion-anchor"></div>
+
 > That the 18th Report of the Planning and Environment Committee BE APPROVED, with the exception of item 8 (3.5).
 
 **✅ Motion Passed (14 to 0)**
@@ -2136,6 +2150,8 @@ Unanimous (15-0)
 Unanimous (14-0)
 
 ### 8.2.8. (3.5) 978 Gainsborough Road (Z-9247) (Relates to Bill No.'s 422 and 459)
+
+<div id="motion-8-2-8-0" class="motion-anchor"></div>
 
 > That, notwithstanding the recommendation of the Director, Planning and Development, the following actions be taken with respect to the application by Highland Communities Ltd., relating to the property located at 978 Gainsborough Road: a)    the request to amend the Official Plan, The London Plan...
 
@@ -2152,6 +2168,8 @@ Unanimous (14-0)
 
 ### 8.3. 17th Report of the Community and Protective Services Committee
 
+<div id="motion-8-3-0" class="motion-anchor"></div>
+
 > That the 17th Report of the Community and Protective Services Committee BE APPROVED.
 
 **✅ Motion Passed (15 to 0)**
@@ -2160,6 +2178,8 @@ Unanimous (15-0)
 
 ### 8.4. 16th Report of the Civic Works Committee
 
+<div id="motion-8-4-0" class="motion-anchor"></div>
+
 > That the 16th Report of the Civic Works Committee BE APPROVED, with the exception of items 4 (2.3), 5 (3.1), and 6 (3.2).
 
 **✅ Motion Passed (15 to 0)**
@@ -2167,6 +2187,8 @@ Unanimous (15-0)
 Unanimous (15-0)
 
 ### 8.4.5. (3.1) Northridge Neighbourhood Connectivity Plan
+
+<div id="motion-8-4-5-0" class="motion-anchor"></div>
 
 > That the motion BE AMENDED to remove Dalkeith Avenue from the list of exempted streets for sidewalks in the Northridge Neighbourhood Connectivity Plan.
 
@@ -2183,6 +2205,8 @@ Unanimous (15-0)
 
 ### 8.4.5. (3.1) Northridge Neighbourhood Connectivity Plan
 
+<div id="motion-8-4-5-1" class="motion-anchor"></div>
+
 > That the Northridge Neighbourhood Connectivity Plan, as appended to the staff report dated November 14, 2023, BE APPROVED to inform the annual Renew London Construction Program with the exception of the proposed Glengarry Avenue, Dalkeith Avenue, Algoma Avenue, Glengyle Crescent, Dunboyne Crescen...
 
 **✅ Motion Passed (11 to 4)**
@@ -2198,6 +2222,8 @@ Unanimous (15-0)
 
 ### 8.4.6. (3.2) Huron Heights Neighbourhood Connectivity Plan
 
+<div id="motion-8-4-6-1" class="motion-anchor"></div>
+
 > That the motion BE AMENDED to remove Michael Street from the list of exempted streets for sidewalks in the Huron Heights Neighbourhood Connectivity Plan.
 
 **✅ Motion Passed (15 to 0)**
@@ -2205,6 +2231,8 @@ Unanimous (15-0)
 Unanimous (15-0)
 
 ### 8.4.6. (3.2) Huron Heights Neighbourhood Connectivity Plan
+
+<div id="motion-8-4-6-2" class="motion-anchor"></div>
 
 > That the Huron Heights Neighbourhood Connectivity Plan, as appended to the staff report dated November 14, 2023, BE APPROVED to inform the annual Renew London Construction Program with the exception of the proposed Kaladar Drive, Cayuga Crescent, and Mark Street sidewalks; it being noted that no ...
 
@@ -2221,6 +2249,8 @@ Unanimous (15-0)
 
 ### 8.5. 3rd Report of the Audit Committee
 
+<div id="motion-8-5-0" class="motion-anchor"></div>
+
 > That the 3rd Report of the Audit Committee BE APPROVED.
 
 **✅ Motion Passed (15 to 0)**
@@ -2229,6 +2259,8 @@ Unanimous (15-0)
 
 ### 12. Emergent Motions
 
+<div id="motion-12-0" class="motion-anchor"></div>
+
 > That, pursuant to section 20.2 of the Council Procedure By-law, Mayor J. Morgan BE GRANTED leave to bring forward an Emergent Motion with respect to a matter pertaining to the proposed or pending acquisition of land by the municipality, including communications necessary for that purpose; advice ...
 
 **✅ Motion Passed (15 to 0)**
@@ -2236,6 +2268,8 @@ Unanimous (15-0)
 Unanimous (15-0)
 
 ### 13. By-laws
+
+<div id="motion-13-3" class="motion-anchor"></div>
 
 > That Introduction and First Reading of Bill No.’s 422 and Bill No. 459, BE APPROVED.
 
@@ -2252,6 +2286,8 @@ Unanimous (15-0)
 
 ### 13. By-laws
 
+<div id="motion-13-4" class="motion-anchor"></div>
+
 > That Second Reading of Bill No.’s 422 and Bill No. 459, BE APPROVED.
 
 **✅ Motion Passed (12 to 3)**
@@ -2266,6 +2302,8 @@ Unanimous (15-0)
 </details>
 
 ### 13. By-laws
+
+<div id="motion-13-5" class="motion-anchor"></div>
 
 > That Third Reading and Enactment of Bill No.’s 422 and Bill No. 459, BE APPROVED.
 

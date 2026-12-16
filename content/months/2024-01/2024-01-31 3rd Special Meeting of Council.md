@@ -262,6 +262,8 @@ The meeting adjourned at 3:53 PM.
 
 ### 8.1. 4th Special Report of the Strategic Priorities and Policy Committee
 
+<div id="motion-8-1-0" class="motion-anchor"></div>
+
 > That the 4th Report of the Strategic Priorities and Policy Committee BE APPROVED.
 
 **✅ Motion Passed (14 to 0)**

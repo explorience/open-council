@@ -382,6 +382,8 @@ The meeting recessed at 4:02 PM.
 
 ### 4.7. Service Depot Location Update Report
 
+<div id="motion-4-7-1" class="motion-anchor"></div>
+
 > That, pursuant to section 27.6 of the Council Procedure By-law, a change in order of the Strategic Priorities and Policy Committee Agenda BE APPROVED, to provide for Item 4.7 in Stage 4, Items for Direction, to be considered after Stage 3, Scheduled Items.
 
 **✅ Motion Passed (9 to 6) 🔥**
@@ -396,6 +398,8 @@ The meeting recessed at 4:02 PM.
 </details>
 
 ### 4.7. Service Depot Location Update Report
+
+<div id="motion-4-7-2" class="motion-anchor"></div>
 
 > That the Service Depot Location Update Report dated November 19, 2024 BE RECEIVED and no further action be taken.
 
@@ -412,6 +416,8 @@ The meeting recessed at 4:02 PM.
 
 ### 4.7. Service Depot Location Update Report
 
+<div id="motion-4-7-3" class="motion-anchor"></div>
+
 > That, pursuant to section 32.5 of the Council Procedure By-law, “shall the ruling of the Chair BE SUSTAINED?”
 
 **✅ Motion Passed (12 to 3)**
@@ -426,6 +432,8 @@ The meeting recessed at 4:02 PM.
 </details>
 
 ### 4.7. Service Depot Location Update Report
+
+<div id="motion-4-7-4" class="motion-anchor"></div>
 
 > That pursuant to section 31.6 of the Council Procedure By-law, Councillor J. Pribil BE PERMITTED to speak an additional one (1) minute with respect to this matter.
 
@@ -442,6 +450,8 @@ The meeting recessed at 4:02 PM.
 
 ### 4.7. Service Depot Location Update Report
 
+<div id="motion-4-7-6" class="motion-anchor"></div>
+
 > That the motion be further amended in part c) to include "until February 28, 2025" and delete "until further direction is provided by Municipal Council"
 
 **✅ Motion Passed (12 to 3)**
@@ -456,6 +466,8 @@ The meeting recessed at 4:02 PM.
 </details>
 
 ### 4.7. Service Depot Location Update Report
+
+<div id="motion-4-7-7" class="motion-anchor"></div>
 
 > That the motion be amended with parts b) and c) to read as follows: b)  Civic Administration BE DIRECTED to report back to Community and Protective Services Committee with respect to operationalizing mobile transactional outreach services and act responsively as encampments move around the city; ...
 
@@ -472,6 +484,8 @@ The meeting recessed at 4:02 PM.
 
 ### 4.7. Service Depot Location Update Report
 
+<div id="motion-4-7-8" class="motion-anchor"></div>
+
 > That the motion, as amended, BE APPROVED.
 
 **✅ Motion Passed (10 to 5)**
@@ -486,6 +500,8 @@ The meeting recessed at 4:02 PM.
 </details>
 
 ### 7. Adjournment
+
+<div id="motion-7-0" class="motion-anchor"></div>
 
 > That the Strategic Priorities and Policy Committee BE RECESSED and reconvene November 20, 2024 at 9:30 AM.
 

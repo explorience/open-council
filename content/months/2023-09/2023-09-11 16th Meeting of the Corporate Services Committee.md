@@ -327,6 +327,8 @@ The meeting adjourned at 12:24 PM.
 
 ### 4. Items for Direction
 
+<div id="motion-4-0" class="motion-anchor"></div>
+
 > That Items 4.1 to 4.3 BE APPROVED.
 
 **✅ Motion Passed (4 to 0)**
@@ -334,6 +336,8 @@ The meeting adjourned at 12:24 PM.
 Unanimous (4-0)
 
 ### 4.4. Application - Issuance of Proclamation - National British Home Child Day
+
+<div id="motion-4-4-0" class="motion-anchor"></div>
 
 > That based on the application dated August 15, 2023 from Home Child Canada, September 28, 2023 BE PROCLAIMED National British Home Child Day.
 

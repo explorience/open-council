@@ -1775,3 +1775,238 @@ The meeting adjourned at 6:13 PM.
 
 ****
 
+---
+
+## Votes
+
+*18 substantive votes at this meeting (7 contested, 11 unanimous). Procedural motions excluded.*
+
+### 1.2. Election of Vice Chair for the term ending November 30, 2027
+
+<div id="motion-1-2-0" class="motion-anchor"></div>
+
+> That Councillor P. Van Meerbergen BE ELECTED Vice Chair of the Community and Protective Services Committee for the term ending November 30, 2027;     it being noted that a communication dated November 24, 2026, from Mayor J. Morgan, was received.
+
+**✅ Motion Passed (5 to 0)**
+
+Unanimous (4-0)
+
+### 2. Consent
+
+<div id="motion-2-0" class="motion-anchor"></div>
+
+> That Items 2.2, 2.3 and 2.6, BE APPROVED.
+
+**✅ Motion Passed (5 to 0)**
+
+Unanimous (4-0)
+
+### 2. Consent
+
+<div id="motion-2-1" class="motion-anchor"></div>
+
+> That, pursuant to section 27.6 of the Council Procedure By-law, a change in order of the Planning and Environment Committee Agenda BE APPROVED, to provide for Items 2.4, 2.5 and 2.7 in Stage 3, Consent, to remain in Stage 3, Consent.
+
+**✅ Motion Passed (5 to 0)**
+
+Unanimous (4-0)
+
+### 2.4. Designation of the Property at 33 Bromleigh Avenue
+
+<div id="motion-2-4-0" class="motion-anchor"></div>
+
+> That, on the recommendation of the Director, Planning and Development, the following actions be taken with respect to the staff report dated December 1, 2026, related to the heritage listed property at 33 Bromleigh Avenue: a)    notice BE GIVEN under the provisions of Section 29(3) of the Ontario...
+
+**✅ Motion Passed (3 to 2) 🔥**
+
+<details>
+<summary>View roll call</summary>
+
+**Yea (2):** [Anna Hopkins](/councillors/current/a-hopkins), [Skylar Franke](/councillors/current/s-franke)
+
+**Nay (2):** [Shawn Lewis](/councillors/current/s-lewis), [Paul Van Meerbergen](/councillors/current/p-van-meerbergen)
+
+</details>
+
+### 2.4. Designation of the Property at 33 Bromleigh Avenue
+
+<div id="motion-2-4-1" class="motion-anchor"></div>
+
+> That, notwithstanding the recommendation of the Director, Planning and Development, the Designation under Part IV of the Ontario Heritage Act for the Heritage Listed Property at 33 Bromleigh Avenue related to the staff report dated December 1, 2026, BE REFUSED.
+
+**✅ Motion Passed (3 to 2) 🔥**
+
+<details>
+<summary>View roll call</summary>
+
+**Yea (2):** [Shawn Lewis](/councillors/current/s-lewis), [Paul Van Meerbergen](/councillors/current/p-van-meerbergen)
+
+**Nay (2):** [Anna Hopkins](/councillors/current/a-hopkins), [Skylar Franke](/councillors/current/s-franke)
+
+</details>
+
+### 2.4. Designation of the Property at 33 Bromleigh Avenue
+
+<div id="motion-2-4-2" class="motion-anchor"></div>
+
+> That pursuant to section 35.7 of the Council Procedure by-law, the Committee decision with respect to Item 2.4 BE RECONSIDERED to provide for Councillor T. Cull to correct their vote.
+
+**✅ Motion Passed (5 to 0)**
+
+Unanimous (4-0)
+
+### 2.4. Designation of the Property at 33 Bromleigh Avenue
+
+<div id="motion-2-4-3" class="motion-anchor"></div>
+
+> That, notwithstanding the recommendation of the Director, Planning and Development, the Designation under Part IV of the Ontario Heritage Act for the Heritage Listed Property at 33 Bromleigh Avenue related to the staff report dated December 1, 2026, BE REFUSED.
+
+**❌ Motion Failed (2 to 3) 🔥**
+
+<details>
+<summary>View roll call</summary>
+
+**Yea (2):** [Shawn Lewis](/councillors/current/s-lewis), [Paul Van Meerbergen](/councillors/current/p-van-meerbergen)
+
+**Nay (2):** [Anna Hopkins](/councillors/current/a-hopkins), [Skylar Franke](/councillors/current/s-franke)
+
+</details>
+
+### 2.4. Designation of the Property at 33 Bromleigh Avenue
+
+<div id="motion-2-4-4" class="motion-anchor"></div>
+
+> That the delegation request from J. Davison, as appended to the added agenda, be heard at this time.
+
+**✅ Motion Passed (5 to 0)**
+
+Unanimous (4-0)
+
+### 2.5. Designation of the Property at 534 Huron Street
+
+<div id="motion-2-5-0" class="motion-anchor"></div>
+
+> That, notwithstanding the recommendation of the Director, Planning and Development, the Designation under Part IV of the Ontario Heritage Act for the Heritage Listed Property at 534 Huron Street related to the staff report dated December 1, 2026, BE REFUSED;     it being noted that the Planning a...
+
+**✅ Motion Passed (4 to 1) 🔥**
+
+<details>
+<summary>View roll call</summary>
+
+**Yea (3):** [Shawn Lewis](/councillors/current/s-lewis), [Paul Van Meerbergen](/councillors/current/p-van-meerbergen), [Skylar Franke](/councillors/current/s-franke)
+
+**Nay (1):** [Anna Hopkins](/councillors/current/a-hopkins)
+
+</details>
+
+### 2.5. Designation of the Property at 534 Huron Street
+
+<div id="motion-2-5-1" class="motion-anchor"></div>
+
+> That the delegation request from  P. Lawrence and Rabbi C. Clarke, as appended to the agenda, to be heard at this time.
+
+**✅ Motion Passed (5 to 0)**
+
+Unanimous (4-0)
+
+### 2.7. Designation of the Property at 11 Wellington Crescent
+
+<div id="motion-2-7-0" class="motion-anchor"></div>
+
+> That, notwithstanding the recommendation of the Director, Planning and Development, the Designation under Part IV of the Ontario Heritage Act for the Heritage Listed Property at 11 Wellington Crescent related to the staff report dated December 1, 2026, BE REFUSED;     it being noted that the Plan...
+
+**✅ Motion Passed (3 to 2) 🔥**
+
+<details>
+<summary>View roll call</summary>
+
+**Yea (3):** [Shawn Lewis](/councillors/current/s-lewis), [Paul Van Meerbergen](/councillors/current/p-van-meerbergen), [Skylar Franke](/councillors/current/s-franke)
+
+**Nay (1):** [Anna Hopkins](/councillors/current/a-hopkins)
+
+</details>
+
+### 2.7. Designation of the Property at 11 Wellington Crescent
+
+<div id="motion-2-7-1" class="motion-anchor"></div>
+
+> That the delegation request from A. Porzecanski, as appended to the agenda, to be heard at this time.
+
+**✅ Motion Passed (5 to 0)**
+
+Unanimous (4-0)
+
+### 3.2. Demolition Request - 183 King Street
+
+<div id="motion-3-2-0" class="motion-anchor"></div>
+
+> That the demolition request pursuant to Section 42, Ontario Heritage Act, for the property at 183 King Street BE REFERRED and brought forward concurrently with the applicant bringing forward a development application for the lands, demonstrating how architectural features of the existing building...
+
+**✅ Motion Passed (4 to 1) 🔥**
+
+<details>
+<summary>View roll call</summary>
+
+**Yea (3):** [Shawn Lewis](/councillors/current/s-lewis), [Paul Van Meerbergen](/councillors/current/p-van-meerbergen), [Skylar Franke](/councillors/current/s-franke)
+
+**Nay (1):** [Anna Hopkins](/councillors/current/a-hopkins)
+
+</details>
+
+### 3.2. Demolition Request - 183 King Street
+
+<div id="motion-3-2-1" class="motion-anchor"></div>
+
+> That pursuant to section 31.6 of the Council Procedure By-law, Councillor S. Lewis BE PERMITTED to speak an additional 30 seconds with respect to this matter.
+
+**✅ Motion Passed (5 to 0)**
+
+Unanimous (4-0)
+
+### 3.8. 1845 Blue Heron Drive - Z-26119
+
+<div id="motion-3-8-2" class="motion-anchor"></div>
+
+> That the motion BE AMENDED to include a new part to b) that reads as follows: iv) to consider the incorporation of Low Impact Development (LID) measures and permeable pavement options for additional stormwater management controls on-site.
+
+**✅ Motion Passed (5 to 0)**
+
+Unanimous (4-0)
+
+### 3.8. 1845 Blue Heron Drive - Z-26119
+
+<div id="motion-3-8-3" class="motion-anchor"></div>
+
+> That the motion, as amended, BE APPROVED.
+
+**✅ Motion Passed (5 to 0)**
+
+Unanimous (4-0)
+
+### 3.14. 1454 Fanshawe Park Road East - Block, 1, 3 and 4 - OZ-26056
+
+<div id="motion-3-14-2" class="motion-anchor"></div>
+
+> That the referral BE AMENDED to read as follows: That the application dated December 1, 2026, from Drewlo Holdings Inc. related to the property at1454 Fanshawe Park Road East – Blocks 1, 3 and 4, BE REFERRED to a future meeting of the Planning and Environment Committee meeting, no later than Q1 2...
+
+**✅ Motion Passed (5 to 0)**
+
+Unanimous (4-0)
+
+### 3.14. 1454 Fanshawe Park Road East - Block, 1, 3 and 4 - OZ-26056
+
+<div id="motion-3-14-3" class="motion-anchor"></div>
+
+> That the referral, as amended, BE APPROVED.
+
+**✅ Motion Passed (3 to 2) 🔥**
+
+<details>
+<summary>View roll call</summary>
+
+**Yea (3):** [Shawn Lewis](/councillors/current/s-lewis), [Anna Hopkins](/councillors/current/a-hopkins), [Paul Van Meerbergen](/councillors/current/p-van-meerbergen)
+
+**Nay (1):** [Skylar Franke](/councillors/current/s-franke)
+
+</details>
+

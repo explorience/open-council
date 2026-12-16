@@ -231,6 +231,8 @@ The meeting adjourned at 12:12 PM.
 
 ### 13. By-laws
 
+<div id="motion-13-4" class="motion-anchor"></div>
+
 > That Third Reading and Enactment of Bill No. 333 BE APPROVED.
 
 **✅ Motion Passed (13 to 1)**

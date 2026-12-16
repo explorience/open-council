@@ -291,6 +291,8 @@ The meeting adjourned at 5:36 PM.
 
 ### 2. Consent
 
+<div id="motion-2-0" class="motion-anchor"></div>
+
 > That Items 2.1 to 2.3 BE APPROVED.
 
 **✅ Motion Passed (6 to 0)**
@@ -298,6 +300,8 @@ The meeting adjourned at 5:36 PM.
 Unanimous (6-0)
 
 ### 3.1. Adult Live Entertainment Parlour - 2010 Dundas Street - Deletion of Location
+
+<div id="motion-3-1-0" class="motion-anchor"></div>
 
 > That the following actions be taken with respect to the staff report, dated October 4, 2022, with respect to the Adult Live Entertainment Parlour located at 2010 Dundas Street – Deletion of Location: a)    the Civic Administration BE DIRECTED to provide the Community and Protective Services Commi...
 
@@ -314,6 +318,8 @@ Unanimous (6-0)
 
 ### 5.1. Deferred Matters List
 
+<div id="motion-5-1-1" class="motion-anchor"></div>
+
 > Motion to receive Item Number 1 on the Deferred Matters List for the Community and Protective Services Committee, as at September 26, 2022.
 
 **✅ Motion Passed (5 to 0)**
@@ -321,6 +327,8 @@ Unanimous (6-0)
 Unanimous (5-0)
 
 ### 5.1. Deferred Matters List
+
+<div id="motion-5-1-2" class="motion-anchor"></div>
 
 > Motion to receive the Deferred Matters List for the Community and Protective Services Committee, as at September 26, 2022, with the exception of Item Number 1.
 

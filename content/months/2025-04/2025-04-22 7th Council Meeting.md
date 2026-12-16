@@ -2221,6 +2221,8 @@ The meeting adjourned at 4:47 PM.
 
 ### 8.1. 7th Report of the Infrastructure and Corporate Services Committee
 
+<div id="motion-8-1-0" class="motion-anchor"></div>
+
 > That the 7th Report of the Infrastructure and Corporate Services Committee BE APPROVED with the exception of items 9 (2.1), and 10 (4.1).
 
 **✅ Motion Passed (15 to 0)**
@@ -2228,6 +2230,8 @@ The meeting adjourned at 4:47 PM.
 Unanimous (15-0)
 
 ### 8.1.9. (2.1) 2026 Municipal and School Board Elections Update (Relates to Bill No. 139)
+
+<div id="motion-8-1-9-1" class="motion-anchor"></div>
 
 > That, on the recommendation of the City Clerk, the following actions be taken with respect to the 2026 Municipal Election: a)    the City Clerk BE DIRECTED to request local school boards to consider scheduling a Professional Activity Day (PA Day) on Voting Day, October 26, 2026, as elementary and...
 
@@ -2244,6 +2248,8 @@ Unanimous (15-0)
 
 ### 8.1.10. (4.1) Review of Winter Maintenance Performance Regarding Snow and Ice Removal - Councillors S. Franke and C. Rahman
 
+<div id="motion-8-1-10-1" class="motion-anchor"></div>
+
 > That part b) iii) of the motion be amended to read as follows: b) iii)  investigating alternative options for snow and ice removals on roads, laneways, and sidewalks; and
 
 **✅ Motion Passed (15 to 0)**
@@ -2251,6 +2257,8 @@ Unanimous (15-0)
 Unanimous (15-0)
 
 ### 8.1.10. (4.1) Review of Winter Maintenance Performance Regarding Snow and Ice Removal - Councillors S. Franke and C. Rahman
+
+<div id="motion-8-1-10-3" class="motion-anchor"></div>
 
 > That the following actions be taken with respect to the Review of Winter Maintenance Performance regarding Snow and Ice Removal: a)    the Civic Administration BE DIRECTED to report back to a future meeting of the Infrastructure and Corporate Services Committee regarding amendments to the Minimum...
 
@@ -2267,6 +2275,8 @@ Unanimous (15-0)
 
 ### 8.1.10. (4.1) Review of Winter Maintenance Performance Regarding Snow and Ice Removal - Councillors S. Franke and C. Rahman
 
+<div id="motion-8-1-10-4" class="motion-anchor"></div>
+
 > That the following actions be taken with respect to the Review of Winter Maintenance Performance regarding Snow and Ice Removal: b)   the City’s 2024/2025 winter maintenance performance, challenges and opportunities for potential service improvements BE REVIEWED, including but not limited to: i) ...
 
 **✅ Motion Passed (12 to 3)**
@@ -2282,6 +2292,8 @@ Unanimous (15-0)
 
 ### 8.2. 7th Report of the Community and Protective Services Committee
 
+<div id="motion-8-2-0" class="motion-anchor"></div>
+
 > That the 7th Report of the Community and Protective Services Committee BE APPROVED with the exception of items 8 (2.7) and 9 (5.1).
 
 **✅ Motion Passed (15 to 0)**
@@ -2289,6 +2301,8 @@ Unanimous (15-0)
 Unanimous (15-0)
 
 ### 8.2.8. (2.7) Emergency Treatment Fund (ETF) Approval of Federal Contribution Agreement (Reducing Substance Use Harms Through Basic Needs and Healthcare at 602 Queens "The Commons") (Relates to Bill No. 132)
+
+<div id="motion-8-2-8-0" class="motion-anchor"></div>
 
 > That the following actions be taken with respect to the staff report, dated April 7, 2025, related to the Emergency Treatment Fund (ETF) Approval of Federal Contribution Agreement (Reducing Substance Use Harms Through Basic Needs and Healthcare at 602 Queens “The Commons”): a)    the proposed by-...
 
@@ -2305,6 +2319,8 @@ Unanimous (15-0)
 
 ### 8.2.9. (5.1) Watson Park
 
+<div id="motion-8-2-9-1" class="motion-anchor"></div>
+
 > That part a) be amended to read as follows: a)   the Civic Administration BE DIRECTED to assist with the relocation of those living unhoused in Watson Park, to ensure that Watson Park is in compliance with established encampment protocols, and connect them with appropriate service supports, inclu...
 
 **✅ Motion Passed (14 to 1)**
@@ -2319,6 +2335,8 @@ Unanimous (15-0)
 </details>
 
 ### 8.2.9. (5.1) Watson Park
+
+<div id="motion-8-2-9-3" class="motion-anchor"></div>
 
 > That the following actions be taken with respect to Watson Park: a)   the Civic Administration BE DIRECTED to assist with the relocation of those living unhoused in Watson Park, to ensure that Watson Park is in compliance with established encampment protocols, and connect them with appropriate se...
 
@@ -2335,6 +2353,8 @@ Unanimous (15-0)
 
 ### 8.2.9. (5.1) Watson Park
 
+<div id="motion-8-2-9-4" class="motion-anchor"></div>
+
 > That the following actions be taken with respect to Watson Park: b)    the Civic Administration BE DIRECTED to cease the operation of the Watson Park depot and move to the recently approved mobile service model as soon as possible and that, in the interim period, depot resources be reallocated to...
 
 **✅ Motion Passed (9 to 6) 🔥**
@@ -2350,6 +2370,8 @@ Unanimous (15-0)
 
 ### 8.3. 6th Report of the Planning and Environment Committee
 
+<div id="motion-8-3-0" class="motion-anchor"></div>
+
 > That the 6th Report of the Planning and Environment Committee BE APPROVED with the exception of items 4 (3.1), 6 (3.3), and 10 (3.7).
 
 **✅ Motion Passed (15 to 0)**
@@ -2357,6 +2379,8 @@ Unanimous (15-0)
 Unanimous (15-0)
 
 ### 8.3.4. (3.1) 3095 Bostwick Road (Z-9791/O-25032) (Relates to Bill No.'s 136 and 146)
+
+<div id="motion-8-3-4-1" class="motion-anchor"></div>
 
 > that part c) be amended to include i) to read as follows: i)    The subdivision approval authority include a draft plan condition specific to natural heritage compensation for the 1.27 hectares of feature removal, consisting of 0.57 ha of wetlands and 0.70 ha of woodlands, to demonstrate no net l...
 
@@ -2373,6 +2397,8 @@ Unanimous (15-0)
 
 ### 8.3.4. (3.1) 3095 Bostwick Road (Z-9791/O-25032) (Relates to Bill No.'s 136 and 146)
 
+<div id="motion-8-3-4-2" class="motion-anchor"></div>
+
 > That, on the recommendation of the Director, Planning and Development, the following actions be taken with respect to the application of Southside Construction Management Ltd. relating to the property located at 3095 Bostwick Road:    a)     the proposed by-law as appended to the staff report dat...
 
 **✅ Motion Passed (14 to 1)**
@@ -2387,6 +2413,8 @@ Unanimous (15-0)
 </details>
 
 ### 8.3.6. (3.3) 1622 Evans Boulevard (OZ-25010) (Relates to Bill No.'s 137 and 148)
+
+<div id="motion-8-3-6-0" class="motion-anchor"></div>
 
 > That, on the recommendation of the Director, Planning and Development, the following actions be taken with respect to the application of Drewlo Holdings Inc. relating to the property located at 1620 Evans Boulevard (formerly 1622 Evans Boulevard): a)    the proposed by-law as appended to the staf...
 
@@ -2403,6 +2431,8 @@ Unanimous (15-0)
 
 ### 8.3.10. (3.7) 801 Sarnia Road (OZ-25017)
 
+<div id="motion-8-3-10-0" class="motion-anchor"></div>
+
 > That, on the recommendation of the Director, Planning and Development, the following actions be taken with respect to the application of Royal Premier Homes (c/o Siv-ik Planning and Design Inc.) relating to the property located at 801 Sarnia Road:    a)    the request to amend the Official Plan f...
 
 **❌ Motion Failed (5 to 10)**
@@ -2418,6 +2448,8 @@ Unanimous (15-0)
 
 ### 8.3.10. (3.7) 801 Sarnia Road (OZ-25017)
 
+<div id="motion-8-3-10-2" class="motion-anchor"></div>
+
 > that the motion be amended to add a new e) part that reads as follows: e)   the applicant BE REQUESTED to meet with Municipal Housing and Industrial Development (MHID) to explore viable contributions Royal Premier Homes can make to affordable housing initiatives in the city. At 4:09 PM, His Worsh...
 
 **✅ Motion Passed (14 to 0)**
@@ -2425,6 +2457,8 @@ Unanimous (15-0)
 Unanimous (14-0)
 
 ### 8.3.10. (3.7) 801 Sarnia Road (OZ-25017)
+
+<div id="motion-8-3-10-3" class="motion-anchor"></div>
 
 > Notwithstanding the recommendation of the Director, Planning and Development, the following actions, as amended, be taken with respect to the application of Royal Premiere Homes relating to the property located at 801 Sarnia Road: a)    the proposed by-law (attached as Appendix A) BE INTRODUCED a...
 
@@ -2441,6 +2475,8 @@ Unanimous (14-0)
 
 ### 8.4. 5th Report of the Strategic Priorities and Policy Committee
 
+<div id="motion-8-4-0" class="motion-anchor"></div>
+
 > That the 5th Report of the Strategic Priorities and Policy Committee BE APPROVED with the exception of item 2 (2.1).
 
 **✅ Motion Passed (15 to 0)**
@@ -2448,6 +2484,8 @@ Unanimous (14-0)
 Unanimous (15-0)
 
 ### 8.4.2. (2.1) Economic Development Strategy: Appointment of Consultant for RFP 2025-004
+
+<div id="motion-8-4-2-0" class="motion-anchor"></div>
 
 > That, on the recommendation of the City Manager, the following actions be taken with respect to the appointment of a consultant for the development of the Economic Development Strategy:    a)    Deloitte LLP BE APPOINTED as the Consultant to undertake the development of the Economic Development S...
 
@@ -2464,6 +2502,8 @@ Unanimous (15-0)
 
 ### 13. By-laws
 
+<div id="motion-13-3" class="motion-anchor"></div>
+
 > That Introduction and First Reading of Bill No.'s 137 and 148 BE APPROVED.
 
 **✅ Motion Passed (14 to 1)**
@@ -2478,6 +2518,8 @@ Unanimous (15-0)
 </details>
 
 ### 13. By-laws
+
+<div id="motion-13-4" class="motion-anchor"></div>
 
 > That Second Reading of Bill No.'s 137 and 148 BE APPROVED.
 
@@ -2494,6 +2536,8 @@ Unanimous (15-0)
 
 ### 13. By-laws
 
+<div id="motion-13-5" class="motion-anchor"></div>
+
 > That Third Reading and Enactment of Bill No.'s 137 and 148 BE APPROVED.
 
 **✅ Motion Passed (14 to 1)**
@@ -2508,6 +2552,8 @@ Unanimous (15-0)
 </details>
 
 ### 13. By-laws
+
+<div id="motion-13-6" class="motion-anchor"></div>
 
 > That Introduction and First Reading of Bill No. 132  BE APPROVED.
 
@@ -2524,6 +2570,8 @@ Unanimous (15-0)
 
 ### 13. By-laws
 
+<div id="motion-13-7" class="motion-anchor"></div>
+
 > That Second Reading of Bill No.132 BE APPROVED.
 
 **✅ Motion Passed (13 to 2)**
@@ -2538,6 +2586,8 @@ Unanimous (15-0)
 </details>
 
 ### 13. By-laws
+
+<div id="motion-13-8" class="motion-anchor"></div>
 
 > That Third Reading and Enactment of Bill No. 132 BE APPROVED.
 
@@ -2554,6 +2604,8 @@ Unanimous (15-0)
 
 ### 13. By-laws
 
+<div id="motion-13-9" class="motion-anchor"></div>
+
 > That Introduction and First Reading of Added Bill No.'s 153 and 154 BE APPROVED.
 
 **✅ Motion Passed (13 to 2)**
@@ -2569,6 +2621,8 @@ Unanimous (15-0)
 
 ### 13. By-laws
 
+<div id="motion-13-10" class="motion-anchor"></div>
+
 > That Second Reading of Added Bill No.'s 153 and 154 BE APPROVED.
 
 **✅ Motion Passed (13 to 2)**
@@ -2583,6 +2637,8 @@ Unanimous (15-0)
 </details>
 
 ### 13. By-laws
+
+<div id="motion-13-11" class="motion-anchor"></div>
 
 > That Third Reading and Enactment of Added Bill No.'s 153 and 154 BE APPROVED.
 

@@ -226,6 +226,8 @@ The meeting adjourned at 4:38 PM.
 
 ### 5.1. Deferred Matters List
 
+<div id="motion-5-1-0" class="motion-anchor"></div>
+
 > That the Deputy City Manager, Planning and Economic Development BE DIRECTED to update the Deferred Matters List to remove any items that have been addressed by the Civic Administration.   (2022-D19)
 
 **✅ Motion Passed (5 to 0)**

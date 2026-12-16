@@ -340,6 +340,8 @@ The meeting adjourned at 12:57 PM.
 
 ### 4. Items for Direction
 
+<div id="motion-4-0" class="motion-anchor"></div>
+
 > That Items for Direction 4.1 to 4.3 BE APPROVED.
 
 **✅ Motion Passed (5 to 0)**

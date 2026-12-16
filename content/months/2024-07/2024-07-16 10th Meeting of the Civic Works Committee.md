@@ -314,6 +314,8 @@ The meeting adjourned at 10:30 AM.
 
 ### 2. Consent
 
+<div id="motion-2-0" class="motion-anchor"></div>
+
 > That Items 2.1 to 2.8 BE APPROVED.
 
 **✅ Motion Passed (5 to 0)**
@@ -321,6 +323,8 @@ The meeting adjourned at 10:30 AM.
 Unanimous (5-0)
 
 ### 5.2. (ADDED) Service London Portal Request
+
+<div id="motion-5-2-0" class="motion-anchor"></div>
 
 > That the Civic Administration BE DIRECTED to report back to a future meeting of the Community and Protective Services Committee on the feasibility of having a request button on the Service London Portal to report property standards violations and/or property naturalization violations.
 

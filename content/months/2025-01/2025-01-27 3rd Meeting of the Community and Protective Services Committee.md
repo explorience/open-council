@@ -384,6 +384,8 @@ The meeting adjourned at 2:33 PM.
 
 ### 1. Disclosures of Pecuniary Interest
 
+<div id="motion-1-0" class="motion-anchor"></div>
+
 > That, pursuant to section 27.6 of the Council Procedure By-law, a change in order of the Community and Protective Services Committee Agenda BE APPROVED, to provide for Item 5.1 in Stage 5, Deferred Matters/Additional Business, to be considered after Stage 1, Disclosures of Pecuniary Interest.
 
 **✅ Motion Passed (4 to 0)**
@@ -391,6 +393,8 @@ The meeting adjourned at 2:33 PM.
 Unanimous (4-0)
 
 ### 2. Consent
+
+<div id="motion-2-0" class="motion-anchor"></div>
 
 > That Items 2.1, 2.2 and 2.3 BE APPROVED.
 
@@ -400,6 +404,8 @@ Unanimous (4-0)
 
 ### 2.4. Whole of Community System Response - Q4 Quarterly Report
 
+<div id="motion-2-4-1" class="motion-anchor"></div>
+
 > Motion to approve the delegation request from N. Stuckey to be heard at this meeting.
 
 **✅ Motion Passed (4 to 0)**
@@ -407,6 +413,8 @@ Unanimous (4-0)
 Unanimous (4-0)
 
 ### 2.5. Unsheltered Homelessness Encampment Initiative and Incremental Reaching Home Funding Allocations
+
+<div id="motion-2-5-0" class="motion-anchor"></div>
 
 > That, on the recommendation of the Deputy City Manager, Social and Health Development, that the following actions be taken with respect to the staff report, dated January 27, 2025, related to amending existing contracts to implement the Unsheltered Homelessness and Encampment Initiative (UHEI) an...
 
@@ -416,6 +424,8 @@ Unanimous (4-0)
 
 ### 2.5. Unsheltered Homelessness Encampment Initiative and Incremental Reaching Home Funding Allocations
 
+<div id="motion-2-5-1" class="motion-anchor"></div>
+
 > Motion to approve the delegation request from S. Campbell to be heard at this meeting.
 
 **✅ Motion Passed (4 to 0)**
@@ -423,6 +433,8 @@ Unanimous (4-0)
 Unanimous (4-0)
 
 ### 4.1. Bob Hayward YMCA at 1050 Hamilton Road
+
+<div id="motion-4-1-0" class="motion-anchor"></div>
 
 > That the Civic Administration BE DIRECTED to explore affordable housing development opportunities with the YMCA of Southwestern Ontario regarding their property at 1050 Hamilton Road; it being noted that these discussions and any partnerships or property acquisitions that come from them would be ...
 
@@ -432,6 +444,8 @@ Unanimous (4-0)
 
 ### 5.1. (ADDED) Framework for the Provision of Overnight Warming Centres and Resting Spaces for Cold Weather
 
+<div id="motion-5-1-1" class="motion-anchor"></div>
+
 > Motion to amend parts a), b) and c) to read as follows: a)     a review of climate conditions required for opening additional emergency overnight warming centers and resting spaces during circumstances such as extreme weather events. Consider alternatives to community centre spaces with respect t...
 
 **✅ Motion Passed (4 to 0)**
@@ -439,6 +453,8 @@ Unanimous (4-0)
 Unanimous (4-0)
 
 ### 5.1. (ADDED) Framework for the Provision of Overnight Warming Centres and Resting Spaces for Cold Weather
+
+<div id="motion-5-1-2" class="motion-anchor"></div>
 
 > That the motion, as amended, BE APPROVED
 

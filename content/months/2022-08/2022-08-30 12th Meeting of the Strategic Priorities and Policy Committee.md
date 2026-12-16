@@ -144,6 +144,8 @@ The meeting adjourned at 4:12 PM.
 
 ### 2.2. Municipal Accommodation Tax - Amended By-law to Include Short-Term Accommodations
 
+<div id="motion-2-2-0" class="motion-anchor"></div>
+
 > That, on the recommendation of the Deputy City Manager, Finance Supports, the proposed by-law as appended to the staff report dated August 30, 2022 as Appendix ‘A’, BE INTRODUCED at the Municipal Council meeting on September 6, 2022, with respect to the by-law entitled “A By-law to Impose a Munic...
 
 **✅ Motion Passed (14 to 0)**
@@ -151,6 +153,8 @@ The meeting adjourned at 4:12 PM.
 Unanimous (14-0)
 
 ### 4.1. Allocation of Remaining London Community Recovery Network (LCRN) Funding
+
+<div id="motion-4-1-0" class="motion-anchor"></div>
 
 > That the Civic Administration, including (but not limited to) staff in Social and Health Development BE DIRECTED to work together with Community Partners to develop London Community Recovery Network (LCRN) business cases with a focus on addressing London’s social recovery, especially in mitigatin...
 

@@ -467,6 +467,8 @@ The meeting adjourned at 11:11 AM.
 
 ### 2. Consent
 
+<div id="motion-2-0" class="motion-anchor"></div>
+
 > That Items 2.1 to 2.3 and 2.5 to 2.12 BE APPROVED.
 
 **✅ Motion Passed (5 to 0)**
@@ -474,6 +476,8 @@ The meeting adjourned at 11:11 AM.
 Unanimous (5-0)
 
 ### 2.4. 2024 Renew London Infrastructure Construction Program and 2023 Review
+
+<div id="motion-2-4-1" class="motion-anchor"></div>
 
 > Motion to approve part a) of the motion.
 
@@ -483,6 +487,8 @@ Unanimous (5-0)
 
 ### 2.4. 2024 Renew London Infrastructure Construction Program and 2023 Review
 
+<div id="motion-2-4-2" class="motion-anchor"></div>
+
 > Motion to approve part b) of the motion.
 
 **✅ Motion Passed (5 to 0)**
@@ -490,6 +496,8 @@ Unanimous (5-0)
 Unanimous (5-0)
 
 ### 4.1. Harris Park Shoreline Reconstruction - A.M. Valastro - REQUEST FOR DELEGATION STATUS
+
+<div id="motion-4-1-1" class="motion-anchor"></div>
 
 > Motion to approve the delegation request from A.M. Valastro, to be heard at this meeting.
 

@@ -399,6 +399,8 @@ The meeting adjourned at 6:42 PM.
 
 ### 4.2. Consideration of Appointments to the London Transit Commission (Requires 2 Members)
 
+<div id="motion-4-2-0" class="motion-anchor"></div>
+
 > That the following BE APPOINTED to the London Transit Commission for the term ending November 14, 2026: - Jacqueline Madden - David Little
 
 **✅ Motion Passed (13 to 0)**
@@ -406,6 +408,8 @@ The meeting adjourned at 6:42 PM.
 Unanimous (13-0)
 
 ### 4.2. Consideration of Appointments to the London Transit Commission (Requires 2 Members)
+
+<div id="motion-4-2-1" class="motion-anchor"></div>
 
 > Consideration of Appointments to the London Transit Commission
 
@@ -419,6 +423,8 @@ Unanimous (13-0)
 </details>
 
 ### 4.3. Lobbyist Registrar - Councillors D. Ferreira and S. Franke
+
+<div id="motion-4-3-0" class="motion-anchor"></div>
 
 > Motion failed. Original motion read as follows: That the Civic Administration BE DIRECTED to conduct a review and present a report on the feasibility, purpose, and associated expenses of implementing a mandatory municipal lobbyist registry. The review should encompass the establishment of a publi...
 
@@ -437,6 +443,8 @@ Unanimous (13-0)
 
 ### 4.4. Establishing Homes Ontario - T. Kernaghan, MPP
 
+<div id="motion-4-4-2" class="motion-anchor"></div>
+
 > That the motion BE AMENDED to include parts b) and c) as follows: b)   that the Government of Ontario BE ADVISED that the Municipal Council of The Corporation of the City of London supports the house debate of the following motion: "That, in the opinion of this House, the Government of Ontario sh...
 
 **✅ Motion Passed (7 to 6) 🔥**
@@ -454,6 +462,8 @@ Unanimous (13-0)
 
 ### 4.4. Establishing Homes Ontario - T. Kernaghan, MPP
 
+<div id="motion-4-4-3" class="motion-anchor"></div>
+
 > Part a), as amended, BE APPROVED.
 
 **✅ Motion Passed (13 to 0)**
@@ -461,6 +471,8 @@ Unanimous (13-0)
 Unanimous (13-0)
 
 ### 4.4. Establishing Homes Ontario - T. Kernaghan, MPP
+
+<div id="motion-4-4-4" class="motion-anchor"></div>
 
 > Part b), as amended, BE APPROVED.
 
@@ -478,6 +490,8 @@ Unanimous (13-0)
 </details>
 
 ### 4.4. Establishing Homes Ontario - T. Kernaghan, MPP
+
+<div id="motion-4-4-5" class="motion-anchor"></div>
 
 > Part c), as amended, BE APPROVED.
 

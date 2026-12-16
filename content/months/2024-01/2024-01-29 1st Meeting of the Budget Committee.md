@@ -327,6 +327,8 @@ The meeting adjourned at 7:05 PM.
 
 ### 3.1. Public Participation Meeting - Not to be heard before 4:00 PM - Budget
 
+<div id="motion-3-1-2" class="motion-anchor"></div>
+
 > That pursuant to section 33.8 of the Council Procedure By-law, the Committee BE PERMITTED to proceed beyond 6:00 PM.
 
 **✅ Motion Passed (14 to 0)**

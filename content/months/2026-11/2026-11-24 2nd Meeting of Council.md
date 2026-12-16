@@ -1295,3 +1295,167 @@ The meeting adjourned at 2:11 PM.
 
 ****
 
+---
+
+## Votes
+
+*12 substantive votes at this meeting (6 contested, 6 unanimous). Procedural motions excluded.*
+
+### 8.1. 1st Report of the Strategic Priorities and Policy Committee
+
+<div id="motion-8-1-0" class="motion-anchor"></div>
+
+> That the 1st Report of the Strategic Priorities and Policy Committee BE APPROVED, with the exception of items 7 (4.1), 13 (4.7), 16 (4.10), 18 (4.12) and 37 (4.36).
+
+**✅ Motion Passed (15 to 0)**
+
+Unanimous (11-0)
+
+### 8.1.7. (4.1) Consideration of Chair and Vice Chair Appointments
+
+<div id="motion-8-1-7-0" class="motion-anchor"></div>
+
+> That the following appointments BE ENDORSED as Chairs of the Standing Committees for the term ending November 30, 2027: i) Councillor S. Lewis - Infrastructure and Corporate Services Committee;  ii) Councillor S. Franke - Planning and Environment Committee; and   iii) Councillor H. McAlister - Co...
+
+**✅ Motion Passed (13 to 2)**
+
+<details>
+<summary>View roll call</summary>
+
+**Yea (9):** [Josh Morgan](/councillors/current/j-morgan), [Hadleigh McAlister](/councillors/current/h-mcalister), [Shawn Lewis](/councillors/current/s-lewis), [Corrine Rahman](/councillors/current/c-rahman), [Steve Lehman](/councillors/current/s-lehman), [Anna Hopkins](/councillors/current/a-hopkins), [Paul Van Meerbergen](/councillors/current/p-van-meerbergen), [Skylar Franke](/councillors/current/s-franke), [David Ferreira](/councillors/current/d-ferreira)
+
+**Nay (2):** [Sam Trosow](/councillors/current/s-trosow), [Elizabeth Peloza](/councillors/current/e-peloza)
+
+</details>
+
+### 8.1.13. (4.7) Consideration of Appointments to the County/City Liaison Committee
+
+<div id="motion-8-1-13-1" class="motion-anchor"></div>
+
+> That the motion BE AMENDED to remove Councillor T. Cull and replace with Councillor P. Van Meerbergen.
+
+**✅ Motion Passed (15 to 0)**
+
+Unanimous (11-0)
+
+### 8.1.13. (4.7) Consideration of Appointments to the County/City Liaison Committee
+
+<div id="motion-8-1-13-2" class="motion-anchor"></div>
+
+> That the motion, as amended, BE APPROVED.
+
+**✅ Motion Passed (15 to 0)**
+
+Unanimous (11-0)
+
+### 8.1.16. (4.10) Consideration of Appointments to the London & Middlesex Community Housing
+
+<div id="motion-8-1-16-0" class="motion-anchor"></div>
+
+> That the following BE APPOINTED to the London & Middlesex Community Housing for the term ending November 14, 2030: Councillor S. Lewis  Councillor C. Rahman
+
+**✅ Motion Passed (14 to 1)**
+
+<details>
+<summary>View roll call</summary>
+
+**Yea (10):** [Josh Morgan](/councillors/current/j-morgan), [Hadleigh McAlister](/councillors/current/h-mcalister), [Shawn Lewis](/councillors/current/s-lewis), [Corrine Rahman](/councillors/current/c-rahman), [Steve Lehman](/councillors/current/s-lehman), [Anna Hopkins](/councillors/current/a-hopkins), [Paul Van Meerbergen](/councillors/current/p-van-meerbergen), [Skylar Franke](/councillors/current/s-franke), [Elizabeth Peloza](/councillors/current/e-peloza), [David Ferreira](/councillors/current/d-ferreira)
+
+**Nay (1):** [Sam Trosow](/councillors/current/s-trosow)
+
+</details>
+
+### 8.1.18. (4.12) Consideration of Appointments to the London Police Services Board
+
+<div id="motion-8-1-18-0" class="motion-anchor"></div>
+
+> That the following BE APPOINTED to the London Police Services Board for the term ending November 14, 2030: Mayor J. Morgan  Councillor S. Lewis  Councillor C. Rahman
+
+**✅ Motion Passed (13 to 2)**
+
+<details>
+<summary>View roll call</summary>
+
+**Yea (9):** [Josh Morgan](/councillors/current/j-morgan), [Hadleigh McAlister](/councillors/current/h-mcalister), [Shawn Lewis](/councillors/current/s-lewis), [Corrine Rahman](/councillors/current/c-rahman), [Steve Lehman](/councillors/current/s-lehman), [Anna Hopkins](/councillors/current/a-hopkins), [Paul Van Meerbergen](/councillors/current/p-van-meerbergen), [Skylar Franke](/councillors/current/s-franke), [David Ferreira](/councillors/current/d-ferreira)
+
+**Nay (2):** [Sam Trosow](/councillors/current/s-trosow), [Elizabeth Peloza](/councillors/current/e-peloza)
+
+</details>
+
+### 8.1.37. (4.36) Consideration of Appointments to the London Public Library Board
+
+<div id="motion-8-1-37-1" class="motion-anchor"></div>
+
+> That the motion BE AMENDED to remove Scott Andrew Collyer from appointment to the London Public Library Board.
+
+**✅ Motion Passed (14 to 1)**
+
+<details>
+<summary>View roll call</summary>
+
+**Yea (10):** [Hadleigh McAlister](/councillors/current/h-mcalister), [Shawn Lewis](/councillors/current/s-lewis), [Sam Trosow](/councillors/current/s-trosow), [Corrine Rahman](/councillors/current/c-rahman), [Steve Lehman](/councillors/current/s-lehman), [Anna Hopkins](/councillors/current/a-hopkins), [Paul Van Meerbergen](/councillors/current/p-van-meerbergen), [Skylar Franke](/councillors/current/s-franke), [Elizabeth Peloza](/councillors/current/e-peloza), [David Ferreira](/councillors/current/d-ferreira)
+
+**Nay (1):** [Josh Morgan](/councillors/current/j-morgan)
+
+</details>
+
+### 8.1.37. (4.36) Consideration of Appointments to the London Public Library Board
+
+<div id="motion-8-1-37-2" class="motion-anchor"></div>
+
+> That the motion, as amended, BE APPROVED.
+
+**✅ Motion Passed (15 to 0)**
+
+Unanimous (11-0)
+
+### 8.1.37. (4.36) Consideration of Appointments to the London Public Library Board
+
+<div id="motion-8-1-37-3" class="motion-anchor"></div>
+
+> That appointment to the London Public Library Board be determined by run off ballot between Wonder Afua Hiadzi and Ethan Hickey BE APPROVED.
+
+**✅ Motion Passed (13 to 2)**
+
+<details>
+<summary>View roll call</summary>
+
+**Yea (9):** [Hadleigh McAlister](/councillors/current/h-mcalister), [Shawn Lewis](/councillors/current/s-lewis), [Sam Trosow](/councillors/current/s-trosow), [Corrine Rahman](/councillors/current/c-rahman), [Anna Hopkins](/councillors/current/a-hopkins), [Paul Van Meerbergen](/councillors/current/p-van-meerbergen), [Skylar Franke](/councillors/current/s-franke), [Elizabeth Peloza](/councillors/current/e-peloza), [David Ferreira](/councillors/current/d-ferreira)
+
+**Nay (2):** [Josh Morgan](/councillors/current/j-morgan), [Steve Lehman](/councillors/current/s-lehman)
+
+</details>
+
+### 8.1.37. (4.36) Consideration of Appointments to the London Public Library Board
+
+<div id="motion-8-1-37-4" class="motion-anchor"></div>
+
+> Consideration of Appointment to the London Public Library Board (Requires 1 Member)
+
+**❌ Majority Winner: Ethan Hickey 🔥**
+
+<details>
+<summary>View roll call</summary>
+
+</details>
+
+### 8.1.37. (4.36) Consideration of Appointments to the London Public Library Board
+
+<div id="motion-8-1-37-5" class="motion-anchor"></div>
+
+> That Ethan Hickey BE APPOINTED to the London Public Library Board for the term ending November 14, 2030
+
+**✅ Motion Passed (15 to 0)**
+
+Unanimous (11-0)
+
+### 8.2. 4th Report of the Audit Committee
+
+<div id="motion-8-2-0" class="motion-anchor"></div>
+
+> That the 4th Report of the Audit Committee BE APPROVED.
+
+**✅ Motion Passed (15 to 0)**
+
+Unanimous (11-0)
+

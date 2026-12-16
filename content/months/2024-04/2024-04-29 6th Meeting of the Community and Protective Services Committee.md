@@ -264,6 +264,8 @@ The meeting adjourned at 2:40 PM.
 
 ### 2. Consent
 
+<div id="motion-2-0" class="motion-anchor"></div>
+
 > That Items 2.1, 2.2, 2.3, 2.4 and 2.6 BE APPROVED.
 
 **✅ Motion Passed (5 to 0)**
@@ -271,6 +273,8 @@ The meeting adjourned at 2:40 PM.
 Unanimous (5-0)
 
 ### 2.5. Core Area Parking Incentives Extension
+
+<div id="motion-2-5-2" class="motion-anchor"></div>
 
 > Motion to further amend by including a new part a) to read as follows: a)       the Civic Administration BE DIRECTED to implement a free weekday 1-hour on-street parking program for the Core Area until the end of 2024;
 
@@ -289,6 +293,8 @@ Unanimous (5-0)
 
 ### 2.5. Core Area Parking Incentives Extension
 
+<div id="motion-2-5-3" class="motion-anchor"></div>
+
 > Motion to approve parts a) and b) of the clause.
 
 **❌ Motion Failed (2 to 2) 🔥**
@@ -306,6 +312,8 @@ Unanimous (5-0)
 
 ### 2.5. Core Area Parking Incentives Extension
 
+<div id="motion-2-5-4" class="motion-anchor"></div>
+
 > Motion to approve parts c) and d) of the clause.
 
 **❌ Motion Failed (1 to 3) 🔥**
@@ -322,6 +330,8 @@ Unanimous (5-0)
 </details>
 
 ### 2.5. Core Area Parking Incentives Extension
+
+<div id="motion-2-5-5" class="motion-anchor"></div>
 
 > Motion to approve parts e) and f) of the clause.
 

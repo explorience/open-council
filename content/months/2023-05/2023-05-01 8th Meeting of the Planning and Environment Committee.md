@@ -569,6 +569,8 @@ The meeting adjourned at 5:34 PM.
 
 ### 2. Consent
 
+<div id="motion-2-0" class="motion-anchor"></div>
+
 > That Items 2.1 to 2.3, inclusive, BE APPROVED.
 
 **✅ Motion Passed (5 to 0)**
@@ -577,6 +579,8 @@ Unanimous (5-0)
 
 ### 3.5. 614 Westmount Crescent (Z-9553)
 
+<div id="motion-3-5-0" class="motion-anchor"></div>
+
 > That, on the recommendation of the Director, Planning and Development, based on the application by LA-Rosa Community Ltd., relating to the property located at 614 Westmount Crescent, the Site Plan Approval Authority BE REQUESTED to consider adding clauses relating to the access alignment across f...
 
 **✅ Motion Passed (5 to 0)**
@@ -584,6 +588,8 @@ Unanimous (5-0)
 Unanimous (5-0)
 
 ### 6. Confidential
+
+<div id="motion-6-0" class="motion-anchor"></div>
 
 > Motion to go in camera at 453
 

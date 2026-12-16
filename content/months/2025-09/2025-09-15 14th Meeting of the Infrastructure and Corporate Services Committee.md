@@ -235,6 +235,8 @@ The meeting adjourned at 2:44 PM.
 
 ### 2. Consent
 
+<div id="motion-2-0" class="motion-anchor"></div>
+
 > That Consent Item 2.4 BE APPROVED.
 
 **✅ Motion Passed (6 to 0)**
@@ -242,6 +244,8 @@ The meeting adjourned at 2:44 PM.
 Unanimous (6-0)
 
 ### 2.1. Design Contract Price Increase: Wellington Gateway Transit and Municipal Infrastructure Improvements RFP20-29
+
+<div id="motion-2-1-0" class="motion-anchor"></div>
 
 > That on the recommendation of the Deputy City Manager, Environment & Infrastructure, the following actions be taken with respect to the Wellington Gateway Transit and Municipal Infrastructure Improvements project: a)    the contract with AECOM Canada ULC for detailed design for RFP20-29 – Consult...
 

@@ -337,6 +337,8 @@ The meeting adjourned at 2:25 PM.
 
 ### 2. Consent
 
+<div id="motion-2-0" class="motion-anchor"></div>
+
 > That Items 2.1 and 2.4 BE APPROVED.
 
 **✅ Motion Passed (5 to 0)**
@@ -344,6 +346,8 @@ The meeting adjourned at 2:25 PM.
 Unanimous (5-0)
 
 ### 2.2. Participation in Canadian Home Builders’ Association Project - Towards Cost-Effective Net-Zero Energy Ready Residential Renovations
+
+<div id="motion-2-2-0" class="motion-anchor"></div>
 
 > That, on the recommendation of the Deputy City Manager, Environment and Infrastructure and the Deputy City Manager, Planning and Economic Development, the proposed by-law, as appended to the staff report dated June 21, 2022, BE INTRODUCED at the Municipal Council meeting to be held on July 5, 202...
 
@@ -353,6 +357,8 @@ Unanimous (5-0)
 
 ### 4.2. Participation in Provincial E-scooter Pilot
 
+<div id="motion-4-2-1" class="motion-anchor"></div>
+
 > That the request for delegation status from the following individuals BE APPROVED: - D. Lepofsky; - C. Schafer; - A. Husain; and, - T. Nolan; it being noted that W. Antle withdrew their request for delegation status as per the attached communication.
 
 **✅ Motion Passed (5 to 0)**
@@ -360,6 +366,8 @@ Unanimous (5-0)
 Unanimous (5-0)
 
 ### 4.2. Participation in Provincial E-scooter Pilot
+
+<div id="motion-4-2-3" class="motion-anchor"></div>
 
 > That part c) BE AMENDED by adding the following, "the Civic Administration be directed to consider suggestions from the communications and comments from the delegations heard by the Civic Works Committee, with respect to the Participation in Provincial E-scooter Pilot, as they prepare the appropr...
 

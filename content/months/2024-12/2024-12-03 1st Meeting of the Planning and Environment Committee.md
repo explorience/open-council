@@ -1287,6 +1287,8 @@ The meeting adjourned at 6:20 PM.
 
 ### 2. Consent
 
+<div id="motion-2-0" class="motion-anchor"></div>
+
 > That Items 2.1 to 2.7 BE APPROVED.
 
 **✅ Motion Passed (6 to 0)**
@@ -1294,6 +1296,8 @@ The meeting adjourned at 6:20 PM.
 Unanimous (6-0)
 
 ### 3.9. 1922 Highland Heights and 205 Commissioners Road East
+
+<div id="motion-3-9-0" class="motion-anchor"></div>
 
 > That, on the recommendation of the Director, Planning and Development, the following actions be taken with respect to the application of Highland Golf & Country Club, c/o Zelinka Priamo Ltd., relating to the property located at 1922 Highland Heights and 205 Commissioners Road East: a) the propose...
 
@@ -1310,6 +1314,8 @@ Unanimous (6-0)
 
 ### 3.10. 21-41 Meadowlily Road North and 20 Norlan Avenue
 
+<div id="motion-3-10-0" class="motion-anchor"></div>
+
 > That, the following actions be taken with respect to the application of 2812347 Ontario Inc., c/o Zelinka Priamo Ltd., relating to the property located at 21-41 Meadowlily Road North and 20 Norlan Avenue: a)    the proposed revised, attached, by-law BE INTRODUCED at the Municipal Council meeting ...
 
 **✅ Motion Passed (4 to 1) 🔥**
@@ -1325,6 +1331,8 @@ Unanimous (6-0)
 
 ### 3.12. 415 Oxford Street West (OZ-9789)
 
+<div id="motion-3-12-0" class="motion-anchor"></div>
+
 > That, on the recommendation of the Director, Planning and Development, the following actions be taken with respect to the application of RAND Developments, (c/o Zelinka Priamo Ltd.), relating to the property located at 415 Oxford Street West: a) the request to amend the Official Plan, The London ...
 
 **✅ Motion Passed (5 to 0)**
@@ -1332,6 +1340,8 @@ Unanimous (6-0)
 Unanimous (5-0)
 
 ### 3.14. Land Needs Assessment - Official Plan Review of The London Plan (O-9595)
+
+<div id="motion-3-14-3" class="motion-anchor"></div>
 
 > Motion to approve clauses d) and e) of the staff recommendation; it being noted that clauses d) and e) read as follows: "d) the Province BE REQUESTED to support an Urban Growth Boundary expansion of approximately 2,000 hectares of developable land to accelerate London’s new housing supply, consid...
 
@@ -1347,6 +1357,8 @@ Unanimous (5-0)
 </details>
 
 ### 3.14. Land Needs Assessment - Official Plan Review of The London Plan (O-9595)
+
+<div id="motion-3-14-4" class="motion-anchor"></div>
 
 > Pursuant to Section 2.3 of the Council Procedure By-law, Section 33.8 of the said by-law be suspended for the purpose of permitting the meeting to proceed beyond 6:00 PM.
 

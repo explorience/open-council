@@ -579,6 +579,8 @@ The meeting adjourned at 9:18 PM.
 
 ### 2. Consent
 
+<div id="motion-2-0" class="motion-anchor"></div>
+
 > That Items 2.1 to 2.3 and 2.5 to 2.10 BE APPROVED.
 
 **✅ Motion Passed (6 to 0)**
@@ -586,6 +588,8 @@ The meeting adjourned at 9:18 PM.
 Unanimous (6-0)
 
 ### 2.4. Delegation of Authority for Municipal Contribution Agreements for Affordable Housing
+
+<div id="motion-2-4-1" class="motion-anchor"></div>
 
 > Motion to approve the delegation request, as appended to the Added Agenda, from G. Playford, with respect to this matter, to be heard at this time.
 
@@ -595,6 +599,8 @@ Unanimous (6-0)
 
 ### 2.4. Delegation of Authority for Municipal Contribution Agreements for Affordable Housing
 
+<div id="motion-2-4-2" class="motion-anchor"></div>
+
 > Motion to approve part a) of the clause.
 
 **✅ Motion Passed (6 to 0)**
@@ -602,6 +608,8 @@ Unanimous (6-0)
 Unanimous (6-0)
 
 ### 2.4. Delegation of Authority for Municipal Contribution Agreements for Affordable Housing
+
+<div id="motion-2-4-3" class="motion-anchor"></div>
 
 > Motion to approve part b) of the clause.
 
@@ -611,6 +619,8 @@ Unanimous (6-0)
 
 ### 4.1. Occupant Noise Enforcement - Partnered Pilot Project Update
 
+<div id="motion-4-1-1" class="motion-anchor"></div>
+
 > Motion to amend part c) of the staff recommendation to read: c)     the Civic Administration BE DIRECTED to bring forward as part of a multi-year budget a business case that provides funding to continue and improve the intake of the partnered Occupant Noise Enforcement program or other service im...
 
 **✅ Motion Passed (6 to 0)**
@@ -619,6 +629,8 @@ Unanimous (6-0)
 
 ### 4.2. Fireworks By-Law Options Report
 
+<div id="motion-4-2-1" class="motion-anchor"></div>
+
 > Motion to approve parts a) and b) of the clause.
 
 **✅ Motion Passed (6 to 0)**
@@ -626,6 +638,8 @@ Unanimous (6-0)
 Unanimous (6-0)
 
 ### 4.2. Fireworks By-Law Options Report
+
+<div id="motion-4-2-2" class="motion-anchor"></div>
 
 > Motion to approve part c) of the clause.
 
@@ -641,6 +655,8 @@ Unanimous (6-0)
 </details>
 
 ### 4.3. Encampment Response Update
+
+<div id="motion-4-3-0" class="motion-anchor"></div>
 
 > That, on the recommendation of the Deputy City Manager, Social and Health Development, the following actions be taken with respect to the staff report, dated June 13, 2023, related to the Encampment Response Update: a)    the funding allocation, from the Social Services Reserve Fund, for the tota...
 
@@ -658,6 +674,8 @@ Unanimous (6-0)
 </details>
 
 ### 4.4. (ADDED) Councillor J. Pribil - Winter Response Program
+
+<div id="motion-4-4-0" class="motion-anchor"></div>
 
 > That the Civic Administration BE DIRECTED to include a year over year comparison, for the past three years (2020-2021, 2021-2022, 2022-2023), on the number of bed days available/occupied, number of bed nights available/occupied, number of hours service bed facility, number of hours service non-be...
 

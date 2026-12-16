@@ -297,6 +297,8 @@ The meeting adjourned at 2:20 PM.
 
 ### 2. Consent
 
+<div id="motion-2-0" class="motion-anchor"></div>
+
 > That Items 2.1 and 2.2 BE APPROVED.
 
 **✅ Motion Passed (4 to 0)**
@@ -304,6 +306,8 @@ The meeting adjourned at 2:20 PM.
 Unanimous (4-0)
 
 ### 3.1. Northridge Neighbourhood Connectivity Plan
+
+<div id="motion-3-1-0" class="motion-anchor"></div>
 
 > That the Northridge Neighbourhood Connectivity Plan, as appended to the staff report dated November 14, 2023, BE APPROVED to inform the annual Renew London Construction Program with the exception of the proposed Glengarry Avenue, Dalkeith Avenue, Algoma Avenue, Glengyle Crescent, Dunboyne Crescen...
 
@@ -322,6 +326,8 @@ Unanimous (4-0)
 
 ### 3.2. Huron Heights Neighbourhood Connectivity Plan
 
+<div id="motion-3-2-3" class="motion-anchor"></div>
+
 > Motion to amend the staff recommendation by adding the words “excluding the proposed Kaladar Drive, Cayuga Crescent, Mark Street and Michael Street sidewalks.”
 
 **✅ Motion Passed (3 to 2) 🔥**
@@ -338,6 +344,8 @@ Unanimous (4-0)
 </details>
 
 ### 3.2. Huron Heights Neighbourhood Connectivity Plan
+
+<div id="motion-3-2-4" class="motion-anchor"></div>
 
 > Motion to approve the motion as amended.
 

@@ -795,6 +795,8 @@ The meeting adjourned at 5:00 PM.
 
 ### 2. Consent
 
+<div id="motion-2-0" class="motion-anchor"></div>
+
 > That Item 2.1 BE APPROVED.
 
 **✅ Motion Passed (5 to 0)**
@@ -803,6 +805,8 @@ Unanimous (5-0)
 
 ### 3.1. 3640 Dingman Drive (OZ-9771)
 
+<div id="motion-3-1-0" class="motion-anchor"></div>
+
 > That, on the recommendation of the Director, Planning and Development, the following actions be taken with respect to the application of The Corporation of the City of London, relating to the property located at 3640 Dingman Drive: a) the proposed by-law appended to the staff report dated Novembe...
 
 **✅ Motion Passed (5 to 0)**
@@ -810,6 +814,8 @@ Unanimous (5-0)
 Unanimous (5-0)
 
 ### 3.4. 145 Base Line Road West (Z-9783)
+
+<div id="motion-3-4-0" class="motion-anchor"></div>
 
 > That, the following actions be taken with respect to the application of 1000915350 Ontario Inc., (c/o Siv-ik), relating to the property located at 145 Base Line Road West: a) the proposed attached by-law BE INTRODUCED at the Municipal Council meeting to be held on November 26, 2024 to amend Zonin...
 
@@ -825,6 +831,8 @@ Unanimous (5-0)
 </details>
 
 ### 7. Adjournment
+
+<div id="motion-7-0" class="motion-anchor"></div>
 
 > The meeting adjourned at 5:00 PM.
 

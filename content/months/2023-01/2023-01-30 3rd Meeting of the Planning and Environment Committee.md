@@ -637,6 +637,8 @@ The meeting adjourned at 7:49 PM.
 
 ### 2. Consent
 
+<div id="motion-2-0" class="motion-anchor"></div>
+
 > That Items 2.1 to 2.5, inclusive, BE APPROVED.
 
 **✅ Motion Passed (5 to 0)**
@@ -644,6 +646,8 @@ The meeting adjourned at 7:49 PM.
 Unanimous (5-0)
 
 ### 3.4. 489 Upper Queen Street (Z-9540)
+
+<div id="motion-3-4-0" class="motion-anchor"></div>
 
 > That, on the recommendation of the Director, Planning and Development, based on the application by 2863382 Ontario Inc. c/o Siv-ik Planning & Design Inc., relating to the property located at 489 Upper Queen Street, the proposed by-law appended to the staff report dated January 30, 2023 as Appendi...
 
@@ -661,6 +665,8 @@ Unanimous (5-0)
 </details>
 
 ### 3.5. 608 Commissioners Road West (Z-9516)
+
+<div id="motion-3-5-0" class="motion-anchor"></div>
 
 > That, on the recommendation of the Director, Planning and Development, the following actions be taken with respect to the application by Zelinka Priamo on behalf of Copia Developments, relating to the property located at 608 Commissioners Road West: a) the proposed by-law appended to the staff re...
 

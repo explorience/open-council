@@ -287,6 +287,8 @@ The meeting adjourned at 9:57 AM.
 
 ### 2. Consent
 
+<div id="motion-2-0" class="motion-anchor"></div>
+
 > That Items 2.1 to 2.9 BE APPROVED.
 
 **✅ Motion Passed (4 to 0)**

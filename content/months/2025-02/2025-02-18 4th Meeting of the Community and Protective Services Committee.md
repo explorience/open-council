@@ -441,6 +441,8 @@ The meeting adjourned at 2:27 PM.
 
 ### 2. Consent
 
+<div id="motion-2-0" class="motion-anchor"></div>
+
 > That Items 2.1 to 2.9 BE APPROVED.
 
 **✅ Motion Passed (3 to 0)**
@@ -448,6 +450,8 @@ The meeting adjourned at 2:27 PM.
 Unanimous (3-0)
 
 ### 2.10. Amendment to Fees and Charges By-Law - Honk Mobile
+
+<div id="motion-2-10-0" class="motion-anchor"></div>
 
 > That on the recommendation of the Deputy City Manager, Housing and Community Growth, the following actions be taken with respect to the staff report, dated February 18, 2025, related to an Amendment to the Fees and Charges By-law for Honk Mobile: a)    the proposed by-law, as appended to the abov...
 
@@ -465,6 +469,8 @@ Unanimous (3-0)
 </details>
 
 ### 2.11. Adult Entertainment Body-Rub Attendant Licensing - Information Report
+
+<div id="motion-2-11-3" class="motion-anchor"></div>
 
 > That the motion be approved, as amended.
 

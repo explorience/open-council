@@ -304,6 +304,8 @@ The meeting adjourned at 8:31 PM.
 
 ### 4.1. September Progress Update - Health and Homelessness Whole of Community System Response
 
+<div id="motion-4-1-1" class="motion-anchor"></div>
+
 > The delegation of Ryan O'Hagan BE APPROVED to be heard at this time.
 
 **✅ Motion Passed (15 to 0)**
@@ -311,6 +313,8 @@ The meeting adjourned at 8:31 PM.
 Unanimous (15-0)
 
 ### 4.2. Health and Homelessness Whole of Community System Response RFP 2023-199 Hubs Implementation Plan Results
+
+<div id="motion-4-2-0" class="motion-anchor"></div>
 
 > That, on the recommendation of the Deputy City Manager, Social and Health Development, the following actions be taken with respect to the award of the contracts for Request for Proposal (RFP) RFP-2023-199 Hubs Implementation Plan: Lead Agencies London’s Health & Homelessness Whole of Community Sy...
 
@@ -327,6 +331,8 @@ Unanimous (15-0)
 
 ### 4.2. Health and Homelessness Whole of Community System Response RFP 2023-199 Hubs Implementation Plan Results
 
+<div id="motion-4-2-4" class="motion-anchor"></div>
+
 > With respect to the Chair's ruling that a Referral of this matter is in order, shall the ruling of the Chair BE SUSTAINED?
 
 **✅ Motion Passed (8 to 7) 🔥**
@@ -342,6 +348,8 @@ Unanimous (15-0)
 
 ### 4.2. Health and Homelessness Whole of Community System Response RFP 2023-199 Hubs Implementation Plan Results
 
+<div id="motion-4-2-5" class="motion-anchor"></div>
+
 > That consideration of Item 4.2, Health and Homelessness Whole of Community System Response RFP 2023-199 Hubs Implementation Plan Results, BE REFERRED to the October 31st meeting of the Strategic Priorities and Policy Committee.
 
 **❌ Motion Failed (6 to 9) 🔥**
@@ -356,6 +364,8 @@ Unanimous (15-0)
 </details>
 
 ### 6.1. Solicitor-client Privileged Advice
+
+<div id="motion-6-1-0" class="motion-anchor"></div>
 
 > That the Strategic Priorities and Policy Committee convene, In Closed Session, in order to consider a matter related to advice that is subject to solicitor-client privilege, including communications necessary for that purpose, related to a legislative interpretation and for advice about legal lia...
 

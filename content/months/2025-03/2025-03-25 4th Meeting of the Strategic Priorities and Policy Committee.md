@@ -1576,6 +1576,8 @@ The meeting adjourned at 9:24 PM.
 
 ### 2.2. Secondary School Transit Pass Pilot Program Update
 
+<div id="motion-2-2-0" class="motion-anchor"></div>
+
 > That the following actions be taken with respect to the Secondary School Transit Pass Pilot Update: a)         the report dated March 25, 2025 BE RECEIVED; b)         Civic Administration BE DIRECTED to continue the conversation with the London Transit Commission and Thames Valley District School...
 
 **✅ Motion Passed (11 to 4)**
@@ -1590,6 +1592,8 @@ The meeting adjourned at 9:24 PM.
 </details>
 
 ### 3.1. Integrity Commissioner's Annual Report - Resubmitted
+
+<div id="motion-3-1-1" class="motion-anchor"></div>
 
 > That part b) be approved: b) the City Clerk BE DIRECTED to provide Principles Integrity with 30 days’ notice in writing of termination of their services pursuant to the agreement between The Corporation of the City of London and Principles Integrity; it being noted that the Strategic Priorities a...
 
@@ -1606,6 +1610,8 @@ The meeting adjourned at 9:24 PM.
 
 ### 3.1. Integrity Commissioner's Annual Report - Resubmitted
 
+<div id="motion-3-1-3" class="motion-anchor"></div>
+
 > That parts c) and d) be approved: c) in accordance with the Procurement of Goods and Services Policy, the City Clerk BE DIRECTED to proceed with the recruitment of an Integrity Commissioner to provide the functions and responsibilities as prescribed in the Municipal Act, 2001 and report back to a...
 
 **✅ Motion Passed (11 to 4)**
@@ -1621,6 +1627,8 @@ The meeting adjourned at 9:24 PM.
 
 ### 4.1. Mobility Master Plan Mobility Networks Maps
 
+<div id="motion-4-1-1" class="motion-anchor"></div>
+
 > That the delegation requests BE APPROVED to be heard at this time.
 
 **✅ Motion Passed (15 to 0)**
@@ -1628,6 +1636,8 @@ The meeting adjourned at 9:24 PM.
 Unanimous (15-0)
 
 ### 4.1. Mobility Master Plan Mobility Networks Maps
+
+<div id="motion-4-1-2" class="motion-anchor"></div>
 
 > That with respect the Master Mobility Plan, the following part be added: e)  the Civic Administration BE DIRECTED to re-start the Discover Wonderland Road Environmental Assessment, with expanded limits from Southdale Road to Fanshawe Park Road, in order to construct six general purpose, through l...
 
@@ -1644,6 +1654,8 @@ Unanimous (15-0)
 
 ### 4.1. Mobility Master Plan Mobility Networks Maps
 
+<div id="motion-4-1-4" class="motion-anchor"></div>
+
 > That with respect the Master Mobility Plan, the following part be added: f)  the Mayor and Civic Administration BE REQUESTED to engage in discussions with neighbouring municipalities and the Province to work collaboratively on a ring road and integrated transportation network that would help move...
 
 **✅ Motion Passed (12 to 3)**
@@ -1658,6 +1670,8 @@ Unanimous (15-0)
 </details>
 
 ### 4.1. Mobility Master Plan Mobility Networks Maps
+
+<div id="motion-4-1-5" class="motion-anchor"></div>
 
 > That part c) be amended with a new part i) and reads as follows: c)    the Cycling Network maps BE APPROVED, except: i) the following Proposed Network Additions BE REMOVED from the Network Cycling maps: A. Royal Crescent east of Clarke Road to Wexford Avenue to Admiral Drive;
 
@@ -1674,6 +1688,8 @@ Unanimous (15-0)
 
 ### 4.1. Mobility Master Plan Mobility Networks Maps
 
+<div id="motion-4-1-6" class="motion-anchor"></div>
+
 > That part c) be amended with a new part i) and reads as follows: c)    the Cycling Network maps BE APPROVED, except: i) the following Proposed Network Additions BE REMOVED from the Network Cycling maps: B. Sovereign Road;
 
 **✅ Motion Passed (9 to 6) 🔥**
@@ -1688,6 +1704,8 @@ Unanimous (15-0)
 </details>
 
 ### 4.1. Mobility Master Plan Mobility Networks Maps
+
+<div id="motion-4-1-7" class="motion-anchor"></div>
 
 > That part c) be amended with a new part i) and reads as follows: c)    the Cycling Network maps BE APPROVED, except: i) the following Proposed Network Additions BE REMOVED from the Network Cycling maps: C. Vancouver Street from Trafalgar Street to Wavell Street;
 
@@ -1704,6 +1722,8 @@ Unanimous (15-0)
 
 ### 4.1. Mobility Master Plan Mobility Networks Maps
 
+<div id="motion-4-1-8" class="motion-anchor"></div>
+
 > That part c) be amended with a new part ii) and reads as follows: c)    the Cycling Network maps BE APPROVED, except:               ii)        the following Proposed Network Additions: Huron Street, Taylor Street, McNay Street and Gammage Street to BE REMOVED from the Cycling Network maps;
 
 **✅ Motion Passed (9 to 6) 🔥**
@@ -1718,6 +1738,8 @@ Unanimous (15-0)
 </details>
 
 ### 4.1. Mobility Master Plan Mobility Networks Maps
+
+<div id="motion-4-1-9" class="motion-anchor"></div>
 
 > That pursuant to section 33.8 of the Council Procedure By-law, the Strategic Priorities and Policy Committee BE PERMITTED to proceed beyond 6:00 PM.
 
@@ -1734,6 +1756,8 @@ Unanimous (15-0)
 
 ### 4.1. Mobility Master Plan Mobility Networks Maps
 
+<div id="motion-4-1-10" class="motion-anchor"></div>
+
 > That part a) be amended with a new part i) and reads as follows: a)   the Roads Projects maps BE APPROVED, with the following amendment to the Roads Projects Timeline;  i) expansion of Bradley Ave from Wellington Road to Highbury Avenue BE INCLUDED in the next improvement cycle.
 
 **✅ Motion Passed (14 to 1)**
@@ -1748,6 +1772,8 @@ Unanimous (15-0)
 </details>
 
 ### 4.1. Mobility Master Plan Mobility Networks Maps
+
+<div id="motion-4-1-11" class="motion-anchor"></div>
 
 > That part c) be amended with a new part iii) and reads as follows: c)   the Cycling Network maps BE APPROVED, except: iii) the Windermere Road to Gainsborough Road Active Transportation Connection BE REMOVED from the Cycling Network maps;
 
@@ -1764,6 +1790,8 @@ Unanimous (15-0)
 
 ### 4.1. Mobility Master Plan Mobility Networks Maps
 
+<div id="motion-4-1-12" class="motion-anchor"></div>
+
 > That the motion be amended to add a new part g) to read as follows: g)    the communication from D. R. Schmidt, Development Manager, Corlon Properties Inc./Sunningdale Golf & Country Club Ltd. BE REFERRED to a future meeting of Planning and Environment Committee;
 
 **✅ Motion Passed (14 to 1)**
@@ -1778,6 +1806,8 @@ Unanimous (15-0)
 </details>
 
 ### 4.1. Mobility Master Plan Mobility Networks Maps
+
+<div id="motion-4-1-13" class="motion-anchor"></div>
 
 > Motion to approve part a), as amended.
 
@@ -1794,6 +1824,8 @@ Unanimous (15-0)
 
 ### 4.1. Mobility Master Plan Mobility Networks Maps
 
+<div id="motion-4-1-14" class="motion-anchor"></div>
+
 > Motion to approved part b).
 
 **✅ Motion Passed (14 to 1)**
@@ -1808,6 +1840,8 @@ Unanimous (15-0)
 </details>
 
 ### 4.1. Mobility Master Plan Mobility Networks Maps
+
+<div id="motion-4-1-15" class="motion-anchor"></div>
 
 > Motion to approve part c), as amended.
 
@@ -1824,6 +1858,8 @@ Unanimous (15-0)
 
 ### 4.1. Mobility Master Plan Mobility Networks Maps
 
+<div id="motion-4-1-16" class="motion-anchor"></div>
+
 > Motion to approve part d)
 
 **✅ Motion Passed (15 to 0)**
@@ -1831,6 +1867,8 @@ Unanimous (15-0)
 Unanimous (15-0)
 
 ### 4.1. Mobility Master Plan Mobility Networks Maps
+
+<div id="motion-4-1-17" class="motion-anchor"></div>
 
 > Motion to approve the balance of motion, as amended.
 
@@ -1840,6 +1878,8 @@ Unanimous (15-0)
 
 ### 4.2. Consideration of Appointment to the Accessibility Community Advisory Committee (Requires up to 11 Members)
 
+<div id="motion-4-2-0" class="motion-anchor"></div>
+
 > That the following applicants BE APPOINTED to the Accessibility Community Advisory Committee for the term ending March 31, 2027: Carrie Briley  Mason Bruner Moore  Jordan Bragg  Megan Papadakos  Alicia McGaw  Terry Smith  Adam Lumley  Grace Sweetman  Zoe Beecham  Elysa Spetgang  Natalie Judges
 
 **✅ Motion Passed (14 to 0)**
@@ -1848,16 +1888,7 @@ Unanimous (14-0)
 
 ### 4.2. Consideration of Appointment to the Accessibility Community Advisory Committee (Requires up to 11 Members)
 
-> Consideration of appointment to the Accessibility Community Advisory Committee.
-
-**❌ Majority Winner: No majority 🔥**
-
-<details>
-<summary>View roll call</summary>
-
-</details>
-
-### 4.2. Consideration of Appointment to the Accessibility Community Advisory Committee (Requires up to 11 Members)
+<div id="motion-4-2-1" class="motion-anchor"></div>
 
 > Consideration of appointment to the Accessibility Community Advisory Committee.
 
@@ -1870,18 +1901,7 @@ Unanimous (14-0)
 
 ### 4.2. Consideration of Appointment to the Accessibility Community Advisory Committee (Requires up to 11 Members)
 
-> Consideration of appointment to the Accessibility Community Advisory Committee.
-
-**❌ Majority Winner: No majority 🔥**
-
-<details>
-<summary>View roll call</summary>
-
-**Absent (1):** [Sam Trosow](/councillors/current/s-trosow)
-
-</details>
-
-### 4.2. Consideration of Appointment to the Accessibility Community Advisory Committee (Requires up to 11 Members)
+<div id="motion-4-2-2" class="motion-anchor"></div>
 
 > Consideration of appointment to the Accessibility Community Advisory Committee.
 
@@ -1890,11 +1910,11 @@ Unanimous (14-0)
 <details>
 <summary>View roll call</summary>
 
-**Absent (1):** [Sam Trosow](/councillors/current/s-trosow)
-
 </details>
 
 ### 4.2. Consideration of Appointment to the Accessibility Community Advisory Committee (Requires up to 11 Members)
+
+<div id="motion-4-2-3" class="motion-anchor"></div>
 
 > Consideration of appointment to the Accessibility Community Advisory Committee.
 
@@ -1909,18 +1929,7 @@ Unanimous (14-0)
 
 ### 4.2. Consideration of Appointment to the Accessibility Community Advisory Committee (Requires up to 11 Members)
 
-> Consideration of appointment to the Accessibility Community Advisory Committee.
-
-**❌ Majority Winner: No majority 🔥**
-
-<details>
-<summary>View roll call</summary>
-
-**Absent (1):** [Sam Trosow](/councillors/current/s-trosow)
-
-</details>
-
-### 4.2. Consideration of Appointment to the Accessibility Community Advisory Committee (Requires up to 11 Members)
+<div id="motion-4-2-4" class="motion-anchor"></div>
 
 > Consideration of appointment to the Accessibility Community Advisory Committee.
 
@@ -1934,6 +1943,53 @@ Unanimous (14-0)
 </details>
 
 ### 4.2. Consideration of Appointment to the Accessibility Community Advisory Committee (Requires up to 11 Members)
+
+<div id="motion-4-2-5" class="motion-anchor"></div>
+
+> Consideration of appointment to the Accessibility Community Advisory Committee.
+
+**❌ Majority Winner: No majority 🔥**
+
+<details>
+<summary>View roll call</summary>
+
+**Absent (1):** [Sam Trosow](/councillors/current/s-trosow)
+
+</details>
+
+### 4.2. Consideration of Appointment to the Accessibility Community Advisory Committee (Requires up to 11 Members)
+
+<div id="motion-4-2-6" class="motion-anchor"></div>
+
+> Consideration of appointment to the Accessibility Community Advisory Committee.
+
+**❌ Majority Winner: No majority 🔥**
+
+<details>
+<summary>View roll call</summary>
+
+**Absent (1):** [Sam Trosow](/councillors/current/s-trosow)
+
+</details>
+
+### 4.2. Consideration of Appointment to the Accessibility Community Advisory Committee (Requires up to 11 Members)
+
+<div id="motion-4-2-7" class="motion-anchor"></div>
+
+> Consideration of appointment to the Accessibility Community Advisory Committee.
+
+**❌ Majority Winner: No majority 🔥**
+
+<details>
+<summary>View roll call</summary>
+
+**Absent (1):** [Sam Trosow](/councillors/current/s-trosow)
+
+</details>
+
+### 4.2. Consideration of Appointment to the Accessibility Community Advisory Committee (Requires up to 11 Members)
+
+<div id="motion-4-2-8" class="motion-anchor"></div>
 
 > Consideration of appointment to the Accessibility Community Advisory Committee.
 
@@ -1948,6 +2004,8 @@ Unanimous (14-0)
 
 ### 4.3. Consideration of Appointment to the Community Advisory Committee on Planning (Requires up to 11 Members)
 
+<div id="motion-4-3-0" class="motion-anchor"></div>
+
 > That consideration of appointment to the Community Advisory Committee on Planning and the Environmental Stewardship and Action Community Advisory Committee BE REFERRED to the April 1, 2025 meeting of Council.
 
 **✅ Motion Passed (15 to 0)**
@@ -1956,6 +2014,8 @@ Unanimous (15-0)
 
 ### 4.4. Consideration of Appointment to the Environmental Stewardship and Action Community Advisory Committee (Requires up to 11 Members)
 
+<div id="motion-4-4-0" class="motion-anchor"></div>
+
 > That consideration of appointment to the Community Advisory Committee on Planning and the Environmental Stewardship and Action Community Advisory Committee BE REFERRED to the April 1, 2025 meeting of Council.
 
 **✅ Motion Passed (15 to 0)**
@@ -1964,6 +2024,8 @@ Unanimous (15-0)
 
 ### 4.5. Consideration of Appointment to the Covent Garden Market Board of Directors (Requires 1 Member)
 
+<div id="motion-4-5-0" class="motion-anchor"></div>
+
 > That William Westgate BE APPOINTED to the Covent Garden Market Board of Directors for the term ending November 14, 2026.
 
 **✅ Motion Passed (15 to 0)**
@@ -1971,6 +2033,8 @@ Unanimous (15-0)
 Unanimous (15-0)
 
 ### 4.5. Consideration of Appointment to the Covent Garden Market Board of Directors (Requires 1 Member)
+
+<div id="motion-4-5-1" class="motion-anchor"></div>
 
 > Consideration of Appointment to the Covent Garden Market Board of Directors.
 
@@ -1983,6 +2047,8 @@ Unanimous (15-0)
 
 ### 4.6. London Transit Commission Assessment Growth Business Case
 
+<div id="motion-4-6-1" class="motion-anchor"></div>
+
 > Notwithstanding the Council Procedure By-law, the delegations from S. Marentette and J. Madden BE APPROVED to be heard at this time.
 
 **✅ Motion Passed (15 to 0)**
@@ -1990,6 +2056,8 @@ Unanimous (15-0)
 Unanimous (15-0)
 
 ### 4.6. London Transit Commission Assessment Growth Business Case
+
+<div id="motion-4-6-2" class="motion-anchor"></div>
 
 > That the motion regarding the London Transit Commission BE REFERRED to the next meeting of the Strategic Priorities and Policy Committee.
 
@@ -2006,6 +2074,8 @@ Unanimous (15-0)
 
 ### 4.6. London Transit Commission Assessment Growth Business Case
 
+<div id="motion-4-6-4" class="motion-anchor"></div>
+
 > Motion to approve part b): b)   the current London Transit Commission BE DISSOLVED, effective April 1, 2025;
 
 **✅ Motion Passed (9 to 6) 🔥**
@@ -2021,6 +2091,8 @@ Unanimous (15-0)
 
 ### 4.6. London Transit Commission Assessment Growth Business Case
 
+<div id="motion-4-6-5" class="motion-anchor"></div>
+
 > Motion to amend part c) to read as follows: c)   the Civic Administration BE DIRECTED to bring forward to the Municipal Council meeting on April 1, 2025, a by-law with the necessary amendments to By-law No. A.-6377-206, as amended, to provide that the London Transit Commission shall consist of fi...
 
 **✅ Motion Passed (15 to 0)**
@@ -2028,6 +2100,8 @@ Unanimous (15-0)
 Unanimous (15-0)
 
 ### 4.6. London Transit Commission Assessment Growth Business Case
+
+<div id="motion-4-6-6" class="motion-anchor"></div>
 
 > Motion that part d) of the motion referring to Council appointments to the London Transit Commission BE REFERRED to the April 1, 2025 Council meeting.
 
@@ -2044,6 +2118,8 @@ Unanimous (15-0)
 
 ### 4.6. London Transit Commission Assessment Growth Business Case
 
+<div id="motion-4-6-7" class="motion-anchor"></div>
+
 > Motion to approve parts e) and f) to read as follows: e)    the Civic Administration BE DIRECTED bring back a report to Council at the earliest opportunity with recommendations for further interim supports while Council awaits the completion of the governance review; f)    the resignations from D...
 
 **✅ Motion Passed (15 to 0)**
@@ -2051,6 +2127,8 @@ Unanimous (15-0)
 Unanimous (15-0)
 
 ### 6. Confidential
+
+<div id="motion-6-0" class="motion-anchor"></div>
 
 > That the Strategic Priorities and Policy Committee convenes In Closed session to consider the following: 6.1    Solicitor-Client Privilege A matter pertaining to advice that is subject to solicitor-client privilege, with respect to the contract for Integrity Commissioner Services, including commu...
 

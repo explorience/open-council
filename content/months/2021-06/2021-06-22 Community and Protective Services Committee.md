@@ -361,6 +361,8 @@ The meeting adjourned at 5:23 PM.
 
 ### 2. Consent
 
+<div id="motion-2-0" class="motion-anchor"></div>
+
 > That Items 2.1 to 2.7 BE APPROVED.
 
 **✅ Motion Passed (6 to 0)**
@@ -369,6 +371,8 @@ Unanimous (6-0)
 
 ### 4.2. School Planning
 
+<div id="motion-4-2-0" class="motion-anchor"></div>
+
 > That the Civic Administration BE DIRECTED to provide an information report at a future meeting of the Community and Protective Services Committee with respect to the roles and responsibilities of the local school boards and how the City of London interacts with the boards related to the items lis...
 
 **✅ Motion Passed (6 to 0)**
@@ -376,6 +380,8 @@ Unanimous (6-0)
 Unanimous (6-0)
 
 ### 4.3. London's Climate Emergency Declaration - Fireworks - REQUEST FOR DELEGATION STATUS
+
+<div id="motion-4-3-1" class="motion-anchor"></div>
 
 > Motion to approve the delegation request from R. Amendola BE APPROVED to be heard at this meeting.
 

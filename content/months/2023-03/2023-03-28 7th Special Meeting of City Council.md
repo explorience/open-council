@@ -243,6 +243,8 @@ The meeting adjourned at 3:09 PM.
 
 ### 8.1. 5th Report of the Special Community and Protective Services Committee
 
+<div id="motion-8-1-0" class="motion-anchor"></div>
+
 > That items 1 to 2 (2.1) of 5th Report of the Special Community and Protective Services Committee, BE APPROVED.
 
 **✅ Motion Passed (15 to 0)**

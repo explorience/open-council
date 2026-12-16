@@ -450,6 +450,8 @@ The meeting adjourned at 5:03 PM.
 
 ### 2. Consent
 
+<div id="motion-2-0" class="motion-anchor"></div>
+
 > That Items 2.1, 2.2, 2.4, 2.5 and 2.9 BE APPROVED.
 
 **✅ Motion Passed (6 to 0)**
@@ -457,6 +459,8 @@ The meeting adjourned at 5:03 PM.
 Unanimous (6-0)
 
 ### 2.3. Agreement for London and Middlesex Local Immigration Partnership with Immigration, Refugees and Citizenship Canada
+
+<div id="motion-2-3-0" class="motion-anchor"></div>
 
 > That the staff report, dated November 23, 2021, with respect to an Agreement for London and Middlesex Local Immigration Partnership with Immigration, Refugees and Citizenship Canada BE DEFERRED to the next meeting of the Community and Protective Services Committee. (2021-S15)
 
@@ -466,6 +470,8 @@ Unanimous (5-0)
 
 ### 2.6. Housing Stability Services- Social Services Relief Fund Phase Four Allocations
 
+<div id="motion-2-6-0" class="motion-anchor"></div>
+
 > That, on the recommendation of the Deputy City Manager, Social and Health Development, the following actions be taken with respect to the staff report, dated November 23, 2021, related to Housing Stability Services and Social Services Relief Fund Phase Four Allocations: a)    for COVID-19 operati...
 
 **✅ Motion Passed (6 to 0)**
@@ -473,6 +479,8 @@ Unanimous (5-0)
 Unanimous (6-0)
 
 ### 2.7. Proposed Implementation of the "Roadmap to 3,000 Affordable Units" (Roadmap) Action Plan
+
+<div id="motion-2-7-1" class="motion-anchor"></div>
 
 > Motion to approve the delegation request by M. Wallace, London Development Institute, with respect to this matter.
 
@@ -482,6 +490,8 @@ Unanimous (6-0)
 
 ### 2.7. Proposed Implementation of the "Roadmap to 3,000 Affordable Units" (Roadmap) Action Plan
 
+<div id="motion-2-7-2" class="motion-anchor"></div>
+
 > Motion to receive the verbal delegation from M. Wallace, London Development Institute, with respect to this matter.
 
 **✅ Motion Passed (6 to 0)**
@@ -489,6 +499,8 @@ Unanimous (6-0)
 Unanimous (6-0)
 
 ### 2.8. Request for Funding from Vision SoHo Alliance for the Housing Development Project at the Old Victoria Hospital Lands
+
+<div id="motion-2-8-0" class="motion-anchor"></div>
 
 > That, on the recommendation of the Deputy City Manager, Planning and Economic Development, the following actions be taken with respect to the staff report, dated November 23, 2021, related to the Request for Funding from Vision SoHo Alliance for the Housing Development Project at the Old Victoria...
 
@@ -498,6 +510,8 @@ Unanimous (6-0)
 
 ### 2.8. Request for Funding from Vision SoHo Alliance for the Housing Development Project at the Old Victoria Hospital Lands
 
+<div id="motion-2-8-1" class="motion-anchor"></div>
+
 > Motion to approve the delegation request from S. Harris, Indwell/Vision SoHo Alliance, with respect to this matter.
 
 **✅ Motion Passed (6 to 0)**
@@ -505,6 +519,8 @@ Unanimous (6-0)
 Unanimous (6-0)
 
 ### 2.8. Request for Funding from Vision SoHo Alliance for the Housing Development Project at the Old Victoria Hospital Lands
+
+<div id="motion-2-8-2" class="motion-anchor"></div>
 
 > Motion to receive the verbal delegation from S. Harris, Indwell/Vision SoHo Alliance, with respect to this matter.
 
