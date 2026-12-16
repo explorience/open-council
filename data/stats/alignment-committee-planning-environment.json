@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-10T12:55:50.359Z",
+  "generatedAt": "2026-12-11T23:52:09.881Z",
   "matrix": {
     "j-morgan": {
       "s-lewis": 92.95774647887323,
@@ -18,8 +18,9 @@
       "s-stevenson": 96.3302752293578,
       "c-rahman": 98.7878787878788,
       "s-lehman": 98.95470383275261,
-      "a-hopkins": 96.85393258426967,
-      "s-franke": 97.8328173374613,
+      "a-hopkins": 96.99570815450643,
+      "p-van-meerbergen": 100,
+      "s-franke": 97.96511627906976,
       "e-peloza": 95.91836734693877,
       "s-hillier": 98.85321100917432
     },
@@ -59,18 +60,24 @@
     },
     "a-hopkins": {
       "j-morgan": 100,
-      "s-lewis": 96.85393258426967,
+      "s-lewis": 96.99570815450643,
       "s-lehman": 96.55172413793103,
+      "p-van-meerbergen": 100,
       "s-franke": 100,
       "s-hillier": 97.3621103117506
     },
-    "p-van-meerbergen": {},
+    "p-van-meerbergen": {
+      "s-lewis": 100,
+      "a-hopkins": 100,
+      "s-franke": 100
+    },
     "s-franke": {
       "j-morgan": 94.44444444444444,
-      "s-lewis": 97.8328173374613,
+      "s-lewis": 97.96511627906976,
       "c-rahman": 98.75776397515527,
       "s-lehman": 96.95945945945947,
       "a-hopkins": 100,
+      "p-van-meerbergen": 100,
       "s-hillier": 98.10126582278481
     },
     "e-peloza": {
@@ -123,6 +130,10 @@
       "name": "Anna Hopkins"
     },
     {
+      "slug": "p-van-meerbergen",
+      "name": "Paul Van Meerbergen"
+    },
+    {
       "slug": "s-franke",
       "name": "Skylar Franke"
     },
@@ -136,6 +147,6 @@
     }
   ],
   "type": "committee",
-  "motionCount": 2687,
+  "motionCount": 2709,
   "committeeName": "Planning and Environment Committee"
 }

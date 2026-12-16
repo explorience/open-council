@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-24T18:10:02.449Z",
+  "generatedAt": "2026-12-11T23:52:09.892Z",
   "wards": {
     "1": {
       "councillor": "Hadleigh McAlister",
       "slug": "h-mcalister",
-      "wardVotes": 1995,
-      "cityYeaRate": 0.95,
+      "wardVotes": 2021,
+      "cityYeaRate": 0.96,
       "wardYeaRate": 0.95,
       "difference": 0,
       "contestedAgreement": 97,
@@ -14,7 +14,7 @@
     "2": {
       "councillor": "Shawn Lewis",
       "slug": "s-lewis",
-      "wardVotes": 4762,
+      "wardVotes": 4810,
       "cityYeaRate": 0.97,
       "wardYeaRate": 0.96,
       "difference": -0.02,
@@ -54,7 +54,7 @@
     "6": {
       "councillor": "Sam Trosow",
       "slug": "s-trosow",
-      "wardVotes": 1972,
+      "wardVotes": 1995,
       "cityYeaRate": 0.95,
       "wardYeaRate": 0.88,
       "difference": -0.07,
@@ -64,7 +64,7 @@
     "7": {
       "councillor": "Corrine Rahman",
       "slug": "c-rahman",
-      "wardVotes": 2161,
+      "wardVotes": 2187,
       "cityYeaRate": 0.96,
       "wardYeaRate": 0.94,
       "difference": -0.02,
@@ -74,7 +74,7 @@
     "8": {
       "councillor": "Steve Lehman",
       "slug": "s-lehman",
-      "wardVotes": 4324,
+      "wardVotes": 4350,
       "cityYeaRate": 0.97,
       "wardYeaRate": 0.96,
       "difference": -0.01,
@@ -84,7 +84,7 @@
     "9": {
       "councillor": "Anna Hopkins",
       "slug": "a-hopkins",
-      "wardVotes": 6893,
+      "wardVotes": 6934,
       "cityYeaRate": 0.98,
       "wardYeaRate": 0.95,
       "difference": -0.03,
@@ -94,8 +94,8 @@
     "10": {
       "councillor": "Paul Van Meerbergen",
       "slug": "p-van-meerbergen",
-      "wardVotes": 5077,
-      "cityYeaRate": 0.97,
+      "wardVotes": 5118,
+      "cityYeaRate": 0.98,
       "wardYeaRate": 0.92,
       "difference": -0.05,
       "contestedAgreement": 93,
@@ -104,17 +104,17 @@
     "11": {
       "councillor": "Skylar Franke",
       "slug": "s-franke",
-      "wardVotes": 2129,
+      "wardVotes": 2170,
       "cityYeaRate": 0.96,
       "wardYeaRate": 0.94,
       "difference": -0.02,
-      "contestedAgreement": 94,
+      "contestedAgreement": 95,
       "motionsWithWardFocus": 0
     },
     "12": {
       "councillor": "Elizabeth Peloza",
       "slug": "e-peloza",
-      "wardVotes": 3985,
+      "wardVotes": 4002,
       "cityYeaRate": 0.97,
       "wardYeaRate": 0.94,
       "difference": -0.03,
@@ -124,9 +124,9 @@
     "13": {
       "councillor": "David Ferreira",
       "slug": "d-ferreira",
-      "wardVotes": 2023,
-      "cityYeaRate": 0.95,
-      "wardYeaRate": 0.92,
+      "wardVotes": 2049,
+      "cityYeaRate": 0.96,
+      "wardYeaRate": 0.93,
       "difference": -0.03,
       "contestedAgreement": 93,
       "motionsWithWardFocus": 0

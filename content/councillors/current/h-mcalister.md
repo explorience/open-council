@@ -2,21 +2,21 @@
 title: "Hadleigh McAlister"
 type: councillor
 slug: "h-mcalister"
-meetingCount: 243
+meetingCount: 246
 yearsActive: "2022 - 2026"
 isCurrent: true
-totalVotes: 4202
-votesYea: 3356
-votesNay: 291
+totalVotes: 4246
+votesYea: 3397
+votesNay: 293
 votesAbsent: 305
 votesRecused: 7
 votesAbstained: 0
-votesOther: 243
-attendanceRate: 94.8
-participationRate: 86.8
-yeaRate: 92.0
-contestedDissentRate: 13.7
-contestedVotes: 1527
+votesOther: 244
+attendanceRate: 94.9
+participationRate: 86.9
+yeaRate: 92.1
+contestedDissentRate: 13.8
+contestedVotes: 1540
 prefillQuestions:
   - "What were the key decisions?"
   - "What topics were discussed most?"
@@ -33,13 +33,13 @@ prefillQuestions:
 
 | Statistic | Count |
 |-----------|-------|
-| Total Votes | 4,202 |
-| Voted Yea | 3,356 (79.9%) |
-| Voted Nay | 291 (6.9%) |
-| Absent | 305 (7.3%) |
+| Total Votes | 4,246 |
+| Voted Yea | 3,397 (80.0%) |
+| Voted Nay | 293 (6.9%) |
+| Absent | 305 (7.2%) |
 | Recused (conflict of interest) | 7 (0.2%) |
 | Abstained | 0 (0.0%) |
-| Other/Unrecorded | 243 (5.8%) |
+| Other/Unrecorded | 244 (5.7%) |
 
 *Recused = declared a pecuniary interest and stepped out of the vote, an ethical/legal requirement - not the same as being absent.*
 
@@ -50,17 +50,17 @@ prefillQuestions:
 
 | Statistic | Count |
 |-----------|-------|
-| Substantive Votes | 3,137 |
-| Voted Yea | 2,363 (89.0%) |
-| Voted Nay | 291 (11.0%) |
+| Substantive Votes | 3,167 |
+| Voted Yea | 2,390 (89.1%) |
+| Voted Nay | 293 (10.9%) |
 
 
 ### Dissent on Contested Votes
 
 *Only counts non-unanimous votes where the councillor participated*
 
-- **Dissent Rate**: 13.7%
-- **Contested Votes**: 1,527
+- **Dissent Rate**: 13.8%
+- **Contested Votes**: 1,540
 
 *Dissent = voting against the final outcome (e.g., voting "nay" on a motion that passed)*
 
@@ -71,16 +71,16 @@ prefillQuestions:
 
 | Statistic | Count |
 |-----------|-------|
-| Budget Votes | 468 |
-| Voted Yea | 368 (85.4%) |
+| Budget Votes | 469 |
+| Voted Yea | 369 (85.4%) |
 | Voted Nay | 63 (14.6%) |
 | Absent | 37 |
 
 
 ## Attendance
 
-- **Attendance Rate**: 94.8%
-- **Meetings Attended**: 238 of 251
+- **Attendance Rate**: 94.9%
+- **Meetings Attended**: 241 of 254
 - **Meetings Missed**: 13
 - **Trend**: Stable -
 
@@ -88,7 +88,7 @@ prefillQuestions:
   - 2023: 90.9% (70/77 meetings)
   - 2024: 93.4% (71/76 meetings)
   - 2025: 98.2% (54/55 meetings)
-  - 2026: 100.0% (34/34 meetings)
+  - 2026: 100.0% (37/37 meetings)
 
 
 ## Voting Alignment
@@ -96,12 +96,12 @@ prefillQuestions:
 **Most aligned with:**
 - Skylar Franke (95.1%)
 - Josh Morgan (94.9%)
-- Steve Lehman (93.7%)
+- Steve Lehman (93.8%)
 
 **Least aligned with:**
 - Susan Stevenson (84.4%)
-- Paul Van Meerbergen (88.5%)
-- Sam Trosow (89.3%)
+- Paul Van Meerbergen (88.6%)
+- Sam Trosow (89.2%)
 
 [View full voting alignment →](/councillors/alignment)
 
@@ -110,9 +110,9 @@ prefillQuestions:
 
 | Committee | Votes | Yea | Nay | Participation |
 |-----------|------:|----:|----:|--------------:|
-| Council | 2,229 | 1,877 | 149 | 90.9% |
-| Strategic Priorities and Policy Committee | 1,147 | 817 | 71 | 77.4% |
-| Community and Protective Services Committee | 266 | 228 | 14 | 91.0% |
+| Council | 2,246 | 1,893 | 149 | 90.9% |
+| Strategic Priorities and Policy Committee | 1,158 | 828 | 71 | 77.6% |
+| Community and Protective Services Committee | 282 | 242 | 16 | 91.5% |
 | Budget Committee | 189 | 135 | 39 | 92.1% |
 | Corporate Services Committee | 173 | 130 | 1 | 75.7% |
 | Civic Works Committee | 102 | 81 | 9 | 88.2% |
@@ -122,6 +122,30 @@ prefillQuestions:
 ## Notable Dissenting Votes
 
 *Recent split votes where Hadleigh McAlister voted against the final outcome:*
+
+### 2026-11-30: Health and Homelessness Partnership - 2026 Research and Evaluation Update
+
+[1st Meeting of the Community and Protective Services Committee](https://pub-london.escribemeetings.com//Meeting.aspx?Id=b9357acd-aefc-4720-b78a-c7fea9276716&Agenda=PostMinutes&lang=English)
+
+> That, pursuant to section 32.5 of the Council Procedure By-law, “shall the ruling of the Chair BE SUSTAINED?”
+
+Voted **Yea** - Motion Failed (2 to 3)
+
+### 2026-11-30: Health and Homelessness Partnership - 2026 Research and Evaluation Update
+
+[1st Meeting of the Community and Protective Services Committee](https://pub-london.escribemeetings.com//Meeting.aspx?Id=b9357acd-aefc-4720-b78a-c7fea9276716&Agenda=PostMinutes&lang=English)
+
+> That the amendment to the motion, as amended, BE APPROVED.
+
+Voted **Nay** - Motion Passed (3 to 2)
+
+### 2026-11-30: Health and Homelessness Partnership - 2026 Research and Evaluation Update
+
+[1st Meeting of the Community and Protective Services Committee](https://pub-london.escribemeetings.com//Meeting.aspx?Id=b9357acd-aefc-4720-b78a-c7fea9276716&Agenda=PostMinutes&lang=English)
+
+> That the remainder of the motion, as amended, BE APPROVED
+
+Voted **Nay** - Motion Passed (3 to 2)
 
 ### 2026-08-25: (2.2) Proposed Winter Response for 2026-2027 (Relates to Bill No. 301)
 
@@ -179,43 +203,22 @@ Voted **Yea** - Motion Failed (2 to 4)
 
 Voted **Nay** - Motion Passed (11 to 3)
 
-### 2026-03-03: (2.4) Residential Rental Unit Licensing (RRUL) License Display
-
-[4th Council Meeting](https://pub-london.escribemeetings.com//Meeting.aspx?Id=bd4f0af4-bc8d-4fbf-9317-15a7b5b490b7&Agenda=PostMinutes&lang=English)
-
-> That, on the recommendation of the Deputy City Manager, Housing and Community Growth, the findings of Civic Administration regarding the advisability of amending the Residential Rental Unit Licensing ...
-
-Voted **Nay** - Motion Passed (7 to 6)
-
-### 2026-03-03: (4.4) Summary Update from Internal Audit
-
-[4th Council Meeting](https://pub-london.escribemeetings.com//Meeting.aspx?Id=bd4f0af4-bc8d-4fbf-9317-15a7b5b490b7&Agenda=PostMinutes&lang=English)
-
-> That the motion BE AMENDED to add a new part to read as follows: MNP BE DIRECTED to change the submission date for the Privacy Audit from December 9, 2026 to October 7, 2026 and the submission date fo...
-
-Voted **Nay** - Motion Passed (8 to 3)
-
-### 2026-02-23: Restricted Acts of Council after Nomination Day and Voting Day
-
-[4th Meeting of the Infrastructure and Corporate Services Committee](https://pub-london.escribemeetings.com/Meeting.aspx?Id=e7317b73-f2ee-4a30-a66e-a583fad79467&Agenda=PostMinutes&lang=English)
-
-> That the staff report dated February 23, 2026 to delegate certain authority, should Municipal Council’s actions be restricted after Nomination Day and/or Voting Day in 2026 BE REFERRED to the Civic Ad...
-
-Voted **Nay** - Motion Passed (3 to 2)
-
 
 ## Committees Served
 
 - [Strategic Priorities and Policy Committee](/committees/strategic-priorities)
+- [Community and Protective Services Committee](/committees/community-protective-services)
 - [City Council](/committees/city-council)
 - [Infrastructure and Corporate Services Committee](/committees/infrastructure-corporate-services)
-- [Community and Protective Services Committee](/committees/community-protective-services)
 - [Budget Committee](/committees/budget)
 - [Corporate Services Committee](/committees/corporate-services)
 - [Civic Works Committee](/committees/civic-works)
 
-## Recent Meetings (243 total)
+## Recent Meetings (246 total)
 
+- [2nd Meeting of the Strategic Priorities and Policy Committee](</months/2026-12/2026-12-08 2nd Meeting of the Strategic Priorities and Policy Committee>) - Tue Dec 8 2026
+- [1st Meeting of the Community and Protective Services Committee](</months/2026-11/2026-11-30 1st Meeting of the Community and Protective Services Committee>) - Mon Nov 30 2026
+- [2nd Meeting of Council](</months/2026-11/2026-11-24 2nd Meeting of Council>) - Tue Nov 24 2026
 - [1st Meeting of the Strategic Priorities and Policy Committee](</months/2026-11/2026-11-18 1st Meeting of the Strategic Priorities and Policy Committee>) - Wed Nov 18 2026
 - [1st Meeting of Council - Inaugural](</months/2026-11/2026-11-17 1st Meeting of Council - Inaugural>) - Tue Nov 17 2026
 - [15th Meeting of Council](</months/2026-10/2026-10-14 15th Meeting of Council>) - Wed Oct 14 2026
@@ -223,6 +226,3 @@ Voted **Nay** - Motion Passed (3 to 2)
 - [15th Meeting of the Infrastructure and Corporate Services Committee](</months/2026-10/2026-10-05 15th Meeting of the Infrastructure and Corporate Services Committee>) - Mon Oct 5 2026
 - [14th Meeting of Council](</months/2026-09/2026-09-22 14th Meeting of Council>) - Tue Sep 22 2026
 - [14th Meeting of the Infrastructure and Corporate Services Committee](</months/2026-09/2026-09-14 14th Meeting of the Infrastructure and Corporate Services Committee>) - Mon Sep 14 2026
-- [13th Meeting of Council](</months/2026-08/2026-08-25 13th Meeting of Council>) - Tue Aug 25 2026
-- [13th Meeting of the Infrastructure and Corporate Services Committee](</months/2026-08/2026-08-12 13th Meeting of the Infrastructure and Corporate Services Committee>) - Wed Aug 12 2026
-- [12th Meeting of the Community and Protective Services Committee](</months/2026-08/2026-08-10 12th Meeting of the Community and Protective Services Committee>) - Mon Aug 10 2026

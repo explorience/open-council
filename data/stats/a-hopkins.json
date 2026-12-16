@@ -2,11 +2,11 @@
   "councillor": "Anna Hopkins",
   "slug": "a-hopkins",
   "attendance": {
-    "totalMeetings": 751,
-    "present": 727,
+    "totalMeetings": 754,
+    "present": 730,
     "absent": 24,
     "remote": 1,
-    "attendanceRate": 96.80426098535287,
+    "attendanceRate": 96.81697612732096,
     "trend": [
       {
         "period": "2014",
@@ -82,64 +82,64 @@
       },
       {
         "period": "2026",
-        "attendanceRate": 96.96969696969697,
-        "meetingsAttended": 32,
-        "meetingsTotal": 33
+        "attendanceRate": 97.22222222222221,
+        "meetingsAttended": 35,
+        "meetingsTotal": 36
       }
     ],
     "trendDirection": "stable"
   },
   "voting": {
-    "totalVotes": 13359,
-    "yeas": 11717,
-    "nays": 980,
+    "totalVotes": 13445,
+    "yeas": 11797,
+    "nays": 985,
     "absent": 180,
-    "participationRate": 95.0445392619208,
-    "yeaRate": 92.28164133259826,
-    "contestedDissentRate": 26.408045977011497,
-    "contestedVotes": 3480,
-    "substantiveVotes": 8989,
-    "substantiveYeas": 7447,
-    "substantiveNays": 980,
-    "substantiveParticipationRate": 93.74791411725442,
-    "substantiveYeaRate": 88.37071318381393
+    "participationRate": 95.06879880996652,
+    "yeaRate": 92.29385072758566,
+    "contestedDissentRate": 26.40160183066362,
+    "contestedVotes": 3496,
+    "substantiveVotes": 9024,
+    "substantiveYeas": 7476,
+    "substantiveNays": 985,
+    "substantiveParticipationRate": 93.76108156028369,
+    "substantiveYeaRate": 88.35835007682307
   },
   "budgetVoting": {
-    "totalBudgetVotes": 1249,
-    "budgetYeas": 1075,
+    "totalBudgetVotes": 1250,
+    "budgetYeas": 1076,
     "budgetNays": 170,
     "budgetAbsent": 4
   },
   "topAlignments": [
     {
       "councillor": "Skylar Franke",
-      "sharedVotes": 1839,
-      "agreedVotes": 1745,
-      "alignmentRate": 94.88852637302882
+      "sharedVotes": 1880,
+      "agreedVotes": 1786,
+      "alignmentRate": 95
     },
     {
       "councillor": "David Ferreira",
-      "sharedVotes": 1701,
-      "agreedVotes": 1606,
-      "alignmentRate": 94.41504997060552
+      "sharedVotes": 1720,
+      "agreedVotes": 1625,
+      "alignmentRate": 94.47674418604652
     },
     {
       "councillor": "Josh Morgan",
-      "sharedVotes": 5337,
-      "agreedVotes": 5002,
-      "alignmentRate": 93.72306539254262
+      "sharedVotes": 5356,
+      "agreedVotes": 5021,
+      "alignmentRate": 93.74533233756534
     },
     {
       "councillor": "Hadleigh McAlister",
-      "sharedVotes": 1578,
-      "agreedVotes": 1474,
-      "alignmentRate": 93.40937896070976
+      "sharedVotes": 1597,
+      "agreedVotes": 1493,
+      "alignmentRate": 93.48778960551033
     },
     {
       "councillor": "Elizabeth Peloza",
-      "sharedVotes": 3153,
-      "agreedVotes": 2940,
-      "alignmentRate": 93.24452901998097
+      "sharedVotes": 3163,
+      "agreedVotes": 2948,
+      "alignmentRate": 93.20265570660766
     }
   ],
   "bottomAlignments": [
@@ -151,9 +151,9 @@
     },
     {
       "councillor": "Paul Van Meerbergen",
-      "sharedVotes": 3101,
-      "agreedVotes": 2670,
-      "alignmentRate": 86.10125765881975
+      "sharedVotes": 3142,
+      "agreedVotes": 2710,
+      "alignmentRate": 86.25079567154678
     },
     {
       "councillor": "Peter Cuddy",
@@ -175,6 +175,42 @@
     }
   ],
   "notableDissents": [
+    {
+      "date": "2026-12-01",
+      "meetingTitle": "The 1st Meeting of the Planning and Environment Committee",
+      "itemTitle": "Designation of the Property at 33 Bromleigh Avenue",
+      "motionText": "That, notwithstanding the recommendation of the Director, Planning and Development, the Designation under Part IV of the Ontario Heritage Act for the Heritage Listed Property at 33 Bromleigh Avenue re...",
+      "vote": "nay",
+      "result": "Motion Passed (3 to 2)",
+      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=2a144f09-6219-415d-bc7b-b8a03040ed62&Agenda=PostMinutes&lang=English"
+    },
+    {
+      "date": "2026-12-01",
+      "meetingTitle": "The 1st Meeting of the Planning and Environment Committee",
+      "itemTitle": "Designation of the Property at 534 Huron Street",
+      "motionText": "That, notwithstanding the recommendation of the Director, Planning and Development, the Designation under Part IV of the Ontario Heritage Act for the Heritage Listed Property at 534 Huron Street relat...",
+      "vote": "nay",
+      "result": "Motion Passed (4 to 1)",
+      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=2a144f09-6219-415d-bc7b-b8a03040ed62&Agenda=PostMinutes&lang=English"
+    },
+    {
+      "date": "2026-12-01",
+      "meetingTitle": "The 1st Meeting of the Planning and Environment Committee",
+      "itemTitle": "Designation of the Property at 11 Wellington Crescent",
+      "motionText": "That, notwithstanding the recommendation of the Director, Planning and Development, the Designation under Part IV of the Ontario Heritage Act for the Heritage Listed Property at 11 Wellington Crescent...",
+      "vote": "nay",
+      "result": "Motion Passed (3 to 2)",
+      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=2a144f09-6219-415d-bc7b-b8a03040ed62&Agenda=PostMinutes&lang=English"
+    },
+    {
+      "date": "2026-12-01",
+      "meetingTitle": "The 1st Meeting of the Planning and Environment Committee",
+      "itemTitle": "Demolition Request - 183 King Street",
+      "motionText": "That the demolition request pursuant to Section 42, Ontario Heritage Act, for the property at 183 King Street BE REFERRED and brought forward concurrently with the applicant bringing forward a develop...",
+      "vote": "nay",
+      "result": "Motion Passed (4 to 1)",
+      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=2a144f09-6219-415d-bc7b-b8a03040ed62&Agenda=PostMinutes&lang=English"
+    },
     {
       "date": "2026-10-14",
       "meetingTitle": "15th Meeting of Council",
@@ -228,65 +264,29 @@
       "vote": "yea",
       "result": "Motion Failed (2 to 13)",
       "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=bad379f2-e4e6-4fd2-940d-197c45f74d87&Agenda=PostMinutes&lang=English"
-    },
-    {
-      "date": "2026-10-14",
-      "meetingTitle": "15th Meeting of Council",
-      "itemTitle": "(3.2) 3680 and 3700 Colonel Talbot Road (Sunset Creek) - OZ-26096",
-      "motionText": "That the application dated September 29, 2026, from York Developments related to the property at 3680 and 3700 Colonel Talbot Road, 3645 Bostwick Road and 6985, 6595 and 6555 Royal Magnolia Avenue BE ...",
-      "vote": "nay",
-      "result": "Motion Passed (12 to 2)",
-      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=bad379f2-e4e6-4fd2-940d-197c45f74d87&Agenda=PostMinutes&lang=English"
-    },
-    {
-      "date": "2026-10-14",
-      "meetingTitle": "15th Meeting of Council",
-      "itemTitle": "(3.4) 954 Gainsborough Road - Z-26089",
-      "motionText": "That the application dated September 29, 2026, from Royal Premier Homes, care of Zelinka Priamo Ltd. related to the property located at 954 Gainsborough Road BE REFERRED to December 1, 2026, meeting o...",
-      "vote": "nay",
-      "result": "Motion Passed (8 to 6)",
-      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=bad379f2-e4e6-4fd2-940d-197c45f74d87&Agenda=PostMinutes&lang=English"
-    },
-    {
-      "date": "2026-10-14",
-      "meetingTitle": "15th Meeting of Council",
-      "itemTitle": "By-laws",
-      "motionText": "That Second Reading of Bill No. 352, BE APPROVED.",
-      "vote": "nay",
-      "result": "Motion Passed (9 to 4)",
-      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=bad379f2-e4e6-4fd2-940d-197c45f74d87&Agenda=PostMinutes&lang=English"
-    },
-    {
-      "date": "2026-10-14",
-      "meetingTitle": "15th Meeting of Council",
-      "itemTitle": "By-laws",
-      "motionText": "That Third Reading and Enactment of Bill No. 352, BE APPROVED.",
-      "vote": "nay",
-      "result": "Motion Passed (9 to 4)",
-      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=bad379f2-e4e6-4fd2-940d-197c45f74d87&Agenda=PostMinutes&lang=English"
     }
   ],
   "committeeActivity": [
     {
       "committee": "Council",
-      "totalVotes": 6780,
-      "yeas": 6055,
+      "totalVotes": 6797,
+      "yeas": 6071,
       "nays": 628,
-      "participationRate": 98.5693215339233
+      "participationRate": 98.55818743563337
     },
     {
       "committee": "Strategic Priorities and Policy Committee",
-      "totalVotes": 2968,
-      "yeas": 2254,
+      "totalVotes": 2979,
+      "yeas": 2265,
       "nays": 219,
-      "participationRate": 83.32210242587601
+      "participationRate": 83.38368580060424
     },
     {
       "committee": "Planning and Environment Committee",
-      "totalVotes": 2629,
-      "yeas": 2518,
-      "nays": 62,
-      "participationRate": 98.13617344998097
+      "totalVotes": 2687,
+      "yeas": 2571,
+      "nays": 67,
+      "participationRate": 98.17640491254187
     },
     {
       "committee": "Civic Works Committee",

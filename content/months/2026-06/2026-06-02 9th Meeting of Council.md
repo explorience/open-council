@@ -80,7 +80,7 @@ That Council convenes In Closed Session, from 1:17 PM to 1:46 PM.
 
 ## 5.1&nbsp;&nbsp;&nbsp;8th Meeting held on May 12, 2026
 
-[2026-05-12 Council Minutes](</2026-05/2026-05-12 8th Meeting of Council>)
+[2026-05-12 Council Minutes](</2026-05/2026-05-12 - Council>)
 
 > Motion made by P. Van Meerbergen
 
@@ -315,7 +315,7 @@ None.
 
 ### 6.8.1&nbsp;&nbsp;&nbsp;8th Report of the Planning and Environment Committee
 
-[2026-05-26 PEC Report](</2026-05/2026-05-26 - Planning and Environment Committee>)
+[2026-05-26 PEC Report](</2026-05/2026-05-26 The 8th Meeting of the Planning and Environment Committee>)
 
 > Motion made by S. Lehman
 
@@ -353,7 +353,7 @@ That it BE NOTED that no pecuniary interests were disclosed.
 
 ****
 
-#### 6.8.1.2&nbsp;&nbsp;&nbsp;(2.1) 5th Report of the Community Advisory Committee on Planning
+#### 6.8.1.2&nbsp;&nbsp;&nbsp;[(2.1)](</2026-05/2026-05-26 The 8th Meeting of the Planning and Environment Committee#21added-5th-report-of-the-community-advisory-committee-on-planning>) 5th Report of the Community Advisory Committee on Planning
 
 > Motion made by S. Lehman
 
@@ -363,7 +363,7 @@ That the 5th Report of the Community Advisory Committee on Planning, from its me
 
 ****
 
-#### 6.8.1.3&nbsp;&nbsp;&nbsp;(3.1) 198-200 Maitland Street - OZ-26026 (Relates to Bill No.'s 222 and 234)
+#### 6.8.1.3&nbsp;&nbsp;&nbsp;[(3.1)](</2026-05/2026-05-26 The 8th Meeting of the Planning and Environment Committee#31198-200-maitland-street---oz-26026>) 198-200 Maitland Street - OZ-26026 (Relates to Bill No.'s 222 and 234)
 
 > Motion made by S. Lehman
 
@@ -397,7 +397,7 @@ it being acknowledged that any and all oral and written submissions from the pub
 
 ****
 
-#### 6.8.1.4&nbsp;&nbsp;&nbsp;(3.2) 119 & 127 Centre Street - OZ-26029
+#### 6.8.1.4&nbsp;&nbsp;&nbsp;[(3.2)](</2026-05/2026-05-26 The 8th Meeting of the Planning and Environment Committee#32119--127-centre-street---oz-26029>) 119 & 127 Centre Street - OZ-26029
 
 > Motion made by S. Lehman
 
@@ -461,7 +461,7 @@ it being acknowledged that any and all oral and written submissions from the pub
 
 ****
 
-#### 6.8.1.6&nbsp;&nbsp;&nbsp;(5.1) Deferred Matters List
+#### 6.8.1.6&nbsp;&nbsp;&nbsp;[(5.1)](</2026-05/2026-05-26 The 8th Meeting of the Planning and Environment Committee#51deferred-matters-list>) Deferred Matters List
 
 > Motion made by S. Lehman
 
@@ -471,7 +471,7 @@ That the Deferred Matters List BE RECEIVED.
 
 ****
 
-#### 6.8.1.5&nbsp;&nbsp;&nbsp;(3.3) 1103 & 1111 Westdel Bourne - OZ-25072
+#### 6.8.1.5&nbsp;&nbsp;&nbsp;[(3.3)](</2026-05/2026-05-26 The 8th Meeting of the Planning and Environment Committee#331103--1111-westdel-bourne---oz-25072>) 1103 & 1111 Westdel Bourne - OZ-25072
 
 > Motion made by S. Lehman
 
@@ -1300,7 +1300,7 @@ e)     the Mayor and the City Clerk BE AUTHORIZED to execute any contract or o
 
 ### 6.8.5&nbsp;&nbsp;&nbsp;2nd Report of the Audit Committee
 
-[2026-05-13 Special Audit Report 2](</2026-05/2026-05-13 2nd Special Meeting of the Audit Committee>)
+[2026-05-13 Special Audit Report 2](</2026-05/2026-05-13 - Audit Committee>)
 
 > Motion made by E. Peloza
 

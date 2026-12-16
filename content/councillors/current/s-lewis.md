@@ -2,21 +2,21 @@
 title: "Shawn Lewis"
 type: councillor
 slug: "s-lewis"
-meetingCount: 539
+meetingCount: 544
 yearsActive: "2018 - 2026"
 isCurrent: true
-totalVotes: 9836
-votesYea: 8521
-votesNay: 548
-votesAbsent: 309
+totalVotes: 9934
+votesYea: 8608
+votesNay: 552
+votesAbsent: 315
 votesRecused: 0
 votesAbstained: 24
-votesOther: 434
+votesOther: 435
 attendanceRate: 98.4
 participationRate: 92.2
 yeaRate: 94.0
-contestedDissentRate: 11.5
-contestedVotes: 2598
+contestedDissentRate: 11.6
+contestedVotes: 2618
 prefillQuestions:
   - "What were the key decisions?"
   - "What topics were discussed most?"
@@ -33,13 +33,13 @@ prefillQuestions:
 
 | Statistic | Count |
 |-----------|-------|
-| Total Votes | 9,836 |
-| Voted Yea | 8,521 (86.6%) |
-| Voted Nay | 548 (5.6%) |
-| Absent | 309 (3.1%) |
+| Total Votes | 9,934 |
+| Voted Yea | 8,608 (86.7%) |
+| Voted Nay | 552 (5.6%) |
+| Absent | 315 (3.2%) |
 | Recused (conflict of interest) | 0 (0.0%) |
 | Abstained | 24 (0.2%) |
-| Other/Unrecorded | 434 (4.4%) |
+| Other/Unrecorded | 435 (4.4%) |
 
 *Recused = declared a pecuniary interest and stepped out of the vote, an ethical/legal requirement - not the same as being absent.*
 
@@ -50,17 +50,17 @@ prefillQuestions:
 
 | Statistic | Count |
 |-----------|-------|
-| Substantive Votes | 5,945 |
-| Voted Yea | 4,802 (89.8%) |
-| Voted Nay | 548 (10.2%) |
+| Substantive Votes | 5,990 |
+| Voted Yea | 4,842 (89.8%) |
+| Voted Nay | 552 (10.2%) |
 
 
 ### Dissent on Contested Votes
 
 *Only counts non-unanimous votes where the councillor participated*
 
-- **Dissent Rate**: 11.5%
-- **Contested Votes**: 2,598
+- **Dissent Rate**: 11.6%
+- **Contested Votes**: 2,618
 
 *Dissent = voting against the final outcome (e.g., voting "nay" on a motion that passed)*
 
@@ -71,8 +71,8 @@ prefillQuestions:
 
 | Statistic | Count |
 |-----------|-------|
-| Budget Votes | 898 |
-| Voted Yea | 731 (84.5%) |
+| Budget Votes | 899 |
+| Voted Yea | 732 (84.5%) |
 | Voted Nay | 134 (15.5%) |
 | Absent | 33 |
 
@@ -80,7 +80,7 @@ prefillQuestions:
 ## Attendance
 
 - **Attendance Rate**: 98.4%
-- **Meetings Attended**: 501 of 509
+- **Meetings Attended**: 505 of 513
 - **Meetings Missed**: 8
 - **Trend**: Declining v
 
@@ -88,20 +88,20 @@ prefillQuestions:
   - 2023: 100.0% (84/84 meetings)
   - 2024: 98.4% (62/63 meetings)
   - 2025: 96.3% (52/54 meetings)
-  - 2026: 91.7% (33/36 meetings)
+  - 2026: 92.5% (37/40 meetings)
 
 
 ## Voting Alignment
 
 **Most aligned with:**
 - Peter Cuddy (97.4%)
-- Steve Lehman (96.9%)
-- Josh Morgan (96.2%)
+- Steve Lehman (96.8%)
+- Josh Morgan (96.3%)
 
 **Least aligned with:**
 - Sam Trosow (82.7%)
 - Susan Stevenson (88.1%)
-- David Ferreira (89.1%)
+- David Ferreira (89.2%)
 
 [View full voting alignment →](/councillors/alignment)
 
@@ -110,19 +110,51 @@ prefillQuestions:
 
 | Committee | Votes | Yea | Nay | Participation |
 |-----------|------:|----:|----:|--------------:|
-| Council | 4,342 | 3,979 | 269 | 97.8% |
-| Planning and Environment Committee | 2,308 | 2,131 | 42 | 94.2% |
-| Strategic Priorities and Policy Committee | 2,180 | 1,578 | 144 | 79.0% |
+| Council | 4,359 | 3,995 | 269 | 97.8% |
+| Planning and Environment Committee | 2,366 | 2,182 | 43 | 94.0% |
+| Strategic Priorities and Policy Committee | 2,191 | 1,588 | 145 | 79.1% |
 | Community and Protective Services Committee | 386 | 366 | 13 | 98.2% |
 | Civic Works Committee | 220 | 203 | 3 | 93.6% |
 | Corporate Services Committee | 202 | 168 | 8 | 87.1% |
 | Budget Committee | 189 | 96 | 69 | 87.3% |
-| Infrastructure and Corporate Services Committee | 9 | 0 | 0 | 0.0% |
+| Infrastructure and Corporate Services Committee | 21 | 10 | 2 | 57.1% |
 
 
 ## Notable Dissenting Votes
 
 *Recent split votes where Shawn Lewis voted against the final outcome:*
+
+### 2026-12-08: Downtown Reimagined: City of London Downtown Plan – Implementation Plan
+
+[2nd Meeting of the Strategic Priorities and Policy Committee](https://pub-london.escribemeetings.com//Meeting.aspx?Id=ee1ea05b-862e-41ca-b5a1-4d7707a7e166&Agenda=PostMinutes&lang=English)
+
+> it being further noted that the Strategic Priorities and Policy Committee received a communication dated December 4, 2026 from K. Krose, President, SWON Public Affairs, London, Ontario
+
+Voted **Nay** - Motion Passed (12 to 2)
+
+### 2026-12-07: Contract Award: LT-2026-338 for Leaf and Yard Material Management Program
+
+[1st Meeting of the Infrastructure and Corporate Services Committee](https://pub-london.escribemeetings.com//Meeting.aspx?Id=a52852d4-3db1-4a97-86c6-f6484e7a5c17&Agenda=PostMinutes&lang=English)
+
+> it being noted that the Infrastructure and Corporate Services Committee received a communication from K. Krose, President, SWON Public Affairs, London, Ontario with respect to this matter.
+
+Voted **Nay** - Motion Passed (3 to 2)
+
+### 2026-12-01: Designation of the Property at 33 Bromleigh Avenue
+
+[The 1st Meeting of the Planning and Environment Committee](https://pub-london.escribemeetings.com//Meeting.aspx?Id=2a144f09-6219-415d-bc7b-b8a03040ed62&Agenda=PostMinutes&lang=English)
+
+> That, on the recommendation of the Director, Planning and Development, the following actions be taken with respect to the staff report dated December 1, 2026, related to the heritage listed property a...
+
+Voted **Nay** - Motion Passed (3 to 2)
+
+### 2026-12-01: Designation of the Property at 33 Bromleigh Avenue
+
+[The 1st Meeting of the Planning and Environment Committee](https://pub-london.escribemeetings.com//Meeting.aspx?Id=2a144f09-6219-415d-bc7b-b8a03040ed62&Agenda=PostMinutes&lang=English)
+
+> That, notwithstanding the recommendation of the Director, Planning and Development, the Designation under Part IV of the Ontario Heritage Act for the Heritage Listed Property at 33 Bromleigh Avenue re...
+
+Voted **Yea** - Motion Failed (2 to 3)
 
 ### 2026-09-22: (3.3) 299-307 Sarnia Road - Z-26076 (Relates to Bill No. 336)
 
@@ -172,60 +204,28 @@ Voted **Nay** - Motion Passed (13 to 2)
 
 Voted **Nay** - Motion Passed (4 to 1)
 
-### 2026-06-23: (2.7) Award of NRFP-2025-248: Municipal Land for Affordable Housing at 1958 Duluth Crescent, Block 6 (Relates to Bill No. 239)    
-
-[11th Meeting of Council](https://pub-london.escribemeetings.com//Meeting.aspx?Id=948470cd-fe8f-491c-afab-0012197b9009&Agenda=PostMinutes&lang=English)
-
-> That part c) BE APPROVED: c)    the Civic Administration BE DIRECTED to work with the proponent to submit necessary Planning Act applications to support an increase in density from 71 units per hectar...
-
-Voted **Nay** - Motion Passed (8 to 6)
-
-### 2026-06-23: (4.1) Councillor C. Rahman - Third-Party Appeal Mechanism
-
-[11th Meeting of Council](https://pub-london.escribemeetings.com//Meeting.aspx?Id=948470cd-fe8f-491c-afab-0012197b9009&Agenda=PostMinutes&lang=English)
-
-> That the motion BE AMENDED to read as follows: That Municipal Council endorse the following actions with respect to third-party appeal mechanism during the Ontario Land Tribunal process: a) the Mayor ...
-
-Voted **Nay** - Motion Passed (7 to 6)
-
-### 2026-06-16: Not to be heard before 1:05 PM - London & Middlesex Community Housing - 2025 Annual General Meeting of the Shareholder Annual Resolutions
-
-[8th Meeting of the Strategic Priorities and Policy Committee](https://pub-london.escribemeetings.com//Meeting.aspx?Id=a1f160a0-0ce3-4a5a-8c16-928242b55c4d&Agenda=PostMinutes&lang=English)
-
-> That pursuant to section 31.6 of the Council Procedure By-law, Councillor S. Trosow BE PERMITTED to speak an additional 2 minutes with respect to this matter.
-
-Voted **Nay** - Motion Passed (13 to 2)
-
-### 2026-06-16: Downtown Reimagined: City of London Downtown Plan
-
-[8th Meeting of the Strategic Priorities and Policy Committee](https://pub-london.escribemeetings.com//Meeting.aspx?Id=a1f160a0-0ce3-4a5a-8c16-928242b55c4d&Agenda=PostMinutes&lang=English)
-
-> That pursuant to section 31.6 of the Council Procedure By-law, Councillor D. Ferreira BE PERMITTED to speak an additional 3 minutes with respect to this matter.
-
-Voted **Nay** - Motion Passed (11 to 3)
-
 
 ## Committees Served
 
 - [Strategic Priorities and Policy Committee](/committees/strategic-priorities)
-- [City Council](/committees/city-council)
 - [Infrastructure and Corporate Services Committee](/committees/infrastructure-corporate-services)
 - [Planning and Environment Committee](/committees/planning-environment)
 - [Community and Protective Services Committee](/committees/community-protective-services)
+- [City Council](/committees/city-council)
 - [Budget Committee](/committees/budget)
 - [Corporate Services Committee](/committees/corporate-services)
 - [Audit Committee](/committees/audit)
 - [Civic Works Committee](/committees/civic-works)
 
-## Recent Meetings (539 total)
+## Recent Meetings (544 total)
 
+- [2nd Meeting of the Strategic Priorities and Policy Committee](</months/2026-12/2026-12-08 2nd Meeting of the Strategic Priorities and Policy Committee>) - Tue Dec 8 2026
+- [1st Meeting of the Infrastructure and Corporate Services Committee](</months/2026-12/2026-12-07 1st Meeting of the Infrastructure and Corporate Services Committee>) - Mon Dec 7 2026
+- [The 1st Meeting of the Planning and Environment Committee](</months/2026-12/2026-12-01 The 1st Meeting of the Planning and Environment Committee>) - Tue Dec 1 2026
+- [1st Meeting of the Community and Protective Services Committee](</months/2026-11/2026-11-30 1st Meeting of the Community and Protective Services Committee>) - Mon Nov 30 2026
+- [2nd Meeting of Council](</months/2026-11/2026-11-24 2nd Meeting of Council>) - Tue Nov 24 2026
 - [1st Meeting of the Strategic Priorities and Policy Committee](</months/2026-11/2026-11-18 1st Meeting of the Strategic Priorities and Policy Committee>) - Wed Nov 18 2026
 - [1st Meeting of Council - Inaugural](</months/2026-11/2026-11-17 1st Meeting of Council - Inaugural>) - Tue Nov 17 2026
 - [15th Meeting of Council](</months/2026-10/2026-10-14 15th Meeting of Council>) - Wed Oct 14 2026
 - [9th Meeting of the Strategic Priorities and Policy Committee](</months/2026-10/2026-10-06 9th Meeting of the Strategic Priorities and Policy Committee>) - Tue Oct 6 2026
 - [15th Meeting of the Infrastructure and Corporate Services Committee](</months/2026-10/2026-10-05 15th Meeting of the Infrastructure and Corporate Services Committee>) - Mon Oct 5 2026
-- [The 15th Meeting of the Planning and Environment Committee](</months/2026-09/2026-09-29 The 15th Meeting of the Planning and Environment Committee>) - Tue Sep 29 2026
-- [14th Meeting of Council](</months/2026-09/2026-09-22 14th Meeting of Council>) - Tue Sep 22 2026
-- [The 14th Meeting of the Planning and Environment Committee](</months/2026-09/2026-09-21 The 14th Meeting of the Planning and Environment Committee>) - Mon Sep 21 2026
-- [The 13th Meeting of the Planning and Environment Committee](</months/2026-09/2026-09-09 The 13th Meeting of the Planning and Environment Committee>) - Wed Sep 9 2026
-- [13th Meeting of Council](</months/2026-08/2026-08-25 13th Meeting of Council>) - Tue Aug 25 2026

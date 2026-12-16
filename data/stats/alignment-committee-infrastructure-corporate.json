@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-14T12:18:06.635Z",
+  "generatedAt": "2026-12-11T23:52:09.881Z",
   "matrix": {
     "j-morgan": {
       "h-mcalister": 100,
@@ -19,7 +19,9 @@
       "s-franke": 94.11764705882352,
       "e-peloza": 93.61702127659575
     },
-    "s-lewis": {},
+    "s-lewis": {
+      "s-lehman": 71.42857142857143
+    },
     "p-cuddy": {},
     "s-stevenson": {
       "j-morgan": 72.72727272727273,
@@ -46,7 +48,9 @@
       "p-van-meerbergen": 85.54216867469879,
       "s-franke": 97.46835443037975
     },
-    "s-lehman": {},
+    "s-lehman": {
+      "s-lewis": 71.42857142857143
+    },
     "a-hopkins": {
       "j-morgan": 84.61538461538461,
       "j-pribil": 96.22641509433963,
@@ -94,6 +98,10 @@
       "name": "Hadleigh McAlister"
     },
     {
+      "slug": "s-lewis",
+      "name": "Shawn Lewis"
+    },
+    {
       "slug": "s-stevenson",
       "name": "Susan Stevenson"
     },
@@ -104,6 +112,10 @@
     {
       "slug": "c-rahman",
       "name": "Corrine Rahman"
+    },
+    {
+      "slug": "s-lehman",
+      "name": "Steve Lehman"
     },
     {
       "slug": "a-hopkins",
@@ -123,6 +135,6 @@
     }
   ],
   "type": "committee",
-  "motionCount": 134,
+  "motionCount": 142,
   "committeeName": "Infrastructure and Corporate Services Committee"
 }

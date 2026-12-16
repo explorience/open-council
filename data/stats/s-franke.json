@@ -2,11 +2,11 @@
   "councillor": "Skylar Franke",
   "slug": "s-franke",
   "attendance": {
-    "totalMeetings": 235,
-    "present": 226,
+    "totalMeetings": 238,
+    "present": 229,
     "absent": 9,
     "remote": 0,
-    "attendanceRate": 96.17021276595744,
+    "attendanceRate": 96.21848739495799,
     "trend": [
       {
         "period": "2022",
@@ -34,64 +34,64 @@
       },
       {
         "period": "2026",
-        "attendanceRate": 94.11764705882352,
-        "meetingsAttended": 32,
-        "meetingsTotal": 34
+        "attendanceRate": 94.5945945945946,
+        "meetingsAttended": 35,
+        "meetingsTotal": 37
       }
     ],
     "trendDirection": "stable"
   },
   "voting": {
-    "totalVotes": 4616,
-    "yeas": 3834,
-    "nays": 359,
+    "totalVotes": 4702,
+    "yeas": 3916,
+    "nays": 362,
     "absent": 157,
-    "participationRate": 90.83622183708839,
-    "yeaRate": 91.4381111376103,
-    "contestedDissentRate": 23.30588980367321,
-    "contestedVotes": 1579,
-    "substantiveVotes": 3069,
-    "substantiveYeas": 2351,
-    "substantiveNays": 359,
-    "substantiveParticipationRate": 88.30237862495926,
-    "substantiveYeaRate": 86.75276752767527
+    "participationRate": 90.98256061250531,
+    "yeaRate": 91.53810191678355,
+    "contestedDissentRate": 23.197492163009404,
+    "contestedVotes": 1595,
+    "substantiveVotes": 3104,
+    "substantiveYeas": 2382,
+    "substantiveNays": 362,
+    "substantiveParticipationRate": 88.4020618556701,
+    "substantiveYeaRate": 86.80758017492711
   },
   "budgetVoting": {
-    "totalBudgetVotes": 462,
-    "budgetYeas": 370,
+    "totalBudgetVotes": 463,
+    "budgetYeas": 371,
     "budgetNays": 76,
     "budgetAbsent": 16
   },
   "topAlignments": [
     {
       "councillor": "Hadleigh McAlister",
-      "sharedVotes": 1618,
-      "agreedVotes": 1538,
-      "alignmentRate": 95.05562422744129
+      "sharedVotes": 1637,
+      "agreedVotes": 1557,
+      "alignmentRate": 95.11301160659742
     },
     {
       "councillor": "Anna Hopkins",
-      "sharedVotes": 1839,
-      "agreedVotes": 1745,
-      "alignmentRate": 94.88852637302882
+      "sharedVotes": 1880,
+      "agreedVotes": 1786,
+      "alignmentRate": 95
     },
     {
       "councillor": "David Ferreira",
-      "sharedVotes": 1628,
-      "agreedVotes": 1524,
-      "alignmentRate": 93.61179361179362
+      "sharedVotes": 1647,
+      "agreedVotes": 1543,
+      "alignmentRate": 93.68548876745598
     },
     {
       "councillor": "Corrine Rahman",
-      "sharedVotes": 1859,
-      "agreedVotes": 1732,
-      "alignmentRate": 93.16837009144702
+      "sharedVotes": 1878,
+      "agreedVotes": 1751,
+      "alignmentRate": 93.23748668796593
     },
     {
       "councillor": "Josh Morgan",
-      "sharedVotes": 1661,
-      "agreedVotes": 1542,
-      "alignmentRate": 92.83564118001205
+      "sharedVotes": 1680,
+      "agreedVotes": 1561,
+      "alignmentRate": 92.91666666666667
     }
   ],
   "bottomAlignments": [
@@ -103,9 +103,9 @@
     },
     {
       "councillor": "Paul Van Meerbergen",
-      "sharedVotes": 1593,
-      "agreedVotes": 1359,
-      "alignmentRate": 85.31073446327684
+      "sharedVotes": 1634,
+      "agreedVotes": 1399,
+      "alignmentRate": 85.61811505507956
     },
     {
       "councillor": "Steve Hillier",
@@ -121,12 +121,30 @@
     },
     {
       "councillor": "Sam Trosow",
-      "sharedVotes": 1575,
-      "agreedVotes": 1418,
-      "alignmentRate": 90.03174603174602
+      "sharedVotes": 1591,
+      "agreedVotes": 1431,
+      "alignmentRate": 89.94343180389693
     }
   ],
   "notableDissents": [
+    {
+      "date": "2026-12-01",
+      "meetingTitle": "The 1st Meeting of the Planning and Environment Committee",
+      "itemTitle": "Designation of the Property at 33 Bromleigh Avenue",
+      "motionText": "That, notwithstanding the recommendation of the Director, Planning and Development, the Designation under Part IV of the Ontario Heritage Act for the Heritage Listed Property at 33 Bromleigh Avenue re...",
+      "vote": "nay",
+      "result": "Motion Passed (3 to 2)",
+      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=2a144f09-6219-415d-bc7b-b8a03040ed62&Agenda=PostMinutes&lang=English"
+    },
+    {
+      "date": "2026-12-01",
+      "meetingTitle": "The 1st Meeting of the Planning and Environment Committee",
+      "itemTitle": "1454 Fanshawe Park Road East - Block, 1, 3 and 4 - OZ-26056 ",
+      "motionText": "That the referral, as amended, BE APPROVED.",
+      "vote": "nay",
+      "result": "Motion Passed (3 to 2)",
+      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=2a144f09-6219-415d-bc7b-b8a03040ed62&Agenda=PostMinutes&lang=English"
+    },
     {
       "date": "2026-10-14",
       "meetingTitle": "15th Meeting of Council",
@@ -198,47 +216,29 @@
       "vote": "yea",
       "result": "Motion Failed (7 to 8)",
       "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=7383f3f3-51de-4153-8776-6e7bab9ab9d6&Agenda=PostMinutes&lang=English"
-    },
-    {
-      "date": "2026-08-25",
-      "meetingTitle": "13th Meeting of Council",
-      "itemTitle": "By-laws",
-      "motionText": "That the motion to refer BE AMENDED to bring forward Bill No. 306 to the October 14th, 2026 meeting of Municipal Council.",
-      "vote": "nay",
-      "result": "Motion Passed (7 to 6)",
-      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=7383f3f3-51de-4153-8776-6e7bab9ab9d6&Agenda=PostMinutes&lang=English"
-    },
-    {
-      "date": "2026-07-21",
-      "meetingTitle": "12th Meeting of Council",
-      "itemTitle": "(3.3) Parking Provisions Update (Relates to Bill No. 285)",
-      "motionText": "That the motion, as amended, BE APPROVED.",
-      "vote": "nay",
-      "result": "Motion Passed (14 to 1)",
-      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=62bb49c2-d761-4de8-9a00-8c409a042a4f&Agenda=PostMinutes&lang=English"
     }
   ],
   "committeeActivity": [
     {
       "committee": "Council",
-      "totalVotes": 2229,
-      "yeas": 1923,
+      "totalVotes": 2246,
+      "yeas": 1939,
       "nays": 200,
-      "participationRate": 95.2445042620009
+      "participationRate": 95.2359750667854
     },
     {
       "committee": "Strategic Priorities and Policy Committee",
-      "totalVotes": 1146,
-      "yeas": 784,
+      "totalVotes": 1157,
+      "yeas": 795,
       "nays": 75,
-      "participationRate": 74.95636998254798
+      "participationRate": 75.19446845289542
     },
     {
       "committee": "Planning and Environment Committee",
-      "totalVotes": 818,
-      "yeas": 784,
-      "nays": 23,
-      "participationRate": 98.65525672371638
+      "totalVotes": 876,
+      "yeas": 839,
+      "nays": 26,
+      "participationRate": 98.74429223744292
     },
     {
       "committee": "Budget Committee",

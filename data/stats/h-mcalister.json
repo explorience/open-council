@@ -2,11 +2,11 @@
   "councillor": "Hadleigh McAlister",
   "slug": "h-mcalister",
   "attendance": {
-    "totalMeetings": 251,
-    "present": 238,
+    "totalMeetings": 254,
+    "present": 241,
     "absent": 13,
     "remote": 0,
-    "attendanceRate": 94.82071713147411,
+    "attendanceRate": 94.88188976377953,
     "trend": [
       {
         "period": "2022",
@@ -35,63 +35,63 @@
       {
         "period": "2026",
         "attendanceRate": 100,
-        "meetingsAttended": 34,
-        "meetingsTotal": 34
+        "meetingsAttended": 37,
+        "meetingsTotal": 37
       }
     ],
     "trendDirection": "stable"
   },
   "voting": {
-    "totalVotes": 4202,
-    "yeas": 3356,
-    "nays": 291,
+    "totalVotes": 4246,
+    "yeas": 3397,
+    "nays": 293,
     "absent": 305,
-    "participationRate": 86.79200380771061,
-    "yeaRate": 92.02083904579106,
-    "contestedDissentRate": 13.686967910936476,
-    "contestedVotes": 1527,
-    "substantiveVotes": 3137,
-    "substantiveYeas": 2363,
-    "substantiveNays": 291,
-    "substantiveParticipationRate": 84.60312400382531,
-    "substantiveYeaRate": 89.03541823662397
+    "participationRate": 86.90532265661798,
+    "yeaRate": 92.05962059620596,
+    "contestedDissentRate": 13.766233766233766,
+    "contestedVotes": 1540,
+    "substantiveVotes": 3167,
+    "substantiveYeas": 2390,
+    "substantiveNays": 293,
+    "substantiveParticipationRate": 84.71739816861384,
+    "substantiveYeaRate": 89.07938874394334
   },
   "budgetVoting": {
-    "totalBudgetVotes": 468,
-    "budgetYeas": 368,
+    "totalBudgetVotes": 469,
+    "budgetYeas": 369,
     "budgetNays": 63,
     "budgetAbsent": 37
   },
   "topAlignments": [
     {
       "councillor": "Skylar Franke",
-      "sharedVotes": 1618,
-      "agreedVotes": 1538,
-      "alignmentRate": 95.05562422744129
+      "sharedVotes": 1637,
+      "agreedVotes": 1557,
+      "alignmentRate": 95.11301160659742
     },
     {
       "councillor": "Josh Morgan",
-      "sharedVotes": 1655,
-      "agreedVotes": 1570,
-      "alignmentRate": 94.86404833836858
+      "sharedVotes": 1674,
+      "agreedVotes": 1589,
+      "alignmentRate": 94.92234169653524
     },
     {
       "councillor": "Steve Lehman",
-      "sharedVotes": 1554,
-      "agreedVotes": 1456,
-      "alignmentRate": 93.69369369369369
+      "sharedVotes": 1573,
+      "agreedVotes": 1475,
+      "alignmentRate": 93.76986649713922
+    },
+    {
+      "councillor": "Corrine Rahman",
+      "sharedVotes": 1752,
+      "agreedVotes": 1640,
+      "alignmentRate": 93.60730593607306
     },
     {
       "councillor": "Jerry Pribil",
       "sharedVotes": 1680,
       "agreedVotes": 1572,
       "alignmentRate": 93.57142857142857
-    },
-    {
-      "councillor": "Corrine Rahman",
-      "sharedVotes": 1726,
-      "agreedVotes": 1615,
-      "alignmentRate": 93.56894553881807
     }
   ],
   "bottomAlignments": [
@@ -103,15 +103,15 @@
     },
     {
       "councillor": "Paul Van Meerbergen",
-      "sharedVotes": 1631,
-      "agreedVotes": 1444,
-      "alignmentRate": 88.5346413243409
+      "sharedVotes": 1650,
+      "agreedVotes": 1462,
+      "alignmentRate": 88.60606060606061
     },
     {
       "councillor": "Sam Trosow",
-      "sharedVotes": 1760,
-      "agreedVotes": 1572,
-      "alignmentRate": 89.31818181818181
+      "sharedVotes": 1783,
+      "agreedVotes": 1591,
+      "alignmentRate": 89.23163208076275
     },
     {
       "councillor": "Steve Hillier",
@@ -121,12 +121,39 @@
     },
     {
       "councillor": "Elizabeth Peloza",
-      "sharedVotes": 1551,
-      "agreedVotes": 1439,
-      "alignmentRate": 92.77885235332045
+      "sharedVotes": 1568,
+      "agreedVotes": 1452,
+      "alignmentRate": 92.60204081632652
     }
   ],
   "notableDissents": [
+    {
+      "date": "2026-11-30",
+      "meetingTitle": "1st Meeting of the Community and Protective Services Committee",
+      "itemTitle": "Health and Homelessness Partnership - 2026 Research and Evaluation Update",
+      "motionText": "That, pursuant to section 32.5 of the Council Procedure By-law, “shall the ruling of the Chair BE SUSTAINED?”",
+      "vote": "yea",
+      "result": "Motion Failed (2 to 3)",
+      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=b9357acd-aefc-4720-b78a-c7fea9276716&Agenda=PostMinutes&lang=English"
+    },
+    {
+      "date": "2026-11-30",
+      "meetingTitle": "1st Meeting of the Community and Protective Services Committee",
+      "itemTitle": "Health and Homelessness Partnership - 2026 Research and Evaluation Update",
+      "motionText": "That the amendment to the motion, as amended, BE APPROVED.",
+      "vote": "nay",
+      "result": "Motion Passed (3 to 2)",
+      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=b9357acd-aefc-4720-b78a-c7fea9276716&Agenda=PostMinutes&lang=English"
+    },
+    {
+      "date": "2026-11-30",
+      "meetingTitle": "1st Meeting of the Community and Protective Services Committee",
+      "itemTitle": "Health and Homelessness Partnership - 2026 Research and Evaluation Update",
+      "motionText": "That the remainder of the motion, as amended, BE APPROVED",
+      "vote": "nay",
+      "result": "Motion Passed (3 to 2)",
+      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=b9357acd-aefc-4720-b78a-c7fea9276716&Agenda=PostMinutes&lang=English"
+    },
     {
       "date": "2026-08-25",
       "meetingTitle": "13th Meeting of Council",
@@ -189,56 +216,29 @@
       "vote": "nay",
       "result": "Motion Passed (11 to 3)",
       "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=bd4f0af4-bc8d-4fbf-9317-15a7b5b490b7&Agenda=PostMinutes&lang=English"
-    },
-    {
-      "date": "2026-03-03",
-      "meetingTitle": "4th Council Meeting",
-      "itemTitle": "(2.4) Residential Rental Unit Licensing (RRUL) License Display",
-      "motionText": "That, on the recommendation of the Deputy City Manager, Housing and Community Growth, the findings of Civic Administration regarding the advisability of amending the Residential Rental Unit Licensing ...",
-      "vote": "nay",
-      "result": "Motion Passed (7 to 6)",
-      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=bd4f0af4-bc8d-4fbf-9317-15a7b5b490b7&Agenda=PostMinutes&lang=English"
-    },
-    {
-      "date": "2026-03-03",
-      "meetingTitle": "4th Council Meeting",
-      "itemTitle": "(4.4) Summary Update from Internal Audit",
-      "motionText": "That the motion BE AMENDED to add a new part to read as follows: MNP BE DIRECTED to change the submission date for the Privacy Audit from December 9, 2026 to October 7, 2026 and the submission date fo...",
-      "vote": "nay",
-      "result": "Motion Passed (8 to 3)",
-      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=bd4f0af4-bc8d-4fbf-9317-15a7b5b490b7&Agenda=PostMinutes&lang=English"
-    },
-    {
-      "date": "2026-02-23",
-      "meetingTitle": "4th Meeting of the Infrastructure and Corporate Services Committee",
-      "itemTitle": "Restricted Acts of Council after Nomination Day and Voting Day",
-      "motionText": "That the staff report dated February 23, 2026 to delegate certain authority, should Municipal Council’s actions be restricted after Nomination Day and/or Voting Day in 2026 BE REFERRED to the Civic Ad...",
-      "vote": "nay",
-      "result": "Motion Passed (3 to 2)",
-      "meetingUrl": "https://pub-london.escribemeetings.com/Meeting.aspx?Id=e7317b73-f2ee-4a30-a66e-a583fad79467&Agenda=PostMinutes&lang=English"
     }
   ],
   "committeeActivity": [
     {
       "committee": "Council",
-      "totalVotes": 2229,
-      "yeas": 1877,
+      "totalVotes": 2246,
+      "yeas": 1893,
       "nays": 149,
-      "participationRate": 90.89277703005833
+      "participationRate": 90.91718610863758
     },
     {
       "committee": "Strategic Priorities and Policy Committee",
-      "totalVotes": 1147,
-      "yeas": 817,
+      "totalVotes": 1158,
+      "yeas": 828,
       "nays": 71,
-      "participationRate": 77.41935483870968
+      "participationRate": 77.63385146804835
     },
     {
       "committee": "Community and Protective Services Committee",
-      "totalVotes": 266,
-      "yeas": 228,
-      "nays": 14,
-      "participationRate": 90.97744360902256
+      "totalVotes": 282,
+      "yeas": 242,
+      "nays": 16,
+      "participationRate": 91.48936170212765
     },
     {
       "committee": "Budget Committee",
