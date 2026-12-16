@@ -2,21 +2,21 @@
 title: "Steve Lehman"
 type: councillor
 slug: "s-lehman"
-meetingCount: 423
+meetingCount: 426
 yearsActive: "2018 - 2026"
 isCurrent: true
-totalVotes: 9257
-votesYea: 7932
-votesNay: 493
-votesAbsent: 325
+totalVotes: 9297
+votesYea: 7969
+votesNay: 494
+votesAbsent: 326
 votesRecused: 54
 votesAbstained: 18
-votesOther: 435
+votesOther: 436
 attendanceRate: 96.5
 participationRate: 91.0
-yeaRate: 94.1
+yeaRate: 94.2
 contestedDissentRate: 12.2
-contestedVotes: 2491
+contestedVotes: 2503
 prefillQuestions:
   - "What were the key decisions?"
   - "What topics were discussed most?"
@@ -33,13 +33,13 @@ prefillQuestions:
 
 | Statistic | Count |
 |-----------|-------|
-| Total Votes | 9,257 |
-| Voted Yea | 7,932 (85.7%) |
-| Voted Nay | 493 (5.3%) |
-| Absent | 325 (3.5%) |
+| Total Votes | 9,297 |
+| Voted Yea | 7,969 (85.7%) |
+| Voted Nay | 494 (5.3%) |
+| Absent | 326 (3.5%) |
 | Recused (conflict of interest) | 54 (0.6%) |
 | Abstained | 18 (0.2%) |
-| Other/Unrecorded | 435 (4.7%) |
+| Other/Unrecorded | 436 (4.7%) |
 
 *Recused = declared a pecuniary interest and stepped out of the vote, an ethical/legal requirement - not the same as being absent.*
 
@@ -50,9 +50,9 @@ prefillQuestions:
 
 | Statistic | Count |
 |-----------|-------|
-| Substantive Votes | 5,618 |
-| Voted Yea | 4,469 (90.1%) |
-| Voted Nay | 493 (9.9%) |
+| Substantive Votes | 5,644 |
+| Voted Yea | 4,492 (90.1%) |
+| Voted Nay | 494 (9.9%) |
 
 
 ### Dissent on Contested Votes
@@ -60,7 +60,7 @@ prefillQuestions:
 *Only counts non-unanimous votes where the councillor participated*
 
 - **Dissent Rate**: 12.2%
-- **Contested Votes**: 2,491
+- **Contested Votes**: 2,503
 
 *Dissent = voting against the final outcome (e.g., voting "nay" on a motion that passed)*
 
@@ -71,8 +71,8 @@ prefillQuestions:
 
 | Statistic | Count |
 |-----------|-------|
-| Budget Votes | 860 |
-| Voted Yea | 707 (85.1%) |
+| Budget Votes | 861 |
+| Voted Yea | 708 (85.1%) |
 | Voted Nay | 124 (14.9%) |
 | Absent | 17 |
 
@@ -80,7 +80,7 @@ prefillQuestions:
 ## Attendance
 
 - **Attendance Rate**: 96.5%
-- **Meetings Attended**: 415 of 430
+- **Meetings Attended**: 418 of 433
 - **Meetings Missed**: 15
 - **Trend**: Stable -
 
@@ -88,20 +88,20 @@ prefillQuestions:
   - 2023: 96.7% (58/60 meetings)
   - 2024: 90.5% (57/63 meetings)
   - 2025: 96.3% (52/54 meetings)
-  - 2026: 97.1% (33/34 meetings)
+  - 2026: 97.3% (36/37 meetings)
 
 
 ## Voting Alignment
 
 **Most aligned with:**
-- Shawn Lewis (96.9%)
+- Shawn Lewis (96.8%)
 - Peter Cuddy (96.4%)
-- Josh Morgan (96.3%)
+- Josh Morgan (96.4%)
 
 **Least aligned with:**
-- Sam Trosow (83.4%)
+- Sam Trosow (83.3%)
 - Susan Stevenson (88.5%)
-- David Ferreira (88.6%)
+- David Ferreira (88.7%)
 
 [View full voting alignment →](/councillors/alignment)
 
@@ -110,16 +110,33 @@ prefillQuestions:
 
 | Committee | Votes | Yea | Nay | Participation |
 |-----------|------:|----:|----:|--------------:|
-| Council | 4,349 | 3,927 | 265 | 96.4% |
+| Council | 4,366 | 3,942 | 266 | 96.4% |
 | Planning and Environment Committee | 2,308 | 2,137 | 40 | 94.3% |
-| Strategic Priorities and Policy Committee | 2,205 | 1,540 | 124 | 75.5% |
+| Strategic Priorities and Policy Committee | 2,216 | 1,551 | 124 | 75.6% |
 | Civic Works Committee | 206 | 198 | 6 | 99.0% |
 | Budget Committee | 189 | 130 | 58 | 99.5% |
+| Infrastructure and Corporate Services Committee | 12 | 11 | 0 | 91.7% |
 
 
 ## Notable Dissenting Votes
 
 *Recent split votes where Steve Lehman voted against the final outcome:*
+
+### 2026-12-07: Contract Award: RFP 2026–203 EnviroDepot Operation and Management Program
+
+[1st Meeting of the Infrastructure and Corporate Services Committee](https://pub-london.escribemeetings.com//Meeting.aspx?Id=a52852d4-3db1-4a97-86c6-f6484e7a5c17&Agenda=PostMinutes&lang=English)
+
+> it being noted that the Infrastructure and Corporate Services Committee received a communication from K. Krose, President, SWON Public Affairs, London, Ontario with respect to this matter.
+
+Voted **Yea** - Motion Failed (2 to 3)
+
+### 2026-11-24: (4.36) Consideration of Appointments to the London Public Library Board
+
+[2nd Meeting of Council](https://pub-london.escribemeetings.com//Meeting.aspx?Id=4501dbf4-9460-4b5d-8707-12f6e3e5edef&Agenda=PostMinutes&lang=English)
+
+> That appointment to the London Public Library Board be determined by run off ballot between Wonder Afua Hiadzi and Ethan Hickey BE APPROVED.
+
+Voted **Nay** - Motion Passed (13 to 2)
 
 ### 2026-10-14: (2.8) Designation Under Part IV of the Ontario Heritage Act for the Heritage Listed Property at 1875 Richmond Street
 
@@ -185,35 +202,22 @@ Voted **Nay** - Motion Passed (7 to 6)
 
 Voted **Yea** - Motion Failed (2 to 3)
 
-### 2026-06-02: (3.3) 1103 & 1111 Westdel Bourne - OZ-25072
-
-[9th Meeting of Council](https://pub-london.escribemeetings.com//Meeting.aspx?Id=7241e2a5-5faa-4da2-87e3-5aa7366fda9f&Agenda=PostMinutes&lang=English)
-
-> That the application of Westdell Development Corporation (c/o MHBC Planning, Urban Design & Landscape Architecture) relating to the property located at 1103 & 1111 Westdel Bourne BE REFERRED to a futu...
-
-Voted **Yea** - Motion Failed (7 to 7)
-
-### 2026-05-05: 945 Bluegrass Drive - OZ-26019
-
-[The 7th Meeting of the Planning and Environment Committee](https://pub-london.escribemeetings.com//Meeting.aspx?Id=9e867ca5-1f00-4f56-a35c-30252605ddb9&Agenda=PostMinutes&lang=English)
-
-> That, on the recommendation of the Director, Planning and Development, the following actions be taken with respect to the application of Bluegrass Long Term Care Centre – Division of “Meadow Park” (Lo...
-
-Voted **Nay** - Motion Passed (3 to 2)
-
 
 ## Committees Served
 
 - [Strategic Priorities and Policy Committee](/committees/strategic-priorities)
+- [Infrastructure and Corporate Services Committee](/committees/infrastructure-corporate-services)
 - [City Council](/committees/city-council)
 - [Planning and Environment Committee](/committees/planning-environment)
 - [Budget Committee](/committees/budget)
-- [Infrastructure and Corporate Services Committee](/committees/infrastructure-corporate-services)
 - [Corporate Services Committee](/committees/corporate-services)
 - [Civic Works Committee](/committees/civic-works)
 
-## Recent Meetings (423 total)
+## Recent Meetings (426 total)
 
+- [2nd Meeting of the Strategic Priorities and Policy Committee](</months/2026-12/2026-12-08 2nd Meeting of the Strategic Priorities and Policy Committee>) - Tue Dec 8 2026
+- [1st Meeting of the Infrastructure and Corporate Services Committee](</months/2026-12/2026-12-07 1st Meeting of the Infrastructure and Corporate Services Committee>) - Mon Dec 7 2026
+- [2nd Meeting of Council](</months/2026-11/2026-11-24 2nd Meeting of Council>) - Tue Nov 24 2026
 - [1st Meeting of the Strategic Priorities and Policy Committee](</months/2026-11/2026-11-18 1st Meeting of the Strategic Priorities and Policy Committee>) - Wed Nov 18 2026
 - [1st Meeting of Council - Inaugural](</months/2026-11/2026-11-17 1st Meeting of Council - Inaugural>) - Tue Nov 17 2026
 - [15th Meeting of Council](</months/2026-10/2026-10-14 15th Meeting of Council>) - Wed Oct 14 2026
@@ -221,6 +225,3 @@ Voted **Nay** - Motion Passed (3 to 2)
 - [The 15th Meeting of the Planning and Environment Committee](</months/2026-09/2026-09-29 The 15th Meeting of the Planning and Environment Committee>) - Tue Sep 29 2026
 - [14th Meeting of Council](</months/2026-09/2026-09-22 14th Meeting of Council>) - Tue Sep 22 2026
 - [The 14th Meeting of the Planning and Environment Committee](</months/2026-09/2026-09-21 The 14th Meeting of the Planning and Environment Committee>) - Mon Sep 21 2026
-- [The 13th Meeting of the Planning and Environment Committee](</months/2026-09/2026-09-09 The 13th Meeting of the Planning and Environment Committee>) - Wed Sep 9 2026
-- [13th Meeting of Council](</months/2026-08/2026-08-25 13th Meeting of Council>) - Tue Aug 25 2026
-- [The 12th Meeting of the Planning and Environment Committee](</months/2026-08/2026-08-11 The 12th Meeting of the Planning and Environment Committee>) - Tue Aug 11 2026

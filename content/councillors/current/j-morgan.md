@@ -2,21 +2,21 @@
 title: "Josh Morgan"
 type: councillor
 slug: "j-morgan"
-meetingCount: 693
+meetingCount: 696
 yearsActive: "2014 - 2026"
 isCurrent: true
-totalVotes: 12808
-votesYea: 10562
-votesNay: 677
-votesAbsent: 1010
+totalVotes: 12848
+votesYea: 10590
+votesNay: 679
+votesAbsent: 1019
 votesRecused: 57
 votesAbstained: 24
-votesOther: 478
-attendanceRate: 92.4
+votesOther: 479
+attendanceRate: 92.5
 participationRate: 87.7
 yeaRate: 94.0
 contestedDissentRate: 10.6
-contestedVotes: 3375
+contestedVotes: 3383
 prefillQuestions:
   - "What were the key decisions?"
   - "What topics were discussed most?"
@@ -34,13 +34,13 @@ prefillQuestions:
 
 | Statistic | Count |
 |-----------|-------|
-| Total Votes | 12,808 |
-| Voted Yea | 10,562 (82.5%) |
-| Voted Nay | 677 (5.3%) |
-| Absent | 1,010 (7.9%) |
+| Total Votes | 12,848 |
+| Voted Yea | 10,590 (82.4%) |
+| Voted Nay | 679 (5.3%) |
+| Absent | 1,019 (7.9%) |
 | Recused (conflict of interest) | 57 (0.4%) |
 | Abstained | 24 (0.2%) |
-| Other/Unrecorded | 478 (3.7%) |
+| Other/Unrecorded | 479 (3.7%) |
 
 *Recused = declared a pecuniary interest and stepped out of the vote, an ethical/legal requirement - not the same as being absent.*
 
@@ -51,9 +51,9 @@ prefillQuestions:
 
 | Statistic | Count |
 |-----------|-------|
-| Substantive Votes | 9,240 |
-| Voted Yea | 7,567 (91.8%) |
-| Voted Nay | 677 (8.2%) |
+| Substantive Votes | 9,266 |
+| Voted Yea | 7,582 (91.8%) |
+| Voted Nay | 679 (8.2%) |
 
 
 ### Dissent on Contested Votes
@@ -61,7 +61,7 @@ prefillQuestions:
 *Only counts non-unanimous votes where the councillor participated*
 
 - **Dissent Rate**: 10.6%
-- **Contested Votes**: 3,375
+- **Contested Votes**: 3,383
 
 *Dissent = voting against the final outcome (e.g., voting "nay" on a motion that passed)*
 
@@ -72,16 +72,16 @@ prefillQuestions:
 
 | Statistic | Count |
 |-----------|-------|
-| Budget Votes | 1,415 |
-| Voted Yea | 1,206 (86.6%) |
+| Budget Votes | 1,416 |
+| Voted Yea | 1,207 (86.6%) |
 | Voted Nay | 186 (13.4%) |
 | Absent | 21 |
 
 
 ## Attendance
 
-- **Attendance Rate**: 92.4%
-- **Meetings Attended**: 745 of 806
+- **Attendance Rate**: 92.5%
+- **Meetings Attended**: 748 of 809
 - **Meetings Missed**: 61
 - **Trend**: Improving ^
 
@@ -89,14 +89,14 @@ prefillQuestions:
   - 2023: 56.2% (59/105 meetings)
   - 2024: 100.0% (61/61 meetings)
   - 2025: 100.0% (52/52 meetings)
-  - 2026: 100.0% (35/35 meetings)
+  - 2026: 100.0% (38/38 meetings)
 
 
 ## Voting Alignment
 
 **Most aligned with:**
-- Steve Lehman (96.3%)
-- Shawn Lewis (96.2%)
+- Steve Lehman (96.4%)
+- Shawn Lewis (96.3%)
 - Peter Cuddy (95.2%)
 
 **Least aligned with:**
@@ -111,19 +111,35 @@ prefillQuestions:
 
 | Committee | Votes | Yea | Nay | Participation |
 |-----------|------:|----:|----:|--------------:|
-| Council | 6,801 | 6,233 | 379 | 97.2% |
-| Strategic Priorities and Policy Committee | 3,002 | 2,307 | 176 | 82.7% |
+| Council | 6,818 | 6,247 | 381 | 97.2% |
+| Strategic Priorities and Policy Committee | 3,013 | 2,318 | 176 | 82.8% |
 | Corporate Services Committee | 1,320 | 1,177 | 23 | 90.9% |
 | Planning and Environment Committee | 728 | 191 | 5 | 26.9% |
 | Civic Works Committee | 365 | 285 | 2 | 78.6% |
 | Community and Protective Services Committee | 327 | 199 | 14 | 65.1% |
 | Budget Committee | 189 | 115 | 74 | 100.0% |
-| Infrastructure and Corporate Services Committee | 76 | 55 | 4 | 77.6% |
+| Infrastructure and Corporate Services Committee | 88 | 58 | 4 | 70.5% |
 
 
 ## Notable Dissenting Votes
 
 *Recent split votes where Josh Morgan voted against the final outcome:*
+
+### 2026-11-24: (4.36) Consideration of Appointments to the London Public Library Board
+
+[2nd Meeting of Council](https://pub-london.escribemeetings.com//Meeting.aspx?Id=4501dbf4-9460-4b5d-8707-12f6e3e5edef&Agenda=PostMinutes&lang=English)
+
+> That the motion BE AMENDED to remove Scott Andrew Collyer from appointment to the London Public Library Board.
+
+Voted **Nay** - Motion Passed (14 to 1)
+
+### 2026-11-24: (4.36) Consideration of Appointments to the London Public Library Board
+
+[2nd Meeting of Council](https://pub-london.escribemeetings.com//Meeting.aspx?Id=4501dbf4-9460-4b5d-8707-12f6e3e5edef&Agenda=PostMinutes&lang=English)
+
+> That appointment to the London Public Library Board be determined by run off ballot between Wonder Afua Hiadzi and Ethan Hickey BE APPROVED.
+
+Voted **Nay** - Motion Passed (13 to 2)
 
 ### 2026-10-14: (3.4) 954 Gainsborough Road - Z-26089
 
@@ -189,32 +205,12 @@ Voted **Yea** - Motion Failed (5 to 8)
 
 Voted **Yea** - Motion Failed (9 to 4)
 
-### 2026-06-09: Councillor C. Rahman - Third-Party Appeal Mechanism 
-
-[The 9th Meeting of the Planning and Environment Committee](https://pub-london.escribemeetings.com//Meeting.aspx?Id=ff301408-3802-4bf4-80b0-8796af8fd0fd&Agenda=PostMinutes&lang=English)
-
-> That the submission dated June 9, 2026, from Councillor C. Rahman related to Third-Party Appeal Mechanism, BE RECEIVED; 
-
-
-
-it being noted that the Planning and Environment Committee received the foll...
-
-Voted **Nay** - Motion Passed (3 to 2)
-
-### 2026-06-02: (3.3) 1103 & 1111 Westdel Bourne - OZ-25072
-
-[9th Meeting of Council](https://pub-london.escribemeetings.com//Meeting.aspx?Id=7241e2a5-5faa-4da2-87e3-5aa7366fda9f&Agenda=PostMinutes&lang=English)
-
-> That the application of Westdell Development Corporation (c/o MHBC Planning, Urban Design & Landscape Architecture) relating to the property located at 1103 & 1111 Westdel Bourne BE REFERRED to a futu...
-
-Voted **Yea** - Motion Failed (7 to 7)
-
 
 ## Committees Served
 
 - [Strategic Priorities and Policy Committee](/committees/strategic-priorities)
-- [City Council](/committees/city-council)
 - [Infrastructure and Corporate Services Committee](/committees/infrastructure-corporate-services)
+- [City Council](/committees/city-council)
 - [Community and Protective Services Committee](/committees/community-protective-services)
 - [Planning and Environment Committee](/committees/planning-environment)
 - [Budget Committee](/committees/budget)
@@ -222,8 +218,11 @@ Voted **Yea** - Motion Failed (7 to 7)
 - [Civic Works Committee](/committees/civic-works)
 - [Audit Committee](/committees/audit)
 
-## Recent Meetings (693 total)
+## Recent Meetings (696 total)
 
+- [2nd Meeting of the Strategic Priorities and Policy Committee](</months/2026-12/2026-12-08 2nd Meeting of the Strategic Priorities and Policy Committee>) - Tue Dec 8 2026
+- [1st Meeting of the Infrastructure and Corporate Services Committee](</months/2026-12/2026-12-07 1st Meeting of the Infrastructure and Corporate Services Committee>) - Mon Dec 7 2026
+- [2nd Meeting of Council](</months/2026-11/2026-11-24 2nd Meeting of Council>) - Tue Nov 24 2026
 - [1st Meeting of the Strategic Priorities and Policy Committee](</months/2026-11/2026-11-18 1st Meeting of the Strategic Priorities and Policy Committee>) - Wed Nov 18 2026
 - [1st Meeting of Council - Inaugural](</months/2026-11/2026-11-17 1st Meeting of Council - Inaugural>) - Tue Nov 17 2026
 - [15th Meeting of Council](</months/2026-10/2026-10-14 15th Meeting of Council>) - Wed Oct 14 2026
@@ -231,6 +230,3 @@ Voted **Yea** - Motion Failed (7 to 7)
 - [15th Meeting of the Infrastructure and Corporate Services Committee](</months/2026-10/2026-10-05 15th Meeting of the Infrastructure and Corporate Services Committee>) - Mon Oct 5 2026
 - [14th Meeting of Council](</months/2026-09/2026-09-22 14th Meeting of Council>) - Tue Sep 22 2026
 - [14th Meeting of the Infrastructure and Corporate Services Committee](</months/2026-09/2026-09-14 14th Meeting of the Infrastructure and Corporate Services Committee>) - Mon Sep 14 2026
-- [13th Meeting of Council](</months/2026-08/2026-08-25 13th Meeting of Council>) - Tue Aug 25 2026
-- [12th Meeting of the Community and Protective Services Committee](</months/2026-08/2026-08-10 12th Meeting of the Community and Protective Services Committee>) - Mon Aug 10 2026
-- [12th Meeting of Council](</months/2026-07/2026-07-21 12th Meeting of Council>) - Tue Jul 21 2026

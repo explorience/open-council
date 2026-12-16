@@ -2,11 +2,11 @@
   "councillor": "David Ferreira",
   "slug": "d-ferreira",
   "attendance": {
-    "totalMeetings": 248,
-    "present": 241,
+    "totalMeetings": 251,
+    "present": 244,
     "absent": 7,
     "remote": 1,
-    "attendanceRate": 97.17741935483872,
+    "attendanceRate": 97.21115537848605,
     "trend": [
       {
         "period": "2022",
@@ -34,64 +34,64 @@
       },
       {
         "period": "2026",
-        "attendanceRate": 96.96969696969697,
-        "meetingsAttended": 32,
-        "meetingsTotal": 33
+        "attendanceRate": 97.22222222222221,
+        "meetingsAttended": 35,
+        "meetingsTotal": 36
       }
     ],
     "trendDirection": "stable"
   },
   "voting": {
-    "totalVotes": 4215,
-    "yeas": 3334,
-    "nays": 439,
+    "totalVotes": 4259,
+    "yeas": 3376,
+    "nays": 440,
     "absent": 182,
-    "participationRate": 89.51364175563464,
-    "yeaRate": 88.36469652796184,
-    "contestedDissentRate": 27.515923566878982,
-    "contestedVotes": 1570,
-    "substantiveVotes": 3184,
-    "substantiveYeas": 2360,
-    "substantiveNays": 439,
-    "substantiveParticipationRate": 87.90829145728644,
-    "substantiveYeaRate": 84.3158270811004
+    "participationRate": 89.59849729983564,
+    "yeaRate": 88.46960167714884,
+    "contestedDissentRate": 27.28995578016424,
+    "contestedVotes": 1583,
+    "substantiveVotes": 3214,
+    "substantiveYeas": 2388,
+    "substantiveNays": 440,
+    "substantiveParticipationRate": 87.9900435594275,
+    "substantiveYeaRate": 84.44130127298443
   },
   "budgetVoting": {
-    "totalBudgetVotes": 468,
-    "budgetYeas": 368,
+    "totalBudgetVotes": 469,
+    "budgetYeas": 369,
     "budgetNays": 88,
     "budgetAbsent": 12
   },
   "topAlignments": [
     {
       "councillor": "Anna Hopkins",
-      "sharedVotes": 1701,
-      "agreedVotes": 1606,
-      "alignmentRate": 94.41504997060552
+      "sharedVotes": 1720,
+      "agreedVotes": 1625,
+      "alignmentRate": 94.47674418604652
     },
     {
       "councillor": "Skylar Franke",
-      "sharedVotes": 1628,
-      "agreedVotes": 1524,
-      "alignmentRate": 93.61179361179362
+      "sharedVotes": 1647,
+      "agreedVotes": 1543,
+      "alignmentRate": 93.68548876745598
     },
     {
       "councillor": "Hadleigh McAlister",
-      "sharedVotes": 1739,
-      "agreedVotes": 1616,
-      "alignmentRate": 92.9269695227142
+      "sharedVotes": 1765,
+      "agreedVotes": 1641,
+      "alignmentRate": 92.97450424929178
     },
     {
       "councillor": "Sam Trosow",
-      "sharedVotes": 1838,
-      "agreedVotes": 1690,
-      "alignmentRate": 91.94776931447225
+      "sharedVotes": 1861,
+      "agreedVotes": 1710,
+      "alignmentRate": 91.88608275120903
     },
     {
       "councillor": "Josh Morgan",
-      "sharedVotes": 1682,
-      "agreedVotes": 1534,
-      "alignmentRate": 91.20095124851368
+      "sharedVotes": 1701,
+      "agreedVotes": 1553,
+      "alignmentRate": 91.29923574368019
     }
   ],
   "bottomAlignments": [
@@ -103,9 +103,9 @@
     },
     {
       "councillor": "Paul Van Meerbergen",
-      "sharedVotes": 1477,
-      "agreedVotes": 1231,
-      "alignmentRate": 83.34461746784022
+      "sharedVotes": 1496,
+      "agreedVotes": 1249,
+      "alignmentRate": 83.48930481283422
     },
     {
       "councillor": "Steve Hillier",
@@ -121,9 +121,9 @@
     },
     {
       "councillor": "Steve Lehman",
-      "sharedVotes": 1590,
-      "agreedVotes": 1408,
-      "alignmentRate": 88.55345911949686
+      "sharedVotes": 1609,
+      "agreedVotes": 1427,
+      "alignmentRate": 88.6886264760721
     }
   ],
   "notableDissents": [
@@ -221,24 +221,24 @@
   "committeeActivity": [
     {
       "committee": "Council",
-      "totalVotes": 2229,
-      "yeas": 1854,
+      "totalVotes": 2246,
+      "yeas": 1870,
       "nays": 263,
-      "participationRate": 94.97532525796322
+      "participationRate": 94.96883348174534
     },
     {
       "committee": "Strategic Priorities and Policy Committee",
-      "totalVotes": 1139,
-      "yeas": 768,
+      "totalVotes": 1150,
+      "yeas": 779,
       "nays": 91,
-      "participationRate": 75.41703248463566
+      "participationRate": 75.65217391304347
     },
     {
       "committee": "Community and Protective Services Committee",
-      "totalVotes": 480,
-      "yeas": 429,
-      "nays": 35,
-      "participationRate": 96.66666666666667
+      "totalVotes": 496,
+      "yeas": 444,
+      "nays": 36,
+      "participationRate": 96.7741935483871
     },
     {
       "committee": "Budget Committee",
