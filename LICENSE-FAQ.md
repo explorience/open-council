@@ -16,6 +16,10 @@ We used the Peer Production License (PPL) from August 2025 to December 2026. We 
 
 The council records come from the City of London's public meeting records. The licence on this repo covers our code and our own writing, not the City's records.
 
+## Quartz
+
+The site is built on [Quartz](https://github.com/jackyzha0/quartz), which is MIT-licensed. Its notice is in [LICENSE-QUARTZ](./LICENSE-QUARTZ).
+
 ## Contributing
 
 By contributing, you agree that your contributions are licensed under AGPL-3.0-or-later.
