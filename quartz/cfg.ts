@@ -42,6 +42,10 @@ export type Analytics =
       provider: "clarity"
       projectId?: string
     }
+  | {
+      provider: "cloudflare"
+      token: string
+    }
 
 export interface GlobalConfiguration {
   pageTitle: string
