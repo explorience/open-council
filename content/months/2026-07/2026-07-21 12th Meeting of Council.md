@@ -1678,7 +1678,7 @@ it being acknowledged that any and all oral and written submissions from the pub
 
 ## 8.3&nbsp;&nbsp;&nbsp;11th Report of the Planning and Environment Committee
 
-[2026-07-14 PEC Report](</2026-07/2026-07-14 The 11th Meeting of the Planning and Environment Committee>)
+[2026-07-14 PEC Report](</2026-07/2026-07-14 - Planning and Environment Committee>)
 
 > Motion made by S. Lehman
 
@@ -1717,7 +1717,7 @@ That it BE NOTED that no pecuniary interests were disclosed.
 
 ****
 
-### 8.3.2&nbsp;&nbsp;&nbsp;[(2.2)](</2026-07/2026-07-14 The 11th Meeting of the Planning and Environment Committee#22amendment-to-heritage-designating-by-law-by-lambeth-health-organization-inc-for-4402-colonel-talbot-road>) Amendment to Heritage Designating By-law by Lambeth Health Organization Inc. for 4402 Colonel Talbot Road
+### 8.3.2&nbsp;&nbsp;&nbsp;(2.2) Amendment to Heritage Designating By-law by Lambeth Health Organization Inc. for 4402 Colonel Talbot Road
 
 > Motion made by S. Lehman
 
@@ -1735,7 +1735,7 @@ it being further noted that should the property owner appeal to the passage of t
 
 ****
 
-### 8.3.3&nbsp;&nbsp;&nbsp;[(2.1)](</2026-07/2026-07-14 The 11th Meeting of the Planning and Environment Committee#21development-security-modernization>) Development Security Modernization (Relates to Bill No. 277)
+### 8.3.3&nbsp;&nbsp;&nbsp;(2.1) Development Security Modernization (Relates to Bill No. 277)
 
 > Motion made by S. Lehman
 
@@ -1747,7 +1747,7 @@ it being further noted that the delegation request from M. Wallace, London Devel
 
 ****
 
-### 8.3.4&nbsp;&nbsp;&nbsp;[(2.3)](</2026-07/2026-07-14 The 11th Meeting of the Planning and Environment Committee#23designation-under-part-iv-of-the-ontario-heritage-act-for-the-heritage-listed-property-at-26-erie-avenue>) Designation Under Part IV of the Ontario Heritage Act for the Heritage Listed Property at 26 Erie Avenue
+### 8.3.4&nbsp;&nbsp;&nbsp;(2.3) Designation Under Part IV of the Ontario Heritage Act for the Heritage Listed Property at 26 Erie Avenue
 
 > Motion made by S. Lehman
 
@@ -1763,7 +1763,7 @@ it being noted that should an appeal to the Municipal Council’s notice of inte
 
 ****
 
-### 8.3.5&nbsp;&nbsp;&nbsp;[(2.4)](</2026-07/2026-07-14 The 11th Meeting of the Planning and Environment Committee#24designation-under-part-iv-of-the-ontario-heritage-act-for-the-heritage-listed-property-at-242-huron-street>) Designation Under Part IV of the Ontario Heritage Act for the Heritage Listed Property at 242 Huron Street
+### 8.3.5&nbsp;&nbsp;&nbsp;(2.4) Designation Under Part IV of the Ontario Heritage Act for the Heritage Listed Property at 242 Huron Street
 
 > Motion made by S. Lehman
 
@@ -1783,7 +1783,7 @@ it being acknowledged that any and all oral and written submissions from the pub
 
 ****
 
-### 8.3.7&nbsp;&nbsp;&nbsp;[(3.1)](</2026-07/2026-07-14 The 11th Meeting of the Planning and Environment Committee#316th-report-of-the-community-advisory-committee-on-planning>) 6th Report of the Community Advisory Committee on Planning
+### 8.3.7&nbsp;&nbsp;&nbsp;(3.1) 6th Report of the Community Advisory Committee on Planning
 
 > Motion made by S. Lehman
 
@@ -1797,7 +1797,7 @@ it being further noted that the delegation request from J.M. Metraillier, Chair,
 
 ****
 
-### 8.3.8&nbsp;&nbsp;&nbsp;[(3.2)](</2026-07/2026-07-14 The 11th Meeting of the Planning and Environment Committee#32draft-neighbourhood-plans-and-guidelines---o-25116>) Draft Neighbourhood Plans and Guidelines - O-25116
+### 8.3.8&nbsp;&nbsp;&nbsp;(3.2) Draft Neighbourhood Plans and Guidelines - O-25116
 
 > Motion made by S. Lehman
 
@@ -1813,7 +1813,7 @@ it being acknowledged that any and all oral and written submissions from the pub
 
 ****
 
-### 8.3.9&nbsp;&nbsp;&nbsp;[(3.3)](</2026-07/2026-07-14 The 11th Meeting of the Planning and Environment Committee#33southwest-area-secondary-plan-swap-detailed-review---oz-25029>) Southwest Area Secondary Plan (SWAP) Detailed Review - OZ-25029 (Relates to Bill No. 271 and No. 286)
+### 8.3.9&nbsp;&nbsp;&nbsp;(3.3) Southwest Area Secondary Plan (SWAP) Detailed Review - OZ-25029 (Relates to Bill No. 271 and No. 286)
 
 > Motion made by S. Lehman
 
@@ -1877,7 +1877,7 @@ it being acknowledged that any and all oral and written submissions from the pub
 
 ****
 
-### 8.3.10&nbsp;&nbsp;&nbsp;[(3.4)](</2026-07/2026-07-14 The 11th Meeting of the Planning and Environment Committee#34227-riverside-drive---oz-26053>) 227 Riverside Drive - OZ-26053 (Relates to Bill No. 272 and No. 287)
+### 8.3.10&nbsp;&nbsp;&nbsp;(3.4) 227 Riverside Drive - OZ-26053 (Relates to Bill No. 272 and No. 287)
 
 > Motion made by S. Lehman
 
@@ -1915,7 +1915,7 @@ it being acknowledged that any and all oral and written submissions from the pub
 
 ****
 
-### 8.3.11&nbsp;&nbsp;&nbsp;[(3.5)](</2026-07/2026-07-14 The 11th Meeting of the Planning and Environment Committee#35509-second-street---z-26057>) 509 Second Street - Z-26057 (Relates to Bill No. 288)
+### 8.3.11&nbsp;&nbsp;&nbsp;(3.5) 509 Second Street - Z-26057 (Relates to Bill No. 288)
 
 > Motion made by S. Lehman
 
@@ -1947,7 +1947,7 @@ it being acknowledged that any and all oral and written submissions from the pub
 
 ****
 
-### 8.3.6&nbsp;&nbsp;&nbsp;[(2.5)](</2026-07/2026-07-14 The 11th Meeting of the Planning and Environment Committee#25designation-under-part-iv-of-the-ontario-heritage-act-for-the-heritage-listed-property-at-471-nightingale-avenue>) Designation Under Part IV of the Ontario Heritage Act for the Heritage Listed Property at 471 Nightingale Avenue
+### 8.3.6&nbsp;&nbsp;&nbsp;(2.5) Designation Under Part IV of the Ontario Heritage Act for the Heritage Listed Property at 471 Nightingale Avenue
 
 > Motion made by S. Lehman
 
@@ -1978,7 +1978,7 @@ it being further noted that the delegation request from P. Malloy, with respect 
 
 ****
 
-### 8.3.12&nbsp;&nbsp;&nbsp;[(3.6)](</2026-07/2026-07-14 The 11th Meeting of the Planning and Environment Committee#361076-1080-commissioners-road-west-and-396-402-north-street--oz-26037>) 1076-1080 Commissioners Road West and 396-402 North Street - OZ-26037 (Relates to Bill No. 273 and No. 289)
+### 8.3.12&nbsp;&nbsp;&nbsp;(3.6) 1076-1080 Commissioners Road West and 396-402 North Street - OZ-26037 (Relates to Bill No. 273 and No. 289)
 
 > Motion made by S. Lehman
 
@@ -2152,7 +2152,7 @@ it being noted that the Municipal Council approves this application for the foll
 
 ****
 
-### 8.3.13&nbsp;&nbsp;&nbsp;[(3.7)](</2026-07/2026-07-14 The 11th Meeting of the Planning and Environment Committee#37755-765-785-and-815-wonderland-road-south---oz-26061>) 755-765, 785 and 815 Wonderland Road South - OZ-26061
+### 8.3.13&nbsp;&nbsp;&nbsp;(3.7) 755-765, 785 and 815 Wonderland Road South - OZ-26061
 
 At 7:29 PM, His Worship Mayor J. Morgan, places Councillor C. Rahman in the Chair. 
 
@@ -2205,7 +2205,7 @@ it being acknowledged that any and all oral and written submissions from the pub
 
 ****
 
-### 8.3.14&nbsp;&nbsp;&nbsp;[(3.8)](</2026-07/2026-07-14 The 11th Meeting of the Planning and Environment Committee#381454-fanshawe-park-road-east---block-2---39t-26502oz-25055>) 1454 Fanshawe Park Road East - Block 2 - 39T-26502/OZ-25055 (Relates to Bill No. 274 and No. 290)
+### 8.3.14&nbsp;&nbsp;&nbsp;(3.8) 1454 Fanshawe Park Road East - Block 2 - 39T-26502/OZ-25055 (Relates to Bill No. 274 and No. 290)
 
 > Motion made by S. Lehman
 
