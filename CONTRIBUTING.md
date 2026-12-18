@@ -106,4 +106,4 @@ Open an issue or reach out to the maintainers. We're happy to help you get start
 
 ## License
 
-By contributing, you agree that your contributions will be licensed under the [Peer Production License](./LICENSE).
+By contributing, you agree that your contributions will be licensed under the [GNU Affero General Public License v3.0 or later](./LICENSE).

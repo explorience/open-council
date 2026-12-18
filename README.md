@@ -213,4 +213,4 @@ Open Council is a community project with over **600 hours** of volunteer work be
 
 ## License
 
-This project is licensed under the [Peer Production License](./LICENSE) — a copyfarleft license that allows free use by individuals, cooperatives, and nonprofits, while requiring commercial entities to negotiate separate terms. See [LICENSE-FAQ.md](./LICENSE-FAQ.md) for details.
+This project is licensed under the [GNU Affero General Public License v3.0 or later](./LICENSE) (AGPL-3.0-or-later). See [LICENSE-FAQ.md](./LICENSE-FAQ.md) for what that means and why we chose it.
