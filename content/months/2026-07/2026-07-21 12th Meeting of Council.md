@@ -114,7 +114,7 @@ That Council convenes In Closed Session, from 1:22 PM to 2:26 PM.
 
 ## 5.1&nbsp;&nbsp;&nbsp;11th Meeting held on June 23, 2026
 
-[2026-06-23 Council Minutes](</2026-06/2026-06-23 - Council>)
+[2026-06-23 Council Minutes](</2026-06/2026-06-23 11th Meeting of Council>)
 
 > Motion made by S. Franke
 
@@ -283,7 +283,7 @@ That, pursuant to section 6.4 of the Council Procedure By-law, a change in order
 
 ## 8.4&nbsp;&nbsp;&nbsp;11th Report of the Community and Protective Services Committee
 
-[2026-07-13 CPSC Report](</2026-07/2026-07-13 11th Meeting of the Community and Protective Services Committee>)
+[2026-07-13 CPSC Report](</2026-07/2026-07-13 - Community and Protective Services Committee>)
 
 > Motion made by C. Rahman
 
@@ -351,7 +351,7 @@ That it BE NOTED that no pecuniary interests were disclosed.
 
 ****
 
-### 8.4.2&nbsp;&nbsp;&nbsp;[(2.1)](</2026-07/2026-07-13 11th Meeting of the Community and Protective Services Committee#21establishment-and-operation-of-hazardous-materials-team-in-support-of-province-of-ontarios-mutual-aid-plan>) Establishment and Operation of Hazardous Materials Team in Support of Province of Ontario’s Mutual Aid Plan (Relates to Bill No. 266)
+### 8.4.2&nbsp;&nbsp;&nbsp;(2.1) Establishment and Operation of Hazardous Materials Team in Support of Province of Ontario’s Mutual Aid Plan (Relates to Bill No. 266)
 
 > Motion made by C. Rahman
 
@@ -381,7 +381,7 @@ e) AUTHORIZE the City of London Fire Services to enter onto lands or premises th
 
 ****
 
-### 8.4.3&nbsp;&nbsp;&nbsp;[(2.2)](</2026-07/2026-07-13 11th Meeting of the Community and Protective Services Committee#22city-of-london-community-grants-program-capital-funding-allocations-2026>) City of London Community Grants Program: Capital Funding Allocations (2026)
+### 8.4.3&nbsp;&nbsp;&nbsp;(2.2) City of London Community Grants Program: Capital Funding Allocations (2026)
 
 > Motion made by C. Rahman
 
@@ -391,7 +391,7 @@ That, on the recommendation of the Deputy City Manager, Neighbourhood and Commun
 
 ****
 
-### 8.4.7&nbsp;&nbsp;&nbsp;[(4.1)](</2026-07/2026-07-13 11th Meeting of the Community and Protective Services Committee#416th-report-of-the-environmental-stewardship-and-action-community-advisory-committee>) 6th Report of the Environmental Stewardship and Action Community Advisory Committee
+### 8.4.7&nbsp;&nbsp;&nbsp;(4.1) 6th Report of the Environmental Stewardship and Action Community Advisory Committee
 
 > Motion made by C. Rahman
 
@@ -437,7 +437,7 @@ d) clauses 1.1, 3.1 and 5.1 BE RECEIVED.
 
 ****
 
-### 8.4.8&nbsp;&nbsp;&nbsp;[(4.2)](</2026-07/2026-07-13 11th Meeting of the Community and Protective Services Committee#42amendments-to-business-licensing-by-law-to-regulate-driving-school-instruction>) Amendments to Business Licensing By-Law to Regulate Driving School Instruction
+### 8.4.8&nbsp;&nbsp;&nbsp;(4.2) Amendments to Business Licensing By-Law to Regulate Driving School Instruction
 
 > Motion made by C. Rahman
 
@@ -525,7 +525,7 @@ it being further noted that communications from the following individuals, with 
 
 ****
 
-### 8.4.10&nbsp;&nbsp;&nbsp;[(4.4)](</2026-07/2026-07-13 11th Meeting of the Community and Protective Services Committee#44city-of-london-special-constable-program>) City of London Special Constable Program
+### 8.4.10&nbsp;&nbsp;&nbsp;(4.4) City of London Special Constable Program
 
 > Motion made by C. Rahman
 
@@ -787,7 +787,7 @@ The Council recesses at 5:00 PM and reconvenes at 5:16 PM.
 
 ****
 
-### 8.4.4&nbsp;&nbsp;&nbsp;[(2.4)](</2026-07/2026-07-13 11th Meeting of the Community and Protective Services Committee#24housing-stability-services-procurement-and-delivery-framework>) Housing Stability Services Procurement and Delivery Framework
+### 8.4.4&nbsp;&nbsp;&nbsp;(2.4) Housing Stability Services Procurement and Delivery Framework
 
 > Motion made by C. Rahman
 
@@ -907,7 +907,7 @@ it being noted that a communication from K. Morrison, Old East Village Business 
 
 ****
 
-### 8.4.5&nbsp;&nbsp;&nbsp;[(2.5)](</2026-07/2026-07-13 11th Meeting of the Community and Protective Services Committee#25child-care-and-early-years---engagement-of-auditor-services>) Child Care and Early Years - Engagement of Auditor Services (Relates to Bill No. 267)
+### 8.4.5&nbsp;&nbsp;&nbsp;(2.5) Child Care and Early Years - Engagement of Auditor Services (Relates to Bill No. 267)
 
 > Motion made by C. Rahman
 
@@ -943,7 +943,7 @@ b) DELEGATE the Deputy City Manager, Social and Health Development and the City 
 
 ****
 
-### 8.4.6&nbsp;&nbsp;&nbsp;[(2.3)](</2026-07/2026-07-13 11th Meeting of the Community and Protective Services Committee#23proposed-winter-response-for-2026-2027>) Proposed Winter Response for 2026-2027
+### 8.4.6&nbsp;&nbsp;&nbsp;(2.3) Proposed Winter Response for 2026-2027
 
 > Motion made by J. Pribil
 
@@ -998,7 +998,7 @@ it being noted that communications from K. Morrison, Old East Village Business I
 
 ****
 
-### 8.4.9&nbsp;&nbsp;&nbsp;[(4.3)](</2026-07/2026-07-13 11th Meeting of the Community and Protective Services Committee#43pilot-program-for-air-conditioning-support-for-low-income-seniors>) Pilot Program for Air Conditioning Support for Low-Income Seniors
+### 8.4.9&nbsp;&nbsp;&nbsp;(4.3) Pilot Program for Air Conditioning Support for Low-Income Seniors
 
 At 5:45 PM, Deputy Mayor S. Lewis leaves the meeting.
 
@@ -1114,7 +1114,7 @@ it being noted that communications from D. Ronson and N. Fraser, with respect to
 
 ****
 
-### 8.4.11&nbsp;&nbsp;&nbsp;[(4.5)](</2026-07/2026-07-13 11th Meeting of the Community and Protective Services Committee#45by-law-enforcement-administrative-fees>) By-law Enforcement Administrative Fees
+### 8.4.11&nbsp;&nbsp;&nbsp;(4.5) By-law Enforcement Administrative Fees
 
 > Motion made by C. Rahman
 
@@ -1678,7 +1678,7 @@ it being acknowledged that any and all oral and written submissions from the pub
 
 ## 8.3&nbsp;&nbsp;&nbsp;11th Report of the Planning and Environment Committee
 
-[2026-07-14 PEC Report](</2026-07/2026-07-14 - Planning and Environment Committee>)
+[2026-07-14 PEC Report](</2026-07/2026-07-14 The 11th Meeting of the Planning and Environment Committee>)
 
 > Motion made by S. Lehman
 
@@ -1717,7 +1717,7 @@ That it BE NOTED that no pecuniary interests were disclosed.
 
 ****
 
-### 8.3.2&nbsp;&nbsp;&nbsp;(2.2) Amendment to Heritage Designating By-law by Lambeth Health Organization Inc. for 4402 Colonel Talbot Road
+### 8.3.2&nbsp;&nbsp;&nbsp;[(2.2)](</2026-07/2026-07-14 The 11th Meeting of the Planning and Environment Committee#22amendment-to-heritage-designating-by-law-by-lambeth-health-organization-inc-for-4402-colonel-talbot-road>) Amendment to Heritage Designating By-law by Lambeth Health Organization Inc. for 4402 Colonel Talbot Road
 
 > Motion made by S. Lehman
 
@@ -1735,7 +1735,7 @@ it being further noted that should the property owner appeal to the passage of t
 
 ****
 
-### 8.3.3&nbsp;&nbsp;&nbsp;(2.1) Development Security Modernization (Relates to Bill No. 277)
+### 8.3.3&nbsp;&nbsp;&nbsp;[(2.1)](</2026-07/2026-07-14 The 11th Meeting of the Planning and Environment Committee#21development-security-modernization>) Development Security Modernization (Relates to Bill No. 277)
 
 > Motion made by S. Lehman
 
@@ -1747,7 +1747,7 @@ it being further noted that the delegation request from M. Wallace, London Devel
 
 ****
 
-### 8.3.4&nbsp;&nbsp;&nbsp;(2.3) Designation Under Part IV of the Ontario Heritage Act for the Heritage Listed Property at 26 Erie Avenue
+### 8.3.4&nbsp;&nbsp;&nbsp;[(2.3)](</2026-07/2026-07-14 The 11th Meeting of the Planning and Environment Committee#23designation-under-part-iv-of-the-ontario-heritage-act-for-the-heritage-listed-property-at-26-erie-avenue>) Designation Under Part IV of the Ontario Heritage Act for the Heritage Listed Property at 26 Erie Avenue
 
 > Motion made by S. Lehman
 
@@ -1763,7 +1763,7 @@ it being noted that should an appeal to the Municipal Council’s notice of inte
 
 ****
 
-### 8.3.5&nbsp;&nbsp;&nbsp;(2.4) Designation Under Part IV of the Ontario Heritage Act for the Heritage Listed Property at 242 Huron Street
+### 8.3.5&nbsp;&nbsp;&nbsp;[(2.4)](</2026-07/2026-07-14 The 11th Meeting of the Planning and Environment Committee#24designation-under-part-iv-of-the-ontario-heritage-act-for-the-heritage-listed-property-at-242-huron-street>) Designation Under Part IV of the Ontario Heritage Act for the Heritage Listed Property at 242 Huron Street
 
 > Motion made by S. Lehman
 
@@ -1783,7 +1783,7 @@ it being acknowledged that any and all oral and written submissions from the pub
 
 ****
 
-### 8.3.7&nbsp;&nbsp;&nbsp;(3.1) 6th Report of the Community Advisory Committee on Planning
+### 8.3.7&nbsp;&nbsp;&nbsp;[(3.1)](</2026-07/2026-07-14 The 11th Meeting of the Planning and Environment Committee#316th-report-of-the-community-advisory-committee-on-planning>) 6th Report of the Community Advisory Committee on Planning
 
 > Motion made by S. Lehman
 
@@ -1797,7 +1797,7 @@ it being further noted that the delegation request from J.M. Metraillier, Chair,
 
 ****
 
-### 8.3.8&nbsp;&nbsp;&nbsp;(3.2) Draft Neighbourhood Plans and Guidelines - O-25116
+### 8.3.8&nbsp;&nbsp;&nbsp;[(3.2)](</2026-07/2026-07-14 The 11th Meeting of the Planning and Environment Committee#32draft-neighbourhood-plans-and-guidelines---o-25116>) Draft Neighbourhood Plans and Guidelines - O-25116
 
 > Motion made by S. Lehman
 
@@ -1813,7 +1813,7 @@ it being acknowledged that any and all oral and written submissions from the pub
 
 ****
 
-### 8.3.9&nbsp;&nbsp;&nbsp;(3.3) Southwest Area Secondary Plan (SWAP) Detailed Review - OZ-25029 (Relates to Bill No. 271 and No. 286)
+### 8.3.9&nbsp;&nbsp;&nbsp;[(3.3)](</2026-07/2026-07-14 The 11th Meeting of the Planning and Environment Committee#33southwest-area-secondary-plan-swap-detailed-review---oz-25029>) Southwest Area Secondary Plan (SWAP) Detailed Review - OZ-25029 (Relates to Bill No. 271 and No. 286)
 
 > Motion made by S. Lehman
 
@@ -1877,7 +1877,7 @@ it being acknowledged that any and all oral and written submissions from the pub
 
 ****
 
-### 8.3.10&nbsp;&nbsp;&nbsp;(3.4) 227 Riverside Drive - OZ-26053 (Relates to Bill No. 272 and No. 287)
+### 8.3.10&nbsp;&nbsp;&nbsp;[(3.4)](</2026-07/2026-07-14 The 11th Meeting of the Planning and Environment Committee#34227-riverside-drive---oz-26053>) 227 Riverside Drive - OZ-26053 (Relates to Bill No. 272 and No. 287)
 
 > Motion made by S. Lehman
 
@@ -1915,7 +1915,7 @@ it being acknowledged that any and all oral and written submissions from the pub
 
 ****
 
-### 8.3.11&nbsp;&nbsp;&nbsp;(3.5) 509 Second Street - Z-26057 (Relates to Bill No. 288)
+### 8.3.11&nbsp;&nbsp;&nbsp;[(3.5)](</2026-07/2026-07-14 The 11th Meeting of the Planning and Environment Committee#35509-second-street---z-26057>) 509 Second Street - Z-26057 (Relates to Bill No. 288)
 
 > Motion made by S. Lehman
 
@@ -1947,7 +1947,7 @@ it being acknowledged that any and all oral and written submissions from the pub
 
 ****
 
-### 8.3.6&nbsp;&nbsp;&nbsp;(2.5) Designation Under Part IV of the Ontario Heritage Act for the Heritage Listed Property at 471 Nightingale Avenue
+### 8.3.6&nbsp;&nbsp;&nbsp;[(2.5)](</2026-07/2026-07-14 The 11th Meeting of the Planning and Environment Committee#25designation-under-part-iv-of-the-ontario-heritage-act-for-the-heritage-listed-property-at-471-nightingale-avenue>) Designation Under Part IV of the Ontario Heritage Act for the Heritage Listed Property at 471 Nightingale Avenue
 
 > Motion made by S. Lehman
 
@@ -1978,7 +1978,7 @@ it being further noted that the delegation request from P. Malloy, with respect 
 
 ****
 
-### 8.3.12&nbsp;&nbsp;&nbsp;(3.6) 1076-1080 Commissioners Road West and 396-402 North Street - OZ-26037 (Relates to Bill No. 273 and No. 289)
+### 8.3.12&nbsp;&nbsp;&nbsp;[(3.6)](</2026-07/2026-07-14 The 11th Meeting of the Planning and Environment Committee#361076-1080-commissioners-road-west-and-396-402-north-street--oz-26037>) 1076-1080 Commissioners Road West and 396-402 North Street - OZ-26037 (Relates to Bill No. 273 and No. 289)
 
 > Motion made by S. Lehman
 
@@ -2152,7 +2152,7 @@ it being noted that the Municipal Council approves this application for the foll
 
 ****
 
-### 8.3.13&nbsp;&nbsp;&nbsp;(3.7) 755-765, 785 and 815 Wonderland Road South - OZ-26061
+### 8.3.13&nbsp;&nbsp;&nbsp;[(3.7)](</2026-07/2026-07-14 The 11th Meeting of the Planning and Environment Committee#37755-765-785-and-815-wonderland-road-south---oz-26061>) 755-765, 785 and 815 Wonderland Road South - OZ-26061
 
 At 7:29 PM, His Worship Mayor J. Morgan, places Councillor C. Rahman in the Chair. 
 
@@ -2205,7 +2205,7 @@ it being acknowledged that any and all oral and written submissions from the pub
 
 ****
 
-### 8.3.14&nbsp;&nbsp;&nbsp;(3.8) 1454 Fanshawe Park Road East - Block 2 - 39T-26502/OZ-25055 (Relates to Bill No. 274 and No. 290)
+### 8.3.14&nbsp;&nbsp;&nbsp;[(3.8)](</2026-07/2026-07-14 The 11th Meeting of the Planning and Environment Committee#381454-fanshawe-park-road-east---block-2---39t-26502oz-25055>) 1454 Fanshawe Park Road East - Block 2 - 39T-26502/OZ-25055 (Relates to Bill No. 274 and No. 290)
 
 > Motion made by S. Lehman
 

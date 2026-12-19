@@ -95,7 +95,7 @@ That, pursuant to section 27.6 of the Council Procedure By-law, a change in orde
 
 ## 2.2&nbsp;&nbsp;&nbsp;Limiting Distance (No-Build) Agreement between the Corporation of the City of London and the owners of 725 Baransway Drive
 
-[2026-12-01 (2.2) Staff Report - Limiting Distance (No-Build) Agreement - 725 Baransway](<https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=128000>)
+[2026-12-01 (2.2) Staff Report - Limiting Distance (No-Build) Agreement - 725 Baransway](<https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=128223>)
 
 > Moved by A. Hopkins
 
@@ -115,7 +115,7 @@ b)    the proposed by-law as appended to the above-noted staff report BE INTRO
 
 ## 2.3&nbsp;&nbsp;&nbsp;Quarterly Building Division Report - Q3 2026
 
-[2026-12-01 (2.3) Staff Report - Quarterly Building Divisions Report  Q3 2026](<https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=127981>)
+[2026-12-01 (2.3) Staff Report - Quarterly Building Divisions Report  Q3 2026](<https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=128204>)
 
 > Moved by A. Hopkins
 
@@ -129,7 +129,7 @@ That on the recommendation of the Deputy City Manager, Housing and Community Gro
 
 ## 2.6&nbsp;&nbsp;&nbsp;Designation of the Property at 365 St. James Street
 
-[2026-12-01 (2.6) Staff Report - 365 St. James Street Designation](<https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=127995>)
+[2026-12-01 (2.6) Staff Report - 365 St. James Street Designation](<https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=128218>)
 
 > Moved by A. Hopkins
 
@@ -149,7 +149,7 @@ it being noted that should an appeal to the Municipal Council’s notice of inte
 
 ## 2.4&nbsp;&nbsp;&nbsp;Designation of the Property at 33 Bromleigh Avenue
 
-[2026-12-01 (2.4) Staff Report - 33 Bromleigh Avenue Designation](<https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=127998>)
+[2026-12-01 (2.4) Staff Report - 33 Bromleigh Avenue Designation](<https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=128221>)
 
 > Moved by A. Hopkins
 
@@ -258,7 +258,7 @@ That the delegation request from J. Davison, as appended to the added agenda, be
 
 ## 2.5&nbsp;&nbsp;&nbsp;Designation of the Property at 534 Huron Street
 
-[2026-12-01 (2.5) Staff Report - 534 Huron Street Designation](<https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=127983>)
+[2026-12-01 (2.5) Staff Report - 534 Huron Street Designation](<https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=128206>)
 
 > Moved by S. Lewis
 
@@ -276,7 +276,7 @@ it being noted that the Planning and Environment Committee received the followin
 
 -    a communication dated November 2, 2026, from A. Isaacs; and, 
 
--    a communication dated November 27, 2026, from K. Krose, SWOM Public Affairs; 
+-    a communication dated November 27, 2026, from K. Krose, SWON Public Affairs; 
 
 
 
@@ -317,7 +317,7 @@ That the delegation request from  P. Lawrence and Rabbi C. Clarke, as appended 
 
 ## 2.7&nbsp;&nbsp;&nbsp;Designation of the Property at 11 Wellington Crescent
 
-[2026-12-01 (2.7) Staff Report - 11 Wellington Crescent Designation](<https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=127996>)
+[2026-12-01 (2.7) Staff Report - 11 Wellington Crescent Designation](<https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=128219>)
 
 > Moved by S. Lewis
 
@@ -371,7 +371,7 @@ That the delegation request from A. Porzecanski, as appended to the agenda, to b
 
 ## 2.1&nbsp;&nbsp;&nbsp;Housing Accelerator Fund - 2026 Annual Update
 
-[2026-12-01 (2.1) Staff Report - Housing Accelerator Fund  2026 Annual Update](<https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=127994>)
+[2026-12-01 (2.1) Staff Report - Housing Accelerator Fund  2026 Annual Update](<https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=128217>)
 
 > Moved by S. Lewis
 
@@ -415,7 +415,7 @@ it being noted that the Planning and Environment Committee received the followin
 
 -    a communication dated November 27, 2026, from J. Zaifman, London Home Builders' Association; 
 
--    a communication dated November 27, 2026, from K. Krose, SWOM Public Affairs; and, 
+-    a communication dated November 27, 2026, from K. Krose, SWON Public Affairs; and, 
 
 -    a communication dated November 27, 2026, from S. Farhi, Farhi Holdings Inc.
 
@@ -436,7 +436,7 @@ it being noted that the Planning and Environment Committee received the followin
 
 ## 3.1&nbsp;&nbsp;&nbsp;10th Report of the Community Advisory Committee on Planning
 
-[2026-11-19 CACP Report](<https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=128001>)
+[2026-11-19 CACP Report](<https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=128224>)
 
 > Moved by S. Lewis
 
@@ -459,7 +459,7 @@ That the 10th Report of the Community Advisory Committee on Planning from it’s
 
 ## 3.2&nbsp;&nbsp;&nbsp;Demolition Request - 183 King Street
 
-[2026-12-01 (3.2) Staff Report - 183 King Street](<https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=127999>)
+[2026-12-01 (3.2) Staff Report - 183 King Street](<https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=128222>)
 
 > Moved by S. Lewis
 
@@ -577,7 +577,7 @@ Motion to close the public participation meeting.
 
 ## 3.3&nbsp;&nbsp;&nbsp;925-955 Catalpa Square - Z-26116 
 
-[2026-12-01 (3.3) Staff Report - 925-955 Catalpa Square -  Z-26116](<https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=127986>)
+[2026-12-01 (3.3) Staff Report - 925-955 Catalpa Square -  Z-26116](<https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=128209>)
 
 > Moved by A. Hopkins
 
@@ -661,7 +661,7 @@ Motion to close the public participation meeting.
 
 ## 3.4&nbsp;&nbsp;&nbsp;219 Commissioners Road West - Z-26107 
 
-[2026-12-01 (3.4) Staff Report - 219 Commissioners Rd W - Z-26107](<https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=127984>)
+[2026-12-01 (3.4) Staff Report - 219 Commissioners Rd W - Z-26107](<https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=128207>)
 
 > Moved by A. Hopkins
 
@@ -751,7 +751,7 @@ Motion to close the public participation meeting.
 
 ## 3.5&nbsp;&nbsp;&nbsp;300 Reynolds Road - Z-26117 
 
-[2026-12-01 (3.5) Staff Report - 300 Reynolds Rd - Z-26117](<https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=127988>)
+[2026-12-01 (3.5) Staff Report - 300 Reynolds Rd - Z-26117](<https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=128211>)
 
 > Moved by S. Lewis
 
@@ -831,7 +831,7 @@ Motion to close the public participation meeting.
 
 ## 3.6&nbsp;&nbsp;&nbsp;280 and 284 St. James Street - Z-26122
 
-[2026-12-01 (3.6) Staff Report - 280  284 St James Street - Z-26122](<https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=127990>)
+[2026-12-01 (3.6) Staff Report - 280  284 St James Street - Z-26122](<https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=128213>)
 
 > Moved by A. Hopkins
 
@@ -910,7 +910,7 @@ Motion to close the public participation meeting.
 
 ## 3.7&nbsp;&nbsp;&nbsp;1579-1589 Fanshawe Park Road East - Z-26080 
 
-[2026-12-01 (3.7) Staff Report - 1579-1589 Fanshawe Park Road East - Z-26080](<https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=127989>)
+[2026-12-01 (3.7) Staff Report - 1579-1589 Fanshawe Park Road East - Z-26080](<https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=128212>)
 
 > Moved by S. Lewis
 
@@ -1003,7 +1003,7 @@ Motion to close the public participation meeting.
 
 ## 3.8&nbsp;&nbsp;&nbsp;1845 Blue Heron Drive - Z-26119 
 
-[2026-12-01 (3.8) Staff Report - 1845 Blue Heron Drive](<https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=127997>)
+[2026-12-01 (3.8) Staff Report - 1845 Blue Heron Drive](<https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=128220>)
 
 That, on the recommendation of the Director, Planning and Development, the following actions be taken with respect to the application of Litera Group relating to the property located at 1845 Blue Heron Drive:
 
@@ -1161,7 +1161,7 @@ Motion to close the public participation meeting.
 
 ## 3.9&nbsp;&nbsp;&nbsp;1992 Fanshawe Park Road West - TZ-26101 
 
-[2026-12-01 (3.9) 1992 Fanshawe Park Road West - TZ-26101](<https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=127992>)
+[2026-12-01 (3.9) 1992 Fanshawe Park Road West - TZ-26101](<https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=128215>)
 
 > Moved by A. Hopkins
 
@@ -1239,7 +1239,7 @@ Motion to close the public participation meeting.
 
 ## 3.10&nbsp;&nbsp;&nbsp;1355, 1425 and 1435 Oxford Street West - Z-26121
 
-[2026-12-01 (3.10) Staff Report - 1355 1425  1435 Oxford Street West Z-26121](<https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=127987>)
+[2026-12-01 (3.10) Staff Report - 1355 1425  1435 Oxford Street West Z-26121](<https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=128210>)
 
 > Moved by A. Hopkins
 
@@ -1320,7 +1320,7 @@ Motion to close the public participation meeting.
 
 ## 3.11&nbsp;&nbsp;&nbsp;785, 795 and 805 Southdale Road West - Z-26113 
 
-[2026-12-01 (3.11) Staff Report - 785 795  805 Southdale Road West Z-26113](<https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=127985>)
+[2026-12-01 (3.11) Staff Report - 785 795  805 Southdale Road West Z-26113](<https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=128208>)
 
 > Moved by S. Lewis
 
@@ -1407,7 +1407,7 @@ Motion to close the public participation meeting.
 
 ## 3.12&nbsp;&nbsp;&nbsp;464 Springbank Drive - Z-26118 
 
-[2026-12-01 (3.12) Staff Report - 464 Springbank Drive](<https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=127993>)
+[2026-12-01 (3.12) Staff Report - 464 Springbank Drive](<https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=128216>)
 
 > Moved by S. Lewis
 
@@ -1498,7 +1498,7 @@ Motion to close the public participation meeting.
 
 ## 3.13&nbsp;&nbsp;&nbsp;954 Gainsborough Road - Z-26089 
 
-[2026-12-01 (3.13) Staff Report - 954 Gainsborough Rd - Z-26089](<https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=127991>)
+[2026-12-01 (3.13) Staff Report - 954 Gainsborough Rd - Z-26089](<https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=128214>)
 
 > Moved by S. Lewis
 
@@ -1577,7 +1577,7 @@ Motion to close the public participation meeting.
 
 ## 3.14&nbsp;&nbsp;&nbsp;1454 Fanshawe Park Road East - Block, 1, 3 and 4 - OZ-26056 
 
-[2026-12-01 (3.14) Staff Report - 1454 Fanshawe Park Road East (Block 1 3 and 4) - OZ26056](<https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=127982>)
+[2026-12-01 (3.14) Staff Report - 1454 Fanshawe Park Road East (Block 1 3 and 4) - OZ26056](<https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=128205>)
 
 That the application dated December 1, 2026, from Drewlo Holdings Inc. related to the property at1454 Fanshawe Park Road East – Blocks 1, 3 and 4, BE REFERRED to a future meeting of the Planning and Environment Committee meeting, no later than Q1 2027, to allow for further discussion with respect to appropriate height and ground floor uses in the shopping area place type, parkland, and intensification.; 
 
@@ -1693,7 +1693,7 @@ Motion to close the public participation meeting.
 
 ## 4.1&nbsp;&nbsp;&nbsp;(ADDED) Re-Think Zoning Project - Deputy Mayor C. Rahman 
 
-[(ADDED) 2026-12-01 - Motion - C. Rahman - Rethink Zoning](<https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=128002>)
+[(ADDED) 2026-12-01 - Motion - C. Rahman - Rethink Zoning](<https://pub-london.escribemeetings.com/filestream.ashx?DocumentId=128225>)
 
 > Moved by T. Cull
 
