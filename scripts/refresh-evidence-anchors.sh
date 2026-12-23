@@ -109,7 +109,7 @@ dupes="$(grep -rc '^## Votes$' content/months | awk -F: '$NF>1' | wc -l | tr -d 
 [ "$dupes" = 0 ] || fail "$dupes meeting pages have more than one Votes section"
 # An anchor is "retired" when its motion is no longer in the vote data. That
 # only breaks a link if the anchor was already live on main.
-retired="$(git show "$main_sha:data/votes/_motion-anchors.json" 2>/dev/null | python3 -c '
+retired="$({ git show "$main_sha:data/votes/_motion-anchors.json" 2>/dev/null || true; } | python3 -c '
 import json, sys
 now = json.load(open("data/votes/_motion-anchors.json"))
 raw = sys.stdin.read()
