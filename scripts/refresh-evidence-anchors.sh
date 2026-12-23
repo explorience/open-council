@@ -17,8 +17,8 @@
 #      with per-motion anchors on every meeting page, and
 #      scripts/election/generate-hub-pages.ts.
 #   3. Checks the result: no conflict markers, no page with two Votes
-#      sections, no anchor retired, tests pass, and the vote data records
-#      every name after "RECUSED:" as a recusal
+#      sections, no anchor that is live on main retired, tests pass, and no
+#      roll call with a fused "RECUSED:" is published without its recusal
 #      (scripts/verify-recused-read.py).
 #   4. Commits the merge. It never pushes.
 #
@@ -62,7 +62,12 @@ if git merge-base --is-ancestor "$main_sha" HEAD; then
   merging=0
 else
   merging=1
-  git merge --no-ff --no-commit "$MAIN_REF" >/dev/null 2>&1 || true
+  git merge --no-ff --no-commit "$MAIN_REF" >/dev/null 2>"$(git rev-parse --git-dir)/refresh-merge.err" || true
+  if ! git rev-parse -q --verify MERGE_HEAD >/dev/null; then
+    cat "$(git rev-parse --git-dir)/refresh-merge.err" >&2
+    echo "git refused to start the merge (see above). Nothing was changed." >&2
+    exit 1
+  fi
   bad=""
   while IFS= read -r f; do
     [ -z "$f" ] && continue
@@ -102,9 +107,18 @@ if git grep -n -E '^(<<<<<<<|>>>>>>>) ' -- content data/votes >/dev/null 2>&1 ||
 fi
 dupes="$(grep -rc '^## Votes$' content/months | awk -F: '$NF>1' | wc -l | tr -d ' ')"
 [ "$dupes" = 0 ] || fail "$dupes meeting pages have more than one Votes section"
-retired="$(node -e 'const m=require("./data/votes/_motion-anchors.json");const r=m.retired;console.log(Array.isArray(r)?r.length:(r&&typeof r==="object"?Object.keys(r).length:0))')"
-[ "$retired" = 0 ] || fail "$retired anchors were retired (links to them would break); read data/votes/_motion-anchors.json"
-echo "No conflict markers, no doubled Votes sections, no retired anchors."
+# An anchor is "retired" when its motion is no longer in the vote data. That
+# only breaks a link if the anchor was already live on main.
+retired="$(git show "$main_sha:data/votes/_motion-anchors.json" 2>/dev/null | python3 -c '
+import json, sys
+now = json.load(open("data/votes/_motion-anchors.json"))
+raw = sys.stdin.read()
+live_on_main = {(a["meetingSlug"], a["anchorId"]) for a in json.loads(raw)["anchors"]} if raw.strip() else set()
+gone = [a for a in now.get("retired", []) if (a["meetingSlug"], a["anchorId"]) in live_on_main]
+print(len(gone), len(now.get("retired", [])))
+')"
+[ "${retired%% *}" = 0 ] || fail "${retired%% *} anchors that are live on main were retired (links to them would break); read data/votes/_motion-anchors.json"
+echo "No conflict markers, no doubled Votes sections. Anchors retired: ${retired##* } in all, 0 of them live on main."
 
 say "Tests (local files only; not the live chat tests)"
 npx tsx --test lib/councillors/*.test.ts lib/meetings/*.test.ts lib/votes/*.test.ts scripts/*.test.ts scripts/election/*.test.ts 2>&1 | tail -9 | tee /dev/stderr | grep -q '^# fail 0$' || fail "tests failed"
@@ -122,7 +136,7 @@ fi
 [ "$RECUSED_CHECK" = "report" ] && { printf '\nDRY RUN finished, all checks passed. Nothing committed. To undo: git reset --hard HEAD\n'; exit 0; }
 
 say "Committing"
-git add -A -- content data
+git add -u -- content data
 if [ "$merging" = 1 ]; then
   git commit -q -m "Merge main ($(git rev-parse --short "$main_sha")) and regenerate Votes sections with anchors" -m "Made by scripts/refresh-evidence-anchors.sh. Generated files taken from main, then add-votes-to-pages.ts and generate-hub-pages.ts re-run. All checks passed, including the RECUSED check."
 elif ! git diff --cached --quiet; then
