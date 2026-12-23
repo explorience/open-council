@@ -143,7 +143,14 @@ function isOneSidedTally(m: Motion): boolean {
  * position — drop the motion rather than let a bucket silently win. */
 function hasRosterConflict(m: Motion): boolean {
   const seen = new Set<string>();
-  for (const bucket of [m.yeas, m.nays, m.recuse, m.absent, m.abstain, m.other]) {
+  for (const bucket of [
+    m.yeas,
+    m.nays,
+    m.recuse,
+    m.absent,
+    m.abstain,
+    m.other,
+  ]) {
     for (const name of bucket) {
       if (seen.has(name)) return true;
       seen.add(name);
@@ -161,7 +168,9 @@ function isAppointmentBallot(m: Motion): boolean {
 
 /** Same as generate-stances.ts's extractResultTally: parse the "(N to M)"
  * tally out of a motion's own result string. */
-function extractResultTally(resultText: string): { yea: number; nay: number } | null {
+function extractResultTally(
+  resultText: string,
+): { yea: number; nay: number } | null {
   const m = resultText.match(/\((\d+)\s*(?:to|[-–—])\s*(\d+)\)/i);
   return m ? { yea: Number(m[1]), nay: Number(m[2]) } : null;
 }
@@ -220,8 +229,30 @@ function slugifyEvidenceUrl(rawUrl: string): string {
 
 function truncateTitle(raw: string): string {
   const t = (raw ?? "").trim();
-  // Hard cut, no ellipsis — per spec.
-  return t.length <= 80 ? t : t.slice(0, 80);
+  // Still at most 80 characters, but a cut title now ends in an ellipsis
+  // so a reader can tell it was shortened (PR question 9; the spec's
+  // original rule was a bare hard cut).
+  return t.length <= 80 ? t : t.slice(0, 79).trimEnd() + "\u2026";
+}
+
+/**
+ * Publish guard: when the minutes print a tally ("Motion Passed (3 to 2)")
+ * and the names we could attribute do not add up to it, the roll call was
+ * not read in full (for example, a voter the name registry does not know
+ * yet is dropped). Such a vote must not go on the wall with a wrong split,
+ * so it is held back and counted in `heldBack` until the source data is
+ * repaired and this generator is re-run.
+ */
+function tallyDisagrees(m: Motion): boolean {
+  const tally = extractResultTally(m.result);
+  if (!tally) return false;
+  return tally.yea !== m.yeas.length || tally.nay !== m.nays.length;
+}
+
+/** Minutes say the vote was split (both sides non-zero) by their own tally. */
+function minutedAsSplit(m: Motion): boolean {
+  const tally = extractResultTally(m.result);
+  return !!tally && tally.yea > 0 && tally.nay > 0;
 }
 
 async function main() {
@@ -243,15 +274,22 @@ async function main() {
     }
   }
 
-  const divided = motionsFile.motions.filter(
+  const candidates = motionsFile.motions.filter(
     (m) =>
       !m.procedural &&
-      !m.unanimous &&
       m.date >= CUTOFF_DATE &&
-      !isOneSidedTally(m) &&
       !hasRosterConflict(m) &&
       !isAppointmentBallot(m),
   );
+  // Held back: the minutes record a split vote, but the names read from the
+  // roll call do not add up to the minuted tally. Counted, never shown.
+  const heldBackMotions = candidates.filter(
+    (m) => minutedAsSplit(m) && tallyDisagrees(m),
+  );
+  const divided = candidates.filter(
+    (m) => !m.unanimous && !isOneSidedTally(m) && !tallyDisagrees(m),
+  );
+  const heldBackDates = heldBackMotions.map((m) => m.date).sort();
 
   const withSortKey = divided.map((m) => {
     const yea = m.yeas.length;
@@ -284,6 +322,8 @@ async function main() {
   const output = {
     cutoffDate: CUTOFF_DATE,
     recordCount: records.length,
+    heldBack: heldBackMotions.length,
+    heldBackSince: heldBackDates[0] ?? null,
     records,
   };
 
@@ -293,6 +333,12 @@ async function main() {
     `Wrote ${records.length} division-wall records (since ${CUTOFF_DATE}) -> ` +
       `${path.relative(REPO_ROOT, OUT_PATH)} at ${new Date().toISOString()}`,
   );
+  if (heldBackMotions.length > 0) {
+    console.log(
+      `Held back ${heldBackMotions.length} split vote(s) whose named votes do not add up to the minuted tally ` +
+        `(earliest ${heldBackDates[0]}, latest ${heldBackDates[heldBackDates.length - 1]}).`,
+    );
+  }
 }
 
 main().catch((err) => {

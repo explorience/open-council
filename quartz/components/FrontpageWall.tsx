@@ -1,21 +1,25 @@
-import fs from "fs"
-import path from "path"
-import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } from "./types"
-import { filterRealMeetingFiles } from "../../lib/meetings/filter-real-meetings.js"
-import { committees, councillors } from "./data/roster.js"
+import fs from "fs";
+import path from "path";
+import {
+  QuartzComponent,
+  QuartzComponentConstructor,
+  QuartzComponentProps,
+} from "./types";
+import { filterRealMeetingFiles } from "../../lib/meetings/filter-real-meetings.js";
+import { committees, councillors } from "./data/roster.js";
 import {
   type DivisionWallFile,
   type DivisionWallRecord,
   decidedByTwoOrFewer,
   deriveClosest20,
   formatWallDate,
-} from "./util/divisionWall.js"
-import style from "./styles/frontpageWall.scss"
+} from "./util/divisionWall.js";
+import style from "./styles/frontpageWall.scss";
 // @ts-ignore
-import script from "./scripts/frontpageWall.inline"
+import script from "./scripts/frontpageWall.inline";
 
 export interface FrontpageWallOptions {
-  assistantQuestions: string[]
+  assistantQuestions: string[];
 }
 
 const defaultOptions: FrontpageWallOptions = {
@@ -24,7 +28,7 @@ const defaultOptions: FrontpageWallOptions = {
     "How did my councillor vote on housing?",
     "Show me the closest votes this year",
   ],
-}
+};
 
 // Read once at module load (Quartz build runs this module exactly once
 // per build, same lifetime as any other component's imports) rather than
@@ -33,19 +37,30 @@ const defaultOptions: FrontpageWallOptions = {
 // rest of the homepage (chat, dashboard, explorer, nav) must still work
 // even if `npm run generate:frontpage` hasn't been run yet.
 function loadWallData(): DivisionWallFile {
-  const dataPath = path.join(process.cwd(), "data", "frontpage", "division-wall.json")
+  const dataPath = path.join(
+    process.cwd(),
+    "data",
+    "frontpage",
+    "division-wall.json",
+  );
   try {
-    const raw = fs.readFileSync(dataPath, "utf-8")
-    return JSON.parse(raw) as DivisionWallFile
+    const raw = fs.readFileSync(dataPath, "utf-8");
+    return JSON.parse(raw) as DivisionWallFile;
   } catch (err) {
     console.warn(
       `[FrontpageWall] Could not read ${dataPath} (run "npm run generate:frontpage" first) - rendering an empty wall. ${err}`,
-    )
-    return { cutoffDate: "", recordCount: 0, records: [] }
+    );
+    return {
+      cutoffDate: "",
+      recordCount: 0,
+      heldBack: 0,
+      heldBackSince: null,
+      records: [],
+    };
   }
 }
 
-const wallFile = loadWallData()
+const wallFile = loadWallData();
 
 // Escapes "<" so a title containing a literal "<" (or, in principle, a
 // "</script>" sequence) can never be misread as markup — <
@@ -63,23 +78,44 @@ const wallFile = loadWallData()
 // the parse error). dangerouslySetInnerHTML bypasses that escaping so
 // the real JSON bytes reach the browser unchanged.
 function safeJsonScript(data: unknown): string {
-  return JSON.stringify(data).replace(/</g, "\\u003c")
+  return JSON.stringify(data).replace(/</g, "\\u003c");
 }
 
 export default ((userOpts?: Partial<FrontpageWallOptions>) => {
-  const FrontpageWall: QuartzComponent = ({ allFiles }: QuartzComponentProps) => {
-    const opts = { ...defaultOptions, ...userOpts }
-    const records: DivisionWallRecord[] = wallFile.records
-    const wallCount = records.length
-    const twoOrFewer = decidedByTwoOrFewer(records)
-    const closest20 = deriveClosest20(records)
-    const cutoffYear = wallFile.cutoffDate ? wallFile.cutoffDate.slice(0, 4) : "2023"
+  const FrontpageWall: QuartzComponent = ({
+    allFiles,
+  }: QuartzComponentProps) => {
+    const opts = { ...defaultOptions, ...userOpts };
+    const records: DivisionWallRecord[] = wallFile.records;
+    const wallCount = records.length;
+    const twoOrFewer = decidedByTwoOrFewer(records);
+    const closest20 = deriveClosest20(records);
+    const cutoffYear = wallFile.cutoffDate
+      ? wallFile.cutoffDate.slice(0, 4)
+      : "2023";
 
     // Ghost numeral = total REAL meetings on file, not the divided-vote
     // count — same pairing the approved prototype used, and the same
     // real derivation DashboardView's "Meetings" stat card uses (no
     // second count that can drift from it).
-    const totalMeetings = filterRealMeetingFiles(allFiles).length
+    const realMeetings = filterRealMeetingFiles(allFiles);
+    const totalMeetings = realMeetings.length;
+    // Earliest year on file, read from the meeting slugs
+    // (months/YYYY-MM/...), so the "since" in the hero is the real start
+    // of the searchable record, not the wall's own 2023 cutoff.
+    const firstYear =
+      realMeetings
+        .map((f) => f.slug?.match(/^months\/(\d{4})-/)?.[1])
+        .filter((y): y is string => !!y)
+        .sort()[0] ?? cutoffYear;
+    // Meetings of bodies outside the nine listed committees, so the rows
+    // visibly add up to the Meetings total above them.
+    const listedMeetings = committees.reduce(
+      (sum, c) => sum + (c.count ?? 0),
+      0,
+    );
+    const otherBodies = totalMeetings - listedMeetings;
+    const heldBack = wallFile.heldBack ?? 0;
 
     return (
       <section class="fp-wall-section" aria-labelledby="fp-h1">
@@ -111,8 +147,8 @@ export default ((userOpts?: Partial<FrontpageWallOptions>) => {
             Every vote that <span class="fp-ox">split</span> council.
           </h1>
           <p class="fp-sub">
-            Searchable minutes, motions and tallies since {cutoffYear}. The wall below is
-            every divided vote, in order.
+            Searchable minutes, motions and tallies since {firstYear}. The wall
+            below is every divided vote since {cutoffYear}, in order.
           </p>
         </div>
 
@@ -123,7 +159,11 @@ export default ((userOpts?: Partial<FrontpageWallOptions>) => {
             </p>
             <div class="fp-assistant-chips">
               {opts.assistantQuestions.map((q) => (
-                <button type="button" class="fp-assistant-chip fp-mono" data-question={q}>
+                <button
+                  type="button"
+                  class="fp-assistant-chip fp-mono"
+                  data-question={q}
+                >
                   {q}
                 </button>
               ))}
@@ -143,7 +183,9 @@ export default ((userOpts?: Partial<FrontpageWallOptions>) => {
                 Ask
               </button>
             </div>
-            <p class="fp-assistant-disclaimer fp-mono">AI-generated · may be inaccurate</p>
+            <p class="fp-assistant-disclaimer fp-mono">
+              AI-generated · may be inaccurate
+            </p>
           </div>
 
           <div class="fp-numcol fp-mono">
@@ -151,7 +193,9 @@ export default ((userOpts?: Partial<FrontpageWallOptions>) => {
               <a href="/months" class="fp-stat-label">
                 Meetings
               </a>
-              <span class="fp-stat-value">{totalMeetings.toLocaleString("en-CA")}</span>
+              <span class="fp-stat-value">
+                {totalMeetings.toLocaleString("en-CA")}
+              </span>
             </div>
             <div class="fp-stat-row fp-stat-row--big">
               <a href="/committees" class="fp-stat-label">
@@ -165,6 +209,9 @@ export default ((userOpts?: Partial<FrontpageWallOptions>) => {
               </a>
               <span class="fp-stat-value">{councillors.length}</span>
             </div>
+            <div class="fp-stat-row fp-stat-row--n fp-stat-row--unit">
+              <span class="fp-stat-label">Meetings by committee</span>
+            </div>
             {committees.map((c) => (
               <div class="fp-stat-row fp-stat-row--n">
                 <a href={`/committees/${c.slug}`} class="fp-stat-label">
@@ -173,6 +220,12 @@ export default ((userOpts?: Partial<FrontpageWallOptions>) => {
                 <span class="fp-stat-value">{c.count ?? 0}</span>
               </div>
             ))}
+            {otherBodies > 0 && (
+              <div class="fp-stat-row fp-stat-row--n">
+                <span class="fp-stat-label">Other bodies</span>
+                <span class="fp-stat-value">{otherBodies}</span>
+              </div>
+            )}
           </div>
         </div>
 
@@ -181,9 +234,11 @@ export default ((userOpts?: Partial<FrontpageWallOptions>) => {
           <span class="count fp-mono">{wallCount.toLocaleString("en-CA")}</span>
         </div>
         <p class="wall-sub fp-mono">
-          {wallCount.toLocaleString("en-CA")} divided votes since {cutoffYear}, oldest to
-          newest. Each cell is one vote; the split shows yeas against nays. Tap any vote to see
-          what it was.
+          {wallCount.toLocaleString("en-CA")} divided votes since {cutoffYear},
+          oldest to newest. Each cell is one vote; the split shows yeas against
+          nays. Tap any vote to see what it was.
+          {heldBack > 0 &&
+            ` ${heldBack} recent split ${heldBack === 1 ? "vote is" : "votes are"} not shown yet: the names read from the minutes do not add up to the recorded tally, so ${heldBack === 1 ? "it is" : "they are"} held back until checked.`}
         </p>
         {/* Design-gate BLOCKER (repeat, r2+r3): the prototype ships a
             .wall-legend (reskin-A2-frontpage-v3.html:230) explaining the
@@ -198,7 +253,9 @@ export default ((userOpts?: Partial<FrontpageWallOptions>) => {
           <span>
             <span class="sw sw-nay" aria-hidden="true"></span>Nay share
           </span>
-          <span>{twoOrFewer.toLocaleString("en-CA")} decided by two votes or fewer</span>
+          <span>
+            {twoOrFewer.toLocaleString("en-CA")} decided by two votes or fewer
+          </span>
         </div>
 
         <div
@@ -223,7 +280,13 @@ export default ((userOpts?: Partial<FrontpageWallOptions>) => {
           dangerouslySetInnerHTML={{ __html: safeJsonScript(records) }}
         ></script>
 
-        <div id="wallTip" class="wall-tip fp-mono" role="status" aria-live="polite" hidden></div>
+        <div
+          id="wallTip"
+          class="wall-tip fp-mono"
+          role="status"
+          aria-live="polite"
+          hidden
+        ></div>
 
         {wallCount > 0 && (
           <details class="closest">
@@ -239,7 +302,7 @@ export default ((userOpts?: Partial<FrontpageWallOptions>) => {
                 </thead>
                 <tbody>
                   {closest20.map((r) => {
-                    const [date, yea, nay, passed, title, , url] = r
+                    const [date, yea, nay, passed, title, , url] = r;
                     return (
                       <tr>
                         <td>
@@ -250,7 +313,7 @@ export default ((userOpts?: Partial<FrontpageWallOptions>) => {
                           {passed ? "Passed" : "Failed"} {yea}-{nay}
                         </td>
                       </tr>
-                    )
+                    );
                   })}
                 </tbody>
               </table>
@@ -258,11 +321,11 @@ export default ((userOpts?: Partial<FrontpageWallOptions>) => {
           </details>
         )}
       </section>
-    )
-  }
+    );
+  };
 
-  FrontpageWall.css = style
-  FrontpageWall.afterDOMLoaded = script
+  FrontpageWall.css = style;
+  FrontpageWall.afterDOMLoaded = script;
 
-  return FrontpageWall
-}) satisfies QuartzComponentConstructor
+  return FrontpageWall;
+}) satisfies QuartzComponentConstructor;

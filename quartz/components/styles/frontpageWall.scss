@@ -244,7 +244,9 @@
   background: var(--paper);
   color: var(--ink);
   cursor: pointer;
-  transition: border-color 0.15s ease, background-color 0.15s ease;
+  transition:
+    border-color 0.15s ease,
+    background-color 0.15s ease;
 
   &:hover {
     border-color: var(--accent);
@@ -679,4 +681,12 @@
       background-size: 100% 4px;
     }
   }
+}
+
+// Unit row above the per-committee numbers (says what the bare numbers count).
+.fp-stat-row--unit .fp-stat-label {
+  font-size: 0.72em;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  opacity: 0.75;
 }

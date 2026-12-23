@@ -24,12 +24,15 @@ export type DivisionWallRecord = [
   title: string,
   issue: string,
   url: string,
-]
+];
 
 export interface DivisionWallFile {
-  cutoffDate: string
-  recordCount: number
-  records: DivisionWallRecord[]
+  cutoffDate: string;
+  recordCount: number;
+  /** Split votes kept off the wall because names and minuted tally disagree. */
+  heldBack?: number;
+  heldBackSince?: string | null;
+  records: DivisionWallRecord[];
 }
 
 export const ISSUE_NAMES: Record<string, string> = {
@@ -42,19 +45,19 @@ export const ISSUE_NAMES: Record<string, string> = {
   policing: "Policing",
   bikes: "Bike Infrastructure",
   other: "Other",
-}
+};
 
 export function issueName(slug: string): string {
-  return ISSUE_NAMES[slug] ?? ISSUE_NAMES.other
+  return ISSUE_NAMES[slug] ?? ISSUE_NAMES.other;
 }
 
 export function margin(r: DivisionWallRecord): number {
-  return Math.abs(r[1] - r[2])
+  return Math.abs(r[1] - r[2]);
 }
 
 /** Records decided by a margin of two votes or fewer. */
 export function decidedByTwoOrFewer(records: DivisionWallRecord[]): number {
-  return records.filter((r) => margin(r) <= 2).length
+  return records.filter((r) => margin(r) <= 2).length;
 }
 
 /**
@@ -65,23 +68,29 @@ export function decidedByTwoOrFewer(records: DivisionWallRecord[]): number {
  * prototype's 20 rows exactly, including which 21st near-tie is dropped.
  * Does not mutate the input array.
  */
-export function deriveClosest20(records: DivisionWallRecord[]): DivisionWallRecord[] {
+export function deriveClosest20(
+  records: DivisionWallRecord[],
+): DivisionWallRecord[] {
   return [...records]
     .sort((a, b) => {
-      const marginDiff = margin(a) - margin(b)
-      if (marginDiff !== 0) return marginDiff
-      const totalDiff = b[1] + b[2] - (a[1] + a[2])
-      if (totalDiff !== 0) return totalDiff
-      return a[0].localeCompare(b[0])
+      const marginDiff = margin(a) - margin(b);
+      if (marginDiff !== 0) return marginDiff;
+      const totalDiff = b[1] + b[2] - (a[1] + a[2]);
+      if (totalDiff !== 0) return totalDiff;
+      return a[0].localeCompare(b[0]);
     })
-    .slice(0, 20)
+    .slice(0, 20);
 }
 
 /** "20230109" -> "Jan 9, 2023" */
 export function formatWallDate(yyyymmdd: string): string {
-  const y = yyyymmdd.slice(0, 4)
-  const m = yyyymmdd.slice(4, 6)
-  const d = yyyymmdd.slice(6, 8)
-  const date = new Date(`${y}-${m}-${d}T00:00:00`)
-  return date.toLocaleDateString("en-CA", { year: "numeric", month: "short", day: "numeric" })
+  const y = yyyymmdd.slice(0, 4);
+  const m = yyyymmdd.slice(4, 6);
+  const d = yyyymmdd.slice(6, 8);
+  const date = new Date(`${y}-${m}-${d}T00:00:00`);
+  return date.toLocaleDateString("en-CA", {
+    year: "numeric",
+    month: "short",
+    day: "numeric",
+  });
 }
