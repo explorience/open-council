@@ -22,8 +22,8 @@
 #      (scripts/verify-recused-read.py).
 #   4. Commits the merge. It never pushes.
 #
-# If a check fails nothing is committed. `git merge --abort` puts the branch
-# back exactly as it was.
+# If a check fails nothing is committed. `git reset --hard HEAD` puts the branch
+# back exactly as it was (the run starts only from a clean tree, so that loses nothing).
 #
 # Options (environment):
 #   MAIN_REF=origin/main   what to merge
@@ -42,7 +42,7 @@ GENERATED=(content/months content/committees content/years content/councillors d
 KEEP=(data/votes/_motion-anchors.json data/votes/_heading-id-baseline.json)
 
 say() { printf '\n== %s\n' "$*"; }
-fail() { printf '\nSTOPPED: %s\nNothing was committed. To undo: git merge --abort\n' "$*" >&2; exit 1; }
+fail() { printf '\nSTOPPED: %s\nNothing was committed. To undo: git reset --hard HEAD\n' "$*" >&2; exit 1; }
 
 branch="$(git rev-parse --abbrev-ref HEAD)"
 case "$branch" in main|master|HEAD) echo "Run this on the anchors branch, not on $branch." >&2; exit 1;; esac
@@ -114,12 +114,12 @@ recused_ok=1
 python3 scripts/verify-recused-read.py || recused_ok=0
 if [ "$recused_ok" = 0 ]; then
   if [ "$RECUSED_CHECK" = "report" ]; then
-    printf '\nDRY RUN finished. The RECUSED check failed, so nothing was committed and this must not be pushed.\nTo undo: git merge --abort (or git checkout -- . if main was already merged)\n'
+    printf '\nDRY RUN finished. The RECUSED check failed, so nothing was committed and this must not be pushed.\nTo undo: git reset --hard HEAD\n'
     exit 3
   fi
   fail "the vote data on main still misreads names after RECUSED:. Wait for that fix to land on main, then run this again."
 fi
-[ "$RECUSED_CHECK" = "report" ] && { printf '\nDRY RUN finished, all checks passed. Nothing committed. To undo: git merge --abort\n'; exit 0; }
+[ "$RECUSED_CHECK" = "report" ] && { printf '\nDRY RUN finished, all checks passed. Nothing committed. To undo: git reset --hard HEAD\n'; exit 0; }
 
 say "Committing"
 git add -A -- content data
