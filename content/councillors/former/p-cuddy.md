@@ -4,7 +4,9 @@ type: councillor
 slug: "p-cuddy"
 meetingCount: 244
 yearsActive: "2022 - 2026"
-isCurrent: true
+isCurrent: false
+aliases:
+  - councillors/current/p-cuddy
 totalVotes: 4611
 votesYea: 3906
 votesNay: 361
@@ -89,21 +91,6 @@ prefillQuestions:
   - 2024: 100.0% (67/67 meetings)
   - 2025: 97.2% (69/71 meetings)
   - 2026: 94.4% (34/36 meetings)
-
-
-## Voting Alignment
-
-**Most aligned with:**
-- Shawn Lewis (97.4%)
-- Steve Lehman (96.4%)
-- Steve Hillier (95.5%)
-
-**Least aligned with:**
-- Sam Trosow (82.5%)
-- Anna Hopkins (88.0%)
-- David Ferreira (88.4%)
-
-[View full voting alignment →](/councillors/alignment)
 
 
 ## Committee Activity Breakdown

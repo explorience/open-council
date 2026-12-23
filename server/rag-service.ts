@@ -979,18 +979,21 @@ export class RAGService {
       const displayName = info.displayName.toLowerCase();
       const nameParts = displayName.split(/\s+/);
 
+      // "183 King Street" and "Durham Region" are places, not councillors
+      const notAPlace = '(?!\\s+(?:streets?|st|roads?|rd|avenue|ave|drive|dr|crescent|region)\\b)';
+
       // Pattern for last name only (e.g., "morgan", "lewis")
       const lastName = nameParts[nameParts.length - 1];
-      patterns.push(new RegExp(`\\b${lastName}\\b`));
+      patterns.push(new RegExp(`\\b${lastName}\\b${notAPlace}`));
 
       // Pattern for first + last name (e.g., "josh morgan")
       if (nameParts.length >= 2) {
         const firstName = nameParts[0];
         // Handle multi-word last names like "van holst", "van meerbergen"
         const lastNamePart = nameParts.slice(1).join('\\s+');
-        patterns.push(new RegExp(`\\b${firstName}\\s+${lastNamePart}\\b`));
+        patterns.push(new RegExp(`\\b${firstName}\\s+${lastNamePart}\\b${notAPlace}`));
         // Also match with optional first name
-        patterns.push(new RegExp(`\\b(${firstName}\\s+)?${lastNamePart}\\b`));
+        patterns.push(new RegExp(`\\b(${firstName}\\s+)?${lastNamePart}\\b${notAPlace}`));
       }
 
       return patterns;

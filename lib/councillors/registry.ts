@@ -5,6 +5,7 @@
 import fs from "fs"
 import path from "path"
 import { fileURLToPath } from "url"
+import { getTermOnDate } from "./roster.js"
 import type { CouncillorRegistry, CouncillorInfo, CouncillorTerm, NameVariationsMap } from "./types.js"
 
 // ES module equivalent of __dirname
@@ -117,22 +118,22 @@ export function getCouncillorTerms(canonicalName: string): CouncillorTerm[] {
 }
 
 /**
- * Check if councillor is currently serving (2022-2026 term)
+ * Check if councillor is serving on the given date (default: today)
  */
-export function isCurrentCouncillor(canonicalName: string): boolean {
-  const terms = getCouncillorTerms(canonicalName)
-  return terms.some(t => t.end >= 2026)
+export function isCurrentCouncillor(canonicalName: string, asOf: Date = new Date()): boolean {
+  const councillor = getCouncillor(canonicalName)
+  return councillor !== null && getTermOnDate(councillor, asOf) !== null
 }
 
 /**
- * Get all current councillors (2022-2026 term)
+ * Get all councillors serving today
  */
 export function getCurrentCouncillors(): Array<{ canonicalName: string; info: CouncillorInfo }> {
   return getAllCouncillors().filter(({ canonicalName }) => isCurrentCouncillor(canonicalName))
 }
 
 /**
- * Get all former councillors (not in 2022-2026 term)
+ * Get all councillors not serving today
  */
 export function getFormerCouncillors(): Array<{ canonicalName: string; info: CouncillorInfo }> {
   return getAllCouncillors().filter(({ canonicalName }) => !isCurrentCouncillor(canonicalName))

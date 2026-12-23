@@ -41,6 +41,10 @@ const COUNCILLOR_SLUGS: Record<string, string> = {
   "Skylar Franke": "s-franke",
   "Steve Hillier": "s-hillier",
   "Paul Van Meerbergen": "p-van-meerbergen",
+  "Ben Durham": "b-durham",
+  "Tom Cull": "t-cull",
+  "Jonathan Sher": "j-sher",
+  "Jason King": "j-king",
 }
 
 // State

@@ -56,23 +56,23 @@ export interface HighlightedComparisonItem extends ComparisonItem {
   isHighlighted: boolean;
 }
 
-// Current council members (2022-2026 term)
+// Current council members (2026-2030 term)
 export const CURRENT_COUNCIL = new Set([
   "j-morgan",
   "h-mcalister",
   "s-lewis",
-  "p-cuddy",
-  "s-stevenson",
-  "j-pribil",
-  "s-trosow",
+  "b-durham",
+  "t-cull",
   "c-rahman",
+  "s-trosow",
+  "j-sher",
   "s-lehman",
   "a-hopkins",
   "p-van-meerbergen",
   "s-franke",
   "e-peloza",
   "d-ferreira",
-  "s-hillier",
+  "j-king",
 ]);
 
 // Cache for loaded stats data

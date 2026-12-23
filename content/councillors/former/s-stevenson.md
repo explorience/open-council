@@ -4,7 +4,9 @@ type: councillor
 slug: "s-stevenson"
 meetingCount: 228
 yearsActive: "2022 - 2026"
-isCurrent: true
+isCurrent: false
+aliases:
+  - councillors/current/s-stevenson
 totalVotes: 4294
 votesYea: 3026
 votesNay: 658
@@ -89,21 +91,6 @@ prefillQuestions:
   - 2024: 89.4% (59/66 meetings)
   - 2025: 86.4% (38/44 meetings)
   - 2026: 86.0% (43/50 meetings)
-
-
-## Voting Alignment
-
-**Most aligned with:**
-- Paul Van Meerbergen (89.0%)
-- Peter Cuddy (88.8%)
-- Steve Lehman (88.5%)
-
-**Least aligned with:**
-- Sam Trosow (76.6%)
-- Anna Hopkins (80.1%)
-- Skylar Franke (81.1%)
-
-[View full voting alignment →](/councillors/alignment)
 
 
 ## Committee Activity Breakdown

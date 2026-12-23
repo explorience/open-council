@@ -4,7 +4,9 @@ type: councillor
 slug: "j-pribil"
 meetingCount: 252
 yearsActive: "2022 - 2026"
-isCurrent: true
+isCurrent: false
+aliases:
+  - councillors/current/j-pribil
 totalVotes: 4137
 votesYea: 3494
 votesNay: 345
@@ -89,21 +91,6 @@ prefillQuestions:
   - 2024: 98.7% (78/79 meetings)
   - 2025: 92.0% (69/75 meetings)
   - 2026: 94.3% (33/35 meetings)
-
-
-## Voting Alignment
-
-**Most aligned with:**
-- Steve Lehman (95.6%)
-- Josh Morgan (95.0%)
-- Peter Cuddy (94.8%)
-
-**Least aligned with:**
-- Sam Trosow (85.1%)
-- Susan Stevenson (88.3%)
-- Paul Van Meerbergen (90.0%)
-
-[View full voting alignment →](/councillors/alignment)
 
 
 ## Committee Activity Breakdown

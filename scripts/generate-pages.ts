@@ -15,6 +15,7 @@ import matter from "gray-matter"
 import {
   loadRegistry,
   isCurrentCouncillor,
+  getCouncilTermLabel,
   extractCouncillors,
   type Meeting,
 } from "../lib/councillors/index.js"
@@ -460,12 +461,18 @@ function generateCouncillorPage(
     ? `${Math.min(...terms.map(t => t.start))} - ${Math.max(...terms.map(t => t.end))}`
     : "Unknown"
 
-  const isCurrent = terms.some(t => t.end >= 2026)
+  const isCurrent = isCurrentCouncillor(canonicalName)
 
   const recentMeetings = data.meetings.slice(0, 10)
   const meetingsList = recentMeetings
     .map(m => `- [${m.title}](</${m.slug}>) - ${formatMeetingDate(m.date)}`)
     .join("\n")
+
+  // Meeting pages and outside links still point former councillors at the
+  // /councillors/current/ address they had in office. Quartz redirects aliases.
+  const aliasFrontmatter = isCurrent ? "" : `
+aliases:
+  - councillors/current/${data.slug}`
 
   // Vote stats frontmatter
   const votesFrontmatter = voteStats ? `
@@ -651,7 +658,7 @@ type: councillor
 slug: "${data.slug}"
 meetingCount: ${data.count}
 yearsActive: "${yearsRange}"
-isCurrent: ${isCurrent}${votesFrontmatter}${statsFrontmatter}
+isCurrent: ${isCurrent}${aliasFrontmatter}${votesFrontmatter}${statsFrontmatter}
 prefillQuestions:
 ${DEFAULT_QUESTIONS.map(q => `  - "${q}"`).join("\n")}
 ---
@@ -708,7 +715,7 @@ Browse London City Council members by their meeting attendance and voting record
 
 **[View Voting Alignment Matrix](/councillors/alignment)** - See which councillors vote together most often
 
-## Current Council (2022-2026)
+## Current Council (${getCouncilTermLabel()})
 
 ${currentList}
 
@@ -803,6 +810,10 @@ async function main() {
     const content = generateCouncillorPage(data, canonicalName, voteStats, stats)
     const filePath = path.join(targetDir, `${data.slug}.md`)
     await fs.writeFile(filePath, content)
+
+    // When someone joins or leaves council their page changes folder. Remove
+    // the copy left in the other one, or they stay listed as both.
+    await fs.rm(path.join(isCurrent ? formerDir : currentDir, `${data.slug}.md`), { force: true })
 
     if (isCurrent) {
       currentCount++

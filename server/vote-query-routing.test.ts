@@ -696,3 +696,19 @@ describe("Post-review fix: legacy (pre-marker) truncated motion text is never la
     assert.match(text, /\*\*Full Motion Text:\*\*/);
   });
 });
+
+describe('Council elected in 2026: new names route, look-alike place names do not', () => {
+  test('new councillors are detected in voting questions', () => {
+    for (const name of ['Tom Cull', 'Ben Durham', 'Jonathan Sher', 'Jason King']) {
+      const { councillorName } = rag.detectCouncillorVotingQuery(`How did ${name} vote on the downtown plan?`);
+      assert.strictEqual(councillorName, name.split(' ')[1]);
+    }
+  });
+
+  test('a street or region that shares a surname is not taken for the councillor', () => {
+    const street = rag.detectCouncillorVotingQuery('How did council vote on the demolition at 183 King Street?');
+    assert.notStrictEqual(street.councillorName, 'King');
+    const other = rag.detectCouncillorVotingQuery('How did Tom Cull vote on 183 King Street?');
+    assert.strictEqual(other.councillorName, 'Cull');
+  });
+});

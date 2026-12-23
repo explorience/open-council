@@ -33,8 +33,44 @@ export function getTermCoveringYear(info: CouncillorInfo, year: number): Council
   return info.terms.find(t => t.start <= year && t.end >= year) ?? null
 }
 
+// A council term is recorded by year only ({start: 2022, end: 2026}), so in
+// an election year both the outgoing and the incoming councillor have a term
+// "covering" that year. The new council takes office on November 15.
+const HANDOVER_MONTH_DAY = "11-15"
+
+/** Municipal elections run every four years: 2022, 2026, 2030, ... */
+function isElectionYear(year: number): boolean {
+  return year % 4 === 2
+}
+
 /**
- * Split the registry into "current" (has a term covering `asOf`'s year)
+ * The term (if any) this councillor is serving on the given date. Same as
+ * getTermCoveringYear, except that in an election year the outgoing term
+ * stops, and the incoming one starts, on November 15.
+ */
+export function getTermOnDate(info: CouncillorInfo, asOf: Date = new Date()): CouncillorTerm | null {
+  const year = asOf.getUTCFullYear()
+  if (!isElectionYear(year)) return getTermCoveringYear(info, year)
+
+  const newCouncilSeated = asOf.toISOString().slice(5, 10) >= HANDOVER_MONTH_DAY
+  return (
+    info.terms.find(t =>
+      newCouncilSeated ? t.start <= year && t.end > year : t.start < year && t.end >= year
+    ) ?? null
+  )
+}
+
+/** Label for the council term in office on the given date, e.g. "2026-2030". */
+export function getCouncilTermLabel(asOf: Date = new Date()): string {
+  const year = asOf.getUTCFullYear()
+  const newCouncilSeated = asOf.toISOString().slice(5, 10) >= HANDOVER_MONTH_DAY
+  let start = year
+  while (!isElectionYear(start) || (start === year && !newCouncilSeated)) start--
+  return `${start}-${start + 4}`
+}
+
+/**
+ * Split the registry into "current" (serving a term on `asOf`)
  * and "former" (no term covers it) councillors.
  *
  * Uses `asOf`'s UTC year rather than local time, so this doesn't flip a
@@ -48,12 +84,11 @@ export function partitionRoster(
   registry: CouncillorRegistry,
   asOf: Date = new Date()
 ): { current: RosterEntry[]; former: Array<{ canonicalName: string; info: CouncillorInfo }> } {
-  const year = asOf.getUTCFullYear()
   const current: RosterEntry[] = []
   const former: Array<{ canonicalName: string; info: CouncillorInfo }> = []
 
   for (const [canonicalName, info] of Object.entries(registry)) {
-    const activeTerm = getTermCoveringYear(info, year)
+    const activeTerm = getTermOnDate(info, asOf)
     if (activeTerm) {
       current.push({ canonicalName, info, activeTerm })
     } else {

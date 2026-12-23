@@ -67,5 +67,7 @@ export {
   buildCouncillorRosterSection,
   partitionRoster,
   getTermCoveringYear,
+  getTermOnDate,
+  getCouncilTermLabel,
   type RosterEntry,
 } from "./roster.js"

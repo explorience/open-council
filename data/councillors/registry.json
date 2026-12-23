@@ -4,21 +4,21 @@
     "slug": "j-morgan",
     "terms": [
       { "start": 2014, "end": 2022, "role": "Councillor", "ward": 7 },
-      { "start": 2022, "end": 2026, "role": "Mayor" }
+      { "start": 2022, "end": 2030, "role": "Mayor" }
     ]
   },
   "H. McAlister": {
     "displayName": "Hadleigh McAlister",
     "slug": "h-mcalister",
     "terms": [
-      { "start": 2022, "end": 2026, "role": "Councillor", "ward": 1 }
+      { "start": 2022, "end": 2030, "role": "Councillor", "ward": 1 }
     ]
   },
   "S. Lewis": {
     "displayName": "Shawn Lewis",
     "slug": "s-lewis",
     "terms": [
-      { "start": 2018, "end": 2026, "role": "Councillor", "ward": 2 }
+      { "start": 2018, "end": 2030, "role": "Councillor", "ward": 2 }
     ]
   },
   "P. Cuddy": {
@@ -46,28 +46,29 @@
     "displayName": "Sam Trosow",
     "slug": "s-trosow",
     "terms": [
-      { "start": 2022, "end": 2026, "role": "Councillor", "ward": 6 }
+      { "start": 2022, "end": 2030, "role": "Councillor", "ward": 6 }
     ]
   },
   "C. Rahman": {
     "displayName": "Corrine Rahman",
     "slug": "c-rahman",
     "terms": [
-      { "start": 2022, "end": 2026, "role": "Councillor", "ward": 7 }
+      { "start": 2022, "end": 2026, "role": "Councillor", "ward": 7 },
+      { "start": 2026, "end": 2030, "role": "Councillor", "ward": 5 }
     ]
   },
   "S. Lehman": {
     "displayName": "Steve Lehman",
     "slug": "s-lehman",
     "terms": [
-      { "start": 2018, "end": 2026, "role": "Councillor", "ward": 8 }
+      { "start": 2018, "end": 2030, "role": "Councillor", "ward": 8 }
     ]
   },
   "A. Hopkins": {
     "displayName": "Anna Hopkins",
     "slug": "a-hopkins",
     "terms": [
-      { "start": 2014, "end": 2026, "role": "Councillor", "ward": 9 }
+      { "start": 2014, "end": 2030, "role": "Councillor", "ward": 9 }
     ]
   },
   "P. Van Meerbergen": {
@@ -75,28 +76,28 @@
     "slug": "p-van-meerbergen",
     "terms": [
       { "start": 2010, "end": 2014, "role": "Councillor", "ward": 10 },
-      { "start": 2018, "end": 2026, "role": "Councillor", "ward": 10 }
+      { "start": 2018, "end": 2030, "role": "Councillor", "ward": 10 }
     ]
   },
   "S. Franke": {
     "displayName": "Skylar Franke",
     "slug": "s-franke",
     "terms": [
-      { "start": 2022, "end": 2026, "role": "Councillor", "ward": 11 }
+      { "start": 2022, "end": 2030, "role": "Councillor", "ward": 11 }
     ]
   },
   "E. Peloza": {
     "displayName": "Elizabeth Peloza",
     "slug": "e-peloza",
     "terms": [
-      { "start": 2018, "end": 2026, "role": "Councillor", "ward": 12 }
+      { "start": 2018, "end": 2030, "role": "Councillor", "ward": 12 }
     ]
   },
   "D. Ferreira": {
     "displayName": "David Ferreira",
     "slug": "d-ferreira",
     "terms": [
-      { "start": 2022, "end": 2026, "role": "Councillor", "ward": 13 }
+      { "start": 2022, "end": 2030, "role": "Councillor", "ward": 13 }
     ]
   },
   "S. Hillier": {
@@ -301,6 +302,34 @@
     "slug": "j-fyfe-millar",
     "terms": [
       { "start": 2021, "end": 2022, "role": "Councillor", "ward": 13 }
+    ]
+  },
+  "B. Durham": {
+    "displayName": "Ben Durham",
+    "slug": "b-durham",
+    "terms": [
+      { "start": 2026, "end": 2030, "role": "Councillor", "ward": 3 }
+    ]
+  },
+  "T. Cull": {
+    "displayName": "Tom Cull",
+    "slug": "t-cull",
+    "terms": [
+      { "start": 2026, "end": 2030, "role": "Councillor", "ward": 4 }
+    ]
+  },
+  "J. Sher": {
+    "displayName": "Jonathan Sher",
+    "slug": "j-sher",
+    "terms": [
+      { "start": 2026, "end": 2030, "role": "Councillor", "ward": 7 }
+    ]
+  },
+  "J. King": {
+    "displayName": "Jason King",
+    "slug": "j-king",
+    "terms": [
+      { "start": 2026, "end": 2030, "role": "Councillor", "ward": 14 }
     ]
   }
 }
