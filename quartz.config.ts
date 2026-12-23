@@ -13,7 +13,8 @@ const config: QuartzConfig = {
     enableSPA: true,
     enablePopovers: true,
     analytics: {
-      provider: "plausible",
+      provider: "cloudflare",
+      token: "651b351e4ba2478c9902951a3d248524",
     },
     locale: "en-US",
     baseUrl: "opencouncil.xyz",

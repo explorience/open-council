@@ -201,6 +201,14 @@ function addGlobalPageResources(ctx: BuildCtx, componentResources: ComponentReso
       })(window, document, "clarity", "script", "${cfg.analytics.projectId}");\`
       document.head.appendChild(clarityScript)
     `)
+  } else if (cfg.analytics?.provider === "cloudflare") {
+    componentResources.afterDOMLoaded.push(`
+      const cloudflareScript = document.createElement("script")
+      cloudflareScript.src = "https://static.cloudflareinsights.com/beacon.min.js"
+      cloudflareScript.defer = true
+      cloudflareScript.setAttribute("data-cf-beacon", JSON.stringify({ token: "${cfg.analytics.token}" }))
+      document.head.appendChild(cloudflareScript)
+    `)
   }
 
   if (cfg.enableSPA) {

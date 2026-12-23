@@ -9,21 +9,21 @@ Browse London City Council members by their meeting attendance and voting record
 
 ## Current Council (2022-2026)
 
-- [Josh Morgan](/councillors/current/j-morgan) - 685 meetings
-- [Anna Hopkins](/councillors/current/a-hopkins) - 666 meetings
-- [Shawn Lewis](/councillors/current/s-lewis) - 529 meetings
-- [Paul Van Meerbergen](/councillors/current/p-van-meerbergen) - 528 meetings
-- [Elizabeth Peloza](/councillors/current/e-peloza) - 486 meetings
-- [Steve Hillier](/councillors/current/s-hillier) - 484 meetings
-- [Steve Lehman](/councillors/current/s-lehman) - 414 meetings
-- [Corrine Rahman](/councillors/current/c-rahman) - 270 meetings
-- [Jerry Pribil](/councillors/current/j-pribil) - 245 meetings
-- [David Ferreira](/councillors/current/d-ferreira) - 240 meetings
-- [Sam Trosow](/councillors/current/s-trosow) - 238 meetings
-- [Peter Cuddy](/councillors/current/p-cuddy) - 236 meetings
-- [Hadleigh McAlister](/councillors/current/h-mcalister) - 235 meetings
-- [Skylar Franke](/councillors/current/s-franke) - 225 meetings
-- [Susan Stevenson](/councillors/current/s-stevenson) - 221 meetings
+- [Josh Morgan](/councillors/current/j-morgan) - 696 meetings
+- [Anna Hopkins](/councillors/current/a-hopkins) - 677 meetings
+- [Shawn Lewis](/councillors/current/s-lewis) - 544 meetings
+- [Paul Van Meerbergen](/councillors/current/p-van-meerbergen) - 539 meetings
+- [Elizabeth Peloza](/councillors/current/e-peloza) - 498 meetings
+- [Steve Hillier](/councillors/current/s-hillier) - 491 meetings
+- [Steve Lehman](/councillors/current/s-lehman) - 426 meetings
+- [Corrine Rahman](/councillors/current/c-rahman) - 282 meetings
+- [Jerry Pribil](/councillors/current/j-pribil) - 252 meetings
+- [David Ferreira](/councillors/current/d-ferreira) - 250 meetings
+- [Sam Trosow](/councillors/current/s-trosow) - 249 meetings
+- [Hadleigh McAlister](/councillors/current/h-mcalister) - 246 meetings
+- [Peter Cuddy](/councillors/current/p-cuddy) - 244 meetings
+- [Skylar Franke](/councillors/current/s-franke) - 237 meetings
+- [Susan Stevenson](/councillors/current/s-stevenson) - 228 meetings
 
 ## Former Councillors
 

@@ -2,21 +2,21 @@
 title: "Corrine Rahman"
 type: councillor
 slug: "c-rahman"
-meetingCount: 270
+meetingCount: 282
 yearsActive: "2022 - 2026"
 isCurrent: true
-totalVotes: 4263
-votesYea: 3563
-votesNay: 393
+totalVotes: 4484
+votesYea: 3756
+votesNay: 413
 votesAbsent: 48
 votesRecused: 23
 votesAbstained: 1
-votesOther: 235
+votesOther: 243
 attendanceRate: 99.6
-participationRate: 92.8
+participationRate: 93.0
 yeaRate: 90.1
-contestedDissentRate: 16.6
-contestedVotes: 1563
+contestedDissentRate: 16.7
+contestedVotes: 1637
 prefillQuestions:
   - "What were the key decisions?"
   - "What topics were discussed most?"
@@ -33,13 +33,13 @@ prefillQuestions:
 
 | Statistic | Count |
 |-----------|-------|
-| Total Votes | 4,263 |
-| Voted Yea | 3,563 (83.6%) |
-| Voted Nay | 393 (9.2%) |
+| Total Votes | 4,484 |
+| Voted Yea | 3,756 (83.8%) |
+| Voted Nay | 413 (9.2%) |
 | Absent | 48 (1.1%) |
 | Recused (conflict of interest) | 23 (0.5%) |
 | Abstained | 1 (0.0%) |
-| Other/Unrecorded | 235 (5.5%) |
+| Other/Unrecorded | 243 (5.4%) |
 
 *Recused = declared a pecuniary interest and stepped out of the vote, an ethical/legal requirement - not the same as being absent.*
 
@@ -50,17 +50,17 @@ prefillQuestions:
 
 | Statistic | Count |
 |-----------|-------|
-| Substantive Votes | 2,988 |
-| Voted Yea | 2,306 (85.4%) |
-| Voted Nay | 393 (14.6%) |
+| Substantive Votes | 3,156 |
+| Voted Yea | 2,446 (85.6%) |
+| Voted Nay | 413 (14.4%) |
 
 
 ### Dissent on Contested Votes
 
 *Only counts non-unanimous votes where the councillor participated*
 
-- **Dissent Rate**: 16.6%
-- **Contested Votes**: 1,563
+- **Dissent Rate**: 16.7%
+- **Contested Votes**: 1,637
 
 *Dissent = voting against the final outcome (e.g., voting "nay" on a motion that passed)*
 
@@ -71,16 +71,16 @@ prefillQuestions:
 
 | Statistic | Count |
 |-----------|-------|
-| Budget Votes | 471 |
-| Voted Yea | 371 (78.9%) |
-| Voted Nay | 99 (21.1%) |
+| Budget Votes | 477 |
+| Voted Yea | 377 (79.2%) |
+| Voted Nay | 99 (20.8%) |
 | Absent | 1 |
 
 
 ## Attendance
 
 - **Attendance Rate**: 99.6%
-- **Meetings Attended**: 242 of 243
+- **Meetings Attended**: 253 of 254
 - **Meetings Missed**: 1
 - **Trend**: Stable -
 
@@ -88,20 +88,20 @@ prefillQuestions:
   - 2023: 100.0% (74/74 meetings)
   - 2024: 98.7% (78/79 meetings)
   - 2025: 100.0% (55/55 meetings)
-  - 2026: 100.0% (26/26 meetings)
+  - 2026: 100.0% (37/37 meetings)
 
 
 ## Voting Alignment
 
 **Most aligned with:**
-- Josh Morgan (94.0%)
-- Jerry Pribil (93.5%)
-- Steve Lehman (93.4%)
+- Josh Morgan (94.3%)
+- Steve Lehman (93.6%)
+- Hadleigh McAlister (93.6%)
 
 **Least aligned with:**
-- Susan Stevenson (85.9%)
-- Sam Trosow (86.4%)
-- Paul Van Meerbergen (88.2%)
+- Susan Stevenson (86.0%)
+- Sam Trosow (86.5%)
+- Paul Van Meerbergen (88.6%)
 
 [View full voting alignment →](/councillors/alignment)
 
@@ -110,11 +110,11 @@ prefillQuestions:
 
 | Committee | Votes | Yea | Nay | Participation |
 |-----------|------:|----:|----:|--------------:|
-| Council | 2,119 | 1,830 | 218 | 96.6% |
-| Strategic Priorities and Policy Committee | 1,092 | 776 | 91 | 79.4% |
+| Council | 2,246 | 1,940 | 234 | 96.8% |
+| Strategic Priorities and Policy Committee | 1,158 | 835 | 91 | 80.0% |
 | Planning and Environment Committee | 417 | 405 | 8 | 99.0% |
 | Budget Committee | 189 | 136 | 53 | 100.0% |
-| Community and Protective Services Committee | 157 | 148 | 8 | 99.4% |
+| Community and Protective Services Committee | 185 | 172 | 12 | 99.5% |
 | Infrastructure and Corporate Services Committee | 120 | 112 | 7 | 99.2% |
 | Civic Works Committee | 102 | 95 | 6 | 99.0% |
 | Corporate Services Committee | 67 | 61 | 2 | 94.0% |
@@ -124,109 +124,109 @@ prefillQuestions:
 
 *Recent split votes where Corrine Rahman voted against the final outcome:*
 
-### 2026-07-21: By-laws
+### 2026-11-30: Parking Enforcement Technology Upgrades  ̶  Limited Tender Procurement Award
 
-[12th Meeting of Council](https://pub-london.escribemeetings.com//Meeting.aspx?Id=62bb49c2-d761-4de8-9a00-8c409a042a4f&Agenda=PostMinutes&lang=English)
+[1st Meeting of the Community and Protective Services Committee](https://pub-london.escribemeetings.com//Meeting.aspx?Id=b9357acd-aefc-4720-b78a-c7fea9276716&Agenda=PostMinutes&lang=English)
 
-> That Introduction and First Reading of Revised Bill No. 285 BE APPROVED.
+> That the staff report, dated November 30, 2026, with respect to Parking Enforcement Technology Upgrades Limited Tender Procurement Award, BE REFERRED back to the Civic Administration to bring a report...
 
-Voted **Nay** - Motion Passed (10 to 2)
+Voted **Nay** - Motion Passed (3 to 2)
 
-### 2026-07-21: By-laws
+### 2026-11-30: Health and Homelessness Partnership - 2026 Research and Evaluation Update
 
-[12th Meeting of Council](https://pub-london.escribemeetings.com//Meeting.aspx?Id=62bb49c2-d761-4de8-9a00-8c409a042a4f&Agenda=PostMinutes&lang=English)
+[1st Meeting of the Community and Protective Services Committee](https://pub-london.escribemeetings.com//Meeting.aspx?Id=b9357acd-aefc-4720-b78a-c7fea9276716&Agenda=PostMinutes&lang=English)
 
-> That Second Reading of Revised Bill No. 285 BE APPROVED.
+> That, pursuant to section 32.5 of the Council Procedure By-law, “shall the ruling of the Chair BE SUSTAINED?”
 
-Voted **Nay** - Motion Passed (10 to 2)
+Voted **Yea** - Motion Failed (2 to 3)
 
-### 2026-07-21: By-laws
+### 2026-11-30: Health and Homelessness Partnership - 2026 Research and Evaluation Update
 
-[12th Meeting of Council](https://pub-london.escribemeetings.com//Meeting.aspx?Id=62bb49c2-d761-4de8-9a00-8c409a042a4f&Agenda=PostMinutes&lang=English)
+[1st Meeting of the Community and Protective Services Committee](https://pub-london.escribemeetings.com//Meeting.aspx?Id=b9357acd-aefc-4720-b78a-c7fea9276716&Agenda=PostMinutes&lang=English)
 
-> That Third Reading and Enactment of Revised Bill No. 285 BE APPROVED.
-
-Voted **Nay** - Motion Passed (10 to 2)
-
-### 2026-07-13: Proposed Winter Response for 2026-2027
-
-[11th Meeting of the Community and Protective Services Committee](https://pub-london.escribemeetings.com//Meeting.aspx?Id=53c2a71a-1940-4b5f-95c0-1bf896263d61&Agenda=PostMinutes&lang=English)
-
-> That parts b), c) and d) of the motion BE APPROVED.
+> That the Committee recess at this time, for 5 minutes.
 
 Voted **Nay** - Motion Passed (4 to 1)
 
-### 2026-07-13: City of London Special Constable Program
+### 2026-11-30: Health and Homelessness Partnership - 2026 Research and Evaluation Update
 
-[11th Meeting of the Community and Protective Services Committee](https://pub-london.escribemeetings.com//Meeting.aspx?Id=53c2a71a-1940-4b5f-95c0-1bf896263d61&Agenda=PostMinutes&lang=English)
+[1st Meeting of the Community and Protective Services Committee](https://pub-london.escribemeetings.com//Meeting.aspx?Id=b9357acd-aefc-4720-b78a-c7fea9276716&Agenda=PostMinutes&lang=English)
 
-> That the motion BE AMENDED by replacing the words "establishing a City of London Special Constable Program" with "implementing a permanent City of London Special Constable Program"; and amending claus...
+> That the amendment to the motion, as amended, BE APPROVED.
 
-Voted **Yea** - Motion Failed (3 to 3)
+Voted **Nay** - Motion Passed (3 to 2)
 
-### 2026-07-13: By-law Enforcement Administrative Fees
+### 2026-11-30: Health and Homelessness Partnership - 2026 Research and Evaluation Update
 
-[11th Meeting of the Community and Protective Services Committee](https://pub-london.escribemeetings.com//Meeting.aspx?Id=53c2a71a-1940-4b5f-95c0-1bf896263d61&Agenda=PostMinutes&lang=English)
+[1st Meeting of the Community and Protective Services Committee](https://pub-london.escribemeetings.com//Meeting.aspx?Id=b9357acd-aefc-4720-b78a-c7fea9276716&Agenda=PostMinutes&lang=English)
 
-> That the motion be amended to add "and any cost recovery associated" after the words "administrative fee".
+> That the remainder of the motion, as amended, BE APPROVED
 
-Voted **Nay** - Motion Passed (4 to 1)
+Voted **Nay** - Motion Passed (3 to 2)
 
-### 2026-06-23: (3.6) 1057-1061 Richmond Street - Z-26051 (Relates to Bill No. 259)
+### 2026-10-14: (2.6) Designation Under Part IV of the Ontario Heritage Act for the Heritage Listed Property at 4307 Colonel Talbot Road
 
-[11th Meeting of Council](https://pub-london.escribemeetings.com//Meeting.aspx?Id=948470cd-fe8f-491c-afab-0012197b9009&Agenda=PostMinutes&lang=English)
+[15th Meeting of Council](https://pub-london.escribemeetings.com//Meeting.aspx?Id=bad379f2-e4e6-4fd2-940d-197c45f74d87&Agenda=PostMinutes&lang=English)
 
-> That, pursuant to section 10.5 of the Council Procedure By-law, “shall the ruling of the Chair BE SUSTAINED?”
+> That notwithstanding the recommendation of the Director, Planning and Development, the staff report dated September 21, 2026, related to the Designation Under Part IV of the Ontario Heritage Act for t...
 
-Voted **Yea** - Motion Failed (5 to 8)
+Voted **Nay** - Motion Passed (9 to 6)
 
-### 2026-06-23: (3.6) 1057-1061 Richmond Street - Z-26051 (Relates to Bill No. 259)
+### 2026-10-14: (3.4) 954 Gainsborough Road - Z-26089
 
-[11th Meeting of Council](https://pub-london.escribemeetings.com//Meeting.aspx?Id=948470cd-fe8f-491c-afab-0012197b9009&Agenda=PostMinutes&lang=English)
+[15th Meeting of Council](https://pub-london.escribemeetings.com//Meeting.aspx?Id=bad379f2-e4e6-4fd2-940d-197c45f74d87&Agenda=PostMinutes&lang=English)
 
-> That, on the recommendation of the Director, Planning and Development, the following actions be taken with respect to the application of 1001436158 Ontario Inc. (Royal Premier Homes) relating to the p...
+> That the application dated September 29, 2026, from Royal Premier Homes, care of Zelinka Priamo Ltd. related to the property located at 954 Gainsborough Road BE REFERRED to December 1, 2026, meeting o...
+
+Voted **Nay** - Motion Passed (8 to 6)
+
+### 2026-10-14: By-laws
+
+[15th Meeting of Council](https://pub-london.escribemeetings.com//Meeting.aspx?Id=bad379f2-e4e6-4fd2-940d-197c45f74d87&Agenda=PostMinutes&lang=English)
+
+> That Introduction and First Reading of Bill No. 352, BE APPROVED.
 
 Voted **Nay** - Motion Passed (10 to 3)
 
-### 2026-06-23: (3.7) 36 Wethered Street - Z-26050 (Relates to Bill No. 260)
+### 2026-10-14: By-laws
 
-[11th Meeting of Council](https://pub-london.escribemeetings.com//Meeting.aspx?Id=948470cd-fe8f-491c-afab-0012197b9009&Agenda=PostMinutes&lang=English)
+[15th Meeting of Council](https://pub-london.escribemeetings.com//Meeting.aspx?Id=bad379f2-e4e6-4fd2-940d-197c45f74d87&Agenda=PostMinutes&lang=English)
 
-> That, on the recommendation of the Director, Planning and Development, the following actions be taken with respect to the application of Monteith Brown Planning Consultants Ltd. (c/o Jay McGuffin) rel...
+> That Second Reading of Bill No. 352, BE APPROVED.
 
-Voted **Nay** - Motion Passed (10 to 3)
+Voted **Nay** - Motion Passed (9 to 4)
 
-### 2026-06-23: (3.8) 929 Cheapside Street - Z-26003 (Relates to Bill No. 261)
+### 2026-10-14: By-laws
 
-[11th Meeting of Council](https://pub-london.escribemeetings.com//Meeting.aspx?Id=948470cd-fe8f-491c-afab-0012197b9009&Agenda=PostMinutes&lang=English)
+[15th Meeting of Council](https://pub-london.escribemeetings.com//Meeting.aspx?Id=bad379f2-e4e6-4fd2-940d-197c45f74d87&Agenda=PostMinutes&lang=English)
 
-> That, on the recommendation of the Director, Planning and Development, the following actions be taken with respect to the application of 929 Cheapside Inc. (c/o Monteith Brown Planning Consultants) re...
+> That Third Reading and Enactment of Bill No. 352, BE APPROVED.
 
 Voted **Nay** - Motion Passed (9 to 4)
 
 
 ## Committees Served
 
+- [Strategic Priorities and Policy Committee](/committees/strategic-priorities)
 - [Community and Protective Services Committee](/committees/community-protective-services)
 - [City Council](/committees/city-council)
 - [Infrastructure and Corporate Services Committee](/committees/infrastructure-corporate-services)
 - [Planning and Environment Committee](/committees/planning-environment)
-- [Strategic Priorities and Policy Committee](/committees/strategic-priorities)
 - [Budget Committee](/committees/budget)
 - [Audit Committee](/committees/audit)
 - [Corporate Services Committee](/committees/corporate-services)
 - [Civic Works Committee](/committees/civic-works)
 - [Community Protective Services Committee](/committees/community-protective-services-committee)
 
-## Recent Meetings (270 total)
+## Recent Meetings (282 total)
 
-- [12th Meeting of the Community and Protective Services Committee](</months/2026-08/2026-08-10 12th Meeting of the Community and Protective Services Committee>) - Mon Aug 10 2026
-- [12th Meeting of Council](</months/2026-07/2026-07-21 12th Meeting of Council>) - Tue Jul 21 2026
-- [12th Meeting of the Infrastructure and Corporate Services Committee](</months/2026-07/2026-07-15 12th Meeting of the Infrastructure and Corporate Services Committee>) - Wed Jul 15 2026
-- [The 11th Meeting of the Planning and Environment Committee](</months/2026-07/2026-07-14 The 11th Meeting of the Planning and Environment Committee>) - Tue Jul 14 2026
-- [11th Meeting of the Community and Protective Services Committee](</months/2026-07/2026-07-13 11th Meeting of the Community and Protective Services Committee>) - Mon Jul 13 2026
-- [11th Meeting of Council](</months/2026-06/2026-06-23 11th Meeting of Council>) - Tue Jun 23 2026
-- [10th Special Meeting of Council](</months/2026-06/2026-06-17 10th Special Meeting of Council>) - Wed Jun 17 2026
-- [10th Special Meeting of the Community and Protective Services Committee](</months/2026-06/2026-06-16 10th Special Meeting of the Community and Protective Services Committee>) - Tue Jun 16 2026
-- [8th Meeting of the Strategic Priorities and Policy Committee](</months/2026-06/2026-06-16 8th Meeting of the Strategic Priorities and Policy Committee>) - Tue Jun 16 2026
-- [9th Meeting of the Community and Protective Services Committee](</months/2026-06/2026-06-08 9th Meeting of the Community and Protective Services Committee>) - Mon Jun 8 2026
+- [2nd Meeting of the Strategic Priorities and Policy Committee](</months/2026-12/2026-12-08 2nd Meeting of the Strategic Priorities and Policy Committee>) - Tue Dec 8 2026
+- [1st Meeting of the Community and Protective Services Committee](</months/2026-11/2026-11-30 1st Meeting of the Community and Protective Services Committee>) - Mon Nov 30 2026
+- [2nd Meeting of Council](</months/2026-11/2026-11-24 2nd Meeting of Council>) - Tue Nov 24 2026
+- [1st Meeting of the Strategic Priorities and Policy Committee](</months/2026-11/2026-11-18 1st Meeting of the Strategic Priorities and Policy Committee>) - Wed Nov 18 2026
+- [1st Meeting of Council - Inaugural](</months/2026-11/2026-11-17 1st Meeting of Council - Inaugural>) - Tue Nov 17 2026
+- [15th Meeting of Council](</months/2026-10/2026-10-14 15th Meeting of Council>) - Wed Oct 14 2026
+- [9th Meeting of the Strategic Priorities and Policy Committee](</months/2026-10/2026-10-06 9th Meeting of the Strategic Priorities and Policy Committee>) - Tue Oct 6 2026
+- [14th Meeting of the Community and Protective Services Committee](</months/2026-09/2026-09-28 14th Meeting of the Community and Protective Services Committee>) - Mon Sep 28 2026
+- [14th Meeting of Council](</months/2026-09/2026-09-22 14th Meeting of Council>) - Tue Sep 22 2026
+- [14th Meeting of the Infrastructure and Corporate Services Committee](</months/2026-09/2026-09-14 14th Meeting of the Infrastructure and Corporate Services Committee>) - Mon Sep 14 2026
