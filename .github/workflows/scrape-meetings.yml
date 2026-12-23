@@ -64,9 +64,9 @@ jobs:
       - name: Check for changes
         id: changes
         run: |
-          # Check for any changes in data/ or content/
-          if git diff --quiet data/ && git diff --quiet content/; then
-            if [ -z "$(git status --porcelain data/ content/)" ]; then
+          # Check for any changes in data/, content/ or the stats the site charts read
+          if git diff --quiet data/ content/ quartz/static/data/stats/; then
+            if [ -z "$(git status --porcelain data/ content/ quartz/static/data/stats/)" ]; then
               echo "has_changes=false" >> $GITHUB_OUTPUT
             else
               echo "has_changes=true" >> $GITHUB_OUTPUT
@@ -84,7 +84,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/ content/
+          git add data/ content/ quartz/static/data/stats/
           git commit -m "chore: scrape new council meetings [automated]" -m "$SCRAPE_OUTPUT"
           # This workflow, sync-transcripts.yml, and generate-pages.yml all run
           # on daily schedules close enough together that they can race to push
