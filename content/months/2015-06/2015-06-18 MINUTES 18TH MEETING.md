@@ -308,5 +308,5 @@ Unanimous (12-0)
 
 **✅ Motion Passed**
 
-Unanimous (11-0)
+Unanimous (12-0)
 

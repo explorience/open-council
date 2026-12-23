@@ -2272,7 +2272,7 @@ Unanimous (15-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### 12#2. PEC Deferred List
 
@@ -2301,7 +2301,7 @@ Unanimous (15-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### 4#4. Creating
   a Vibrant and Competitive Downtown

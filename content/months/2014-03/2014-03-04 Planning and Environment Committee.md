@@ -1679,7 +1679,7 @@ The
 
 ## Votes
 
-*38 substantive votes at this meeting (0 contested, 38 unanimous). Procedural motions excluded.*
+*37 substantive votes at this meeting (0 contested, 37 unanimous). Procedural motions excluded.*
 
 ### 2. 3rd Report of the
   Environmental and Ecological Planning Advisory Committee
@@ -1760,16 +1760,6 @@ Unanimous (3-0)
   Passed**
 
 Unanimous (3-0)
-
-### 10. Property located at
-  1040 Coronation Drive (Z-8201)
-
-> Motion   Passed
-
-**✅ Motion
-  Passed**
-
-Unanimous (4-0)
 
 ### 10. Property located at
   1040 Coronation Drive (Z-8201)

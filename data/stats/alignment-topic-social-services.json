@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-10T12:55:50.371Z",
+  "generatedAt": "2026-12-23T12:11:28.195Z",
   "matrix": {
     "j-morgan": {
       "h-mcalister": 92.5,
@@ -10,7 +10,7 @@
       "s-trosow": 77.77777777777779,
       "c-rahman": 95.23809523809523,
       "s-lehman": 95.58011049723757,
-      "a-hopkins": 95,
+      "a-hopkins": 95.39078156312625,
       "p-van-meerbergen": 88.44221105527639,
       "s-franke": 92.3076923076923,
       "e-peloza": 94.56521739130434,
@@ -146,7 +146,7 @@
       "s-hillier": 93
     },
     "a-hopkins": {
-      "j-morgan": 95,
+      "j-morgan": 95.39078156312625,
       "h-mcalister": 97.22222222222221,
       "s-lewis": 88.54166666666666,
       "p-cuddy": 77.77777777777779,
@@ -306,5 +306,5 @@
   ],
   "type": "topic",
   "topicName": "social-services",
-  "motionCount": 1138
+  "motionCount": 1137
 }

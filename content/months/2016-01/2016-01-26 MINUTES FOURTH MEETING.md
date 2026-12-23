@@ -2503,7 +2503,7 @@ Unanimous (14-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### V#2. COMMITTEE OF THE WHOLE (continued)
 
@@ -2545,7 +2545,7 @@ Unanimous (12-0)
 
 **✅ Motion Passed**
 
-Unanimous (12-0)
+Unanimous (13-0)
 
 ### 5. Hydro One
 

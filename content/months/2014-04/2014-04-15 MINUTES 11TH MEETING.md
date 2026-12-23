@@ -3064,7 +3064,7 @@ Unanimous (14-0)
 
 **✅ Motion Passed**
 
-Unanimous (12-0)
+Unanimous (13-0)
 
 ### 10#5. Ombudsman Investigation
 
@@ -3127,7 +3127,7 @@ Unanimous (14-0)
 
 **✅ Motion Passed**
 
-Unanimous (12-0)
+Unanimous (13-0)
 
 ### 2#6. Key Cultural Prosperity Plan Initiatives to
   be Funded by the Culture Office in 2014
@@ -3136,7 +3136,7 @@ Unanimous (12-0)
 
 **✅ Motion Passed**
 
-Unanimous (12-0)
+Unanimous (13-0)
 
 ### 3#6. London’s Music Industry Strategy – Terms of
   Reference

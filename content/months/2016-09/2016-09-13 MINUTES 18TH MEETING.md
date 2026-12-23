@@ -2241,7 +2241,7 @@ Unanimous (12-0)
 
 **✅ Motion Passed**
 
-Unanimous (9-0)
+Unanimous (10-0)
 
 ### 3#2. London ON Bikes
   Cycling Master Plan
@@ -2278,7 +2278,7 @@ Unanimous (11-0)
 
 **✅ Motion Passed**
 
-Unanimous (9-0)
+Unanimous (10-0)
 
 ### I. DISCLOSURES
   OF PECUNIARY INTEREST

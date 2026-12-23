@@ -3488,7 +3488,7 @@ Passed
 
 **✅ Motion Passed**
 
-Unanimous (10-0)
+Unanimous (11-0)
 
 ### 13#2. North American Free
   Trade Agreement (NAFTA)
@@ -3502,6 +3502,8 @@ Unanimous (10-0)
 
 **Yea (10):** [Josh Morgan](/councillors/current/j-morgan), [Anna Hopkins](/councillors/current/a-hopkins), [Michael van Holst](/councillors/former/m-van-holst), [Jesse Helmer](/councillors/former/j-helmer), [Maureen Cassidy](/councillors/former/m-cassidy), [Stephen Turner](/councillors/former/s-turner), [Matt Brown](/councillors/former/m-brown), [Paul Hubert](/councillors/former/p-hubert), [Virginia Ridley](/councillors/former/v-ridley), [Tanya Park](/councillors/former/t-park)
 
+**Nay (1):** [Phil Squire](/councillors/former/p-squire)
+
 </details>
 
 ### 13#2. North American Free
@@ -3511,7 +3513,7 @@ Unanimous (10-0)
 
 **✅ Motion Passed**
 
-Unanimous (11-0)
+Unanimous (12-0)
 
 ### 14#4. Request for Demolition
   of Heritage Listed Property located at 660 Sunningdale Road East
@@ -3558,7 +3560,7 @@ Unanimous (11-0)
 
 **Yea (10):** [Josh Morgan](/councillors/current/j-morgan), [Michael van Holst](/councillors/former/m-van-holst), [Mo Salih](/councillors/former/m-salih), [Jesse Helmer](/councillors/former/j-helmer), [Maureen Cassidy](/councillors/former/m-cassidy), [Matt Brown](/councillors/former/m-brown), [Bill Armstrong](/councillors/former/b-armstrong), [Paul Hubert](/councillors/former/p-hubert), [Virginia Ridley](/councillors/former/v-ridley), [Tanya Park](/councillors/former/t-park)
 
-**Nay (1):** [Phil Squire](/councillors/former/p-squire)
+**Nay (2):** [Phil Squire](/councillors/former/p-squire), [Stephen Turner](/councillors/former/s-turner)
 
 </details>
 
@@ -3575,7 +3577,7 @@ Unanimous (11-0)
 
 **Yea (8):** [Michael van Holst](/councillors/former/m-van-holst), [Mo Salih](/councillors/former/m-salih), [Jesse Helmer](/councillors/former/j-helmer), [Maureen Cassidy](/councillors/former/m-cassidy), [Matt Brown](/councillors/former/m-brown), [Bill Armstrong](/councillors/former/b-armstrong), [Virginia Ridley](/councillors/former/v-ridley), [Tanya Park](/councillors/former/t-park)
 
-**Nay (3):** [Josh Morgan](/councillors/current/j-morgan), [Phil Squire](/councillors/former/p-squire), [Paul Hubert](/councillors/former/p-hubert)
+**Nay (4):** [Josh Morgan](/councillors/current/j-morgan), [Phil Squire](/councillors/former/p-squire), [Stephen Turner](/councillors/former/s-turner), [Paul Hubert](/councillors/former/p-hubert)
 
 </details>
 
@@ -3721,16 +3723,6 @@ Unanimous (14-0)
 
 > Motion Passed
 
-**✅ Motion
-Passed**
-
-Unanimous (13-0)
-
-### 4#6. Shift Rapid Transit – Master Plan and
-  Business Case
-
-> Motion Passed
-
 **✅ Motion Passed**
 
 <details>
@@ -3738,7 +3730,7 @@ Unanimous (13-0)
 
 **Yea (10):** [Anna Hopkins](/councillors/current/a-hopkins), [Mo Salih](/councillors/former/m-salih), [Jesse Helmer](/councillors/former/j-helmer), [Maureen Cassidy](/councillors/former/m-cassidy), [Stephen Turner](/councillors/former/s-turner), [Matt Brown](/councillors/former/m-brown), [Bill Armstrong](/councillors/former/b-armstrong), [Paul Hubert](/councillors/former/p-hubert), [Virginia Ridley](/councillors/former/v-ridley), [Tanya Park](/councillors/former/t-park)
 
-**Nay (1):** [Michael van Holst](/councillors/former/m-van-holst)
+**Nay (2):** [Michael van Holst](/councillors/former/m-van-holst), [Phil Squire](/councillors/former/p-squire)
 
 </details>
 
@@ -3754,7 +3746,19 @@ Unanimous (13-0)
 
 **Yea (11):** [Anna Hopkins](/councillors/current/a-hopkins), [Michael van Holst](/councillors/former/m-van-holst), [Mo Salih](/councillors/former/m-salih), [Jesse Helmer](/councillors/former/j-helmer), [Maureen Cassidy](/councillors/former/m-cassidy), [Stephen Turner](/councillors/former/s-turner), [Matt Brown](/councillors/former/m-brown), [Bill Armstrong](/councillors/former/b-armstrong), [Paul Hubert](/councillors/former/p-hubert), [Virginia Ridley](/councillors/former/v-ridley), [Tanya Park](/councillors/former/t-park)
 
+**Nay (1):** [Phil Squire](/councillors/former/p-squire)
+
 </details>
+
+### 4#6. Shift Rapid Transit – Master Plan and
+  Business Case
+
+> Motion Passed
+
+**✅ Motion
+Passed**
+
+Unanimous (13-0)
 
 ### 5#2. Closed Adult Live
   Entertainment Parlour - 2190 Dundas Street East
@@ -3869,7 +3873,7 @@ Unanimous (13-0)
 
 **Yea (8):** [Michael van Holst](/councillors/former/m-van-holst), [Mo Salih](/councillors/former/m-salih), [Jesse Helmer](/councillors/former/j-helmer), [Maureen Cassidy](/councillors/former/m-cassidy), [Matt Brown](/councillors/former/m-brown), [Bill Armstrong](/councillors/former/b-armstrong), [Virginia Ridley](/councillors/former/v-ridley), [Tanya Park](/councillors/former/t-park)
 
-**Nay (2):** [Josh Morgan](/councillors/current/j-morgan), [Phil Squire](/councillors/former/p-squire)
+**Nay (3):** [Josh Morgan](/councillors/current/j-morgan), [Phil Squire](/councillors/former/p-squire), [Stephen Turner](/councillors/former/s-turner)
 
 </details>
 
@@ -3884,7 +3888,7 @@ Unanimous (13-0)
 
 **Yea (8):** [Michael van Holst](/councillors/former/m-van-holst), [Mo Salih](/councillors/former/m-salih), [Jesse Helmer](/councillors/former/j-helmer), [Maureen Cassidy](/councillors/former/m-cassidy), [Matt Brown](/councillors/former/m-brown), [Bill Armstrong](/councillors/former/b-armstrong), [Virginia Ridley](/councillors/former/v-ridley), [Tanya Park](/councillors/former/t-park)
 
-**Nay (2):** [Josh Morgan](/councillors/current/j-morgan), [Phil Squire](/councillors/former/p-squire)
+**Nay (3):** [Josh Morgan](/councillors/current/j-morgan), [Phil Squire](/councillors/former/p-squire), [Stephen Turner](/councillors/former/s-turner)
 
 </details>
 
@@ -3899,7 +3903,7 @@ Unanimous (13-0)
 
 **Yea (8):** [Michael van Holst](/councillors/former/m-van-holst), [Mo Salih](/councillors/former/m-salih), [Jesse Helmer](/councillors/former/j-helmer), [Maureen Cassidy](/councillors/former/m-cassidy), [Matt Brown](/councillors/former/m-brown), [Bill Armstrong](/councillors/former/b-armstrong), [Virginia Ridley](/councillors/former/v-ridley), [Tanya Park](/councillors/former/t-park)
 
-**Nay (2):** [Josh Morgan](/councillors/current/j-morgan), [Phil Squire](/councillors/former/p-squire)
+**Nay (3):** [Josh Morgan](/councillors/current/j-morgan), [Phil Squire](/councillors/former/p-squire), [Stephen Turner](/councillors/former/s-turner)
 
 </details>
 
@@ -4027,5 +4031,5 @@ Unanimous (13-0)
 
 **✅ Motion Passed**
 
-Unanimous (11-0)
+Unanimous (12-0)
 

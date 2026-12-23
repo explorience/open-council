@@ -4483,7 +4483,7 @@ Motion Passed
 
 ## Votes
 
-*7 substantive votes at this meeting (7 contested, 0 unanimous). Procedural motions excluded.*
+*5 substantive votes at this meeting (5 contested, 0 unanimous). Procedural motions excluded.*
 
 ### 18#2. Special Provisions
   – Cedarhollow Developments Limited and Auburn Homes Inc. – Cedarhollow
@@ -4536,22 +4536,6 @@ Motion Passed
 
 </details>
 
-### 9#4. Recorded Vote -
-  Investment and Economic Prosperity Committee
-
-> The Committee of the Whole (CW) held a   recorded vote on the appointments to the Investment and Economic Prosperity   Committee.  The motion carried, the Members voting as follows:
-
-**✅ motion carried 🔥**
-
-<details>
-<summary>View roll call</summary>
-
-**Yea (1):** [Denise Brown](/councillors/former/d-brown)
-
-**Nay (1):** [Matt Brown](/councillors/former/m-brown)
-
-</details>
-
 ### 5. Chief
   Administrative Officer - Service London
 
@@ -4581,22 +4565,6 @@ Motion Passed
 **Yea (1):** [Sandy White](/councillors/former/s-white)
 
 **Nay (11):** [Paul Van Meerbergen](/councillors/current/p-van-meerbergen), [Matt Brown](/councillors/former/m-brown), [Paul Hubert](/councillors/former/p-hubert), [Harold Usher](/councillors/former/h-l-usher), [Joe Fontana](/councillors/former/j-f-fontana), [Joe Swan](/councillors/former/j-b-swan), [Stephen Orser](/councillors/former/s-orser), [Dale Henderson](/councillors/former/d-g-henderson), [Bud Polhill](/councillors/former/b-polhill), [Judy Bryant](/councillors/former/j-p-bryant), [Denise Brown](/councillors/former/d-brown)
-
-</details>
-
-### 27. KAP Holdings Inc. –
-  186-188 Huron Street and 2 Audrey Avenue (OZ-7912)
-
-> Motion Passed on a recorded vote, the   Members voting as follows:
-
-**✅ Motion Passed**
-
-<details>
-<summary>View roll call</summary>
-
-**Yea (11):** [Paul Van Meerbergen](/councillors/current/p-van-meerbergen), [Matt Brown](/councillors/former/m-brown), [Paul Hubert](/councillors/former/p-hubert), [Harold Usher](/councillors/former/h-l-usher), [Joe Fontana](/councillors/former/j-f-fontana), [Joe Swan](/councillors/former/j-b-swan), [Stephen Orser](/councillors/former/s-orser), [Dale Henderson](/councillors/former/d-g-henderson), [Bud Polhill](/councillors/former/b-polhill), [Judy Bryant](/councillors/former/j-p-bryant), [Denise Brown](/councillors/former/d-brown)
-
-**Nay (2):** [Stephen Orser](/councillors/former/s-orser), [Sandy White](/councillors/former/s-white)
 
 </details>
 

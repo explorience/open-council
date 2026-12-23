@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T23:52:09.879Z",
+  "generatedAt": "2026-12-23T12:11:28.182Z",
   "matrix": {
     "j-morgan": {
       "h-mcalister": 94.11764705882352,
@@ -172,6 +172,6 @@
     }
   ],
   "type": "committee",
-  "motionCount": 1363,
+  "motionCount": 1356,
   "committeeName": "Community and Protective Services Committee"
 }

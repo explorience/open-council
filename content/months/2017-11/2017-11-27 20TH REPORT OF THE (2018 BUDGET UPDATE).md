@@ -1370,7 +1370,7 @@ Unanimous (12-0)
 
 **✅ Motion Passed**
 
-Unanimous (10-0)
+Unanimous (11-0)
 
 ### 6. CORPORATE OPERATING
   AND CAPITAL BUDGETS
@@ -1390,7 +1390,7 @@ Unanimous (11-0)
 
 **✅ Motion Passed**
 
-Unanimous (9-0)
+Unanimous (10-0)
 
 ### 6. CORPORATE OPERATING
   AND CAPITAL BUDGETS

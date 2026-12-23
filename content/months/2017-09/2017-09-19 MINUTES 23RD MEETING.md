@@ -2375,7 +2375,7 @@ Unanimous (14-0)
 
 **✅ Motion Passed**
 
-Unanimous (11-0)
+Unanimous (12-0)
 
 ### 13#3. Partnership to
   Establish London as a UN Women’s Safe City
@@ -2429,7 +2429,17 @@ Unanimous (14-0)
 
 **✅ Motion Passed**
 
-Unanimous (11-0)
+Unanimous (12-0)
+
+### 7#3. Shift Rapid Transit
+  Environmental Assessment Project Management Plan, Communications Plan and
+  Consulting Fees Amendment
+
+> The motion to Approve part a) of clause 7   is put.
+
+**✅ Motion Passed**
+
+Unanimous (12-0)
 
 ### 7#3. Shift Rapid Transit
   Environmental Assessment Project Management Plan, Communications Plan and
@@ -2447,16 +2457,6 @@ Unanimous (11-0)
 **Nay (2):** [Mo Salih](/councillors/former/m-salih), [Phil Squire](/councillors/former/p-squire)
 
 </details>
-
-### 7#3. Shift Rapid Transit
-  Environmental Assessment Project Management Plan, Communications Plan and
-  Consulting Fees Amendment
-
-> The motion to Approve part a) of clause 7   is put.
-
-**✅ Motion Passed**
-
-Unanimous (11-0)
 
 ### IV. COUNCIL, IN
   CLOSED SESSION
@@ -2566,5 +2566,5 @@ Unanimous (14-0)
 
 **✅ Motion Passed**
 
-Unanimous (10-0)
+Unanimous (11-0)
 

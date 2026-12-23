@@ -759,7 +759,7 @@ Unanimous (6-0)
 **✅ Motion
   Passed**
 
-Unanimous (4-0)
+Unanimous (5-0)
 
 ### 14. Residential Rental
   Units Licensing Fees - Second Public Participation Meeting

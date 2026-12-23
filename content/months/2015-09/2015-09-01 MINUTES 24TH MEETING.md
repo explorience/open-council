@@ -2584,7 +2584,7 @@ Passed
 
 ## Votes
 
-*23 substantive votes at this meeting (11 contested, 12 unanimous). Procedural motions excluded.*
+*22 substantive votes at this meeting (11 contested, 11 unanimous). Procedural motions excluded.*
 
 ### 10#3. Permitting
   Overnight Parking Additional Months of the Year
@@ -2688,7 +2688,7 @@ Unanimous (15-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### 7#4. Local Improvement
   Initiation Franklinway Crescent and Franklinway Gate
@@ -2714,15 +2714,6 @@ Unanimous (13-0)
 **✅ Motion Passed**
 
 Unanimous (15-0)
-
-### V. COMMITTEE
-  OF THE WHOLE, IN CAMERA
-
-> Approve that Council rise and go into the   Committee of the Whole, in camera, for the purpose of considering the following:
-
-**✅ Motion Passed**
-
-Unanimous (14-0)
 
 ### VI. CONFIRMATION
   AND SIGNING OF THE MINUTES OF THE TWENTY-THIRD MEETING HELD ON JULY 28, 2015

@@ -1713,7 +1713,7 @@ Unanimous (14-0)
 
 **✅ Motion Passed**
 
-Unanimous (12-0)
+Unanimous (13-0)
 
 ### 6#4. 2014 Ontario
   Provincial General Election Candidate Questionnaire
@@ -1874,5 +1874,5 @@ Unanimous (14-0)
 
 **✅ Motion Passed**
 
-Unanimous (12-0)
+Unanimous (13-0)
 

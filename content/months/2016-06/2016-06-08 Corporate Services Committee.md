@@ -292,7 +292,7 @@ Unanimous (4-0)
 
 **✅ Motion Passed**
 
-Unanimous (3-0)
+Unanimous (4-0)
 
 ### 4. Appointments to the
   Animal Welfare Advisory Committee

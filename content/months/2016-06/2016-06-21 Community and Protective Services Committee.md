@@ -662,7 +662,7 @@ Motion
 
 ## Votes
 
-*17 substantive votes at this meeting (2 contested, 15 unanimous). Procedural motions excluded.*
+*16 substantive votes at this meeting (1 contested, 15 unanimous). Procedural motions excluded.*
 
 ### 2. 5th Report of the
   London Housing Advisory Committee
@@ -752,7 +752,7 @@ Unanimous (4-0)
 **✅ Motion
   Passed**
 
-Unanimous (3-0)
+Unanimous (4-0)
 
 ### 12. 3rd Report of the
   Community Safety and Crime Prevention Advisory Committee
@@ -793,22 +793,6 @@ Unanimous (4-0)
   Passed**
 
 Unanimous (4-0)
-
-### 16. Existing Vehicle-for-Hire Industry
-
-> Voting   Record:   Motion   Passed
-
-**✅ Motion
-  Passed 🔥**
-
-<details>
-<summary>View roll call</summary>
-
-**Yea (3):** [Mo Salih](/councillors/former/m-salih), [Bill Armstrong](/councillors/former/b-armstrong), [Virginia Ridley](/councillors/former/v-ridley)
-
-**Nay (1):** [Bill Armstrong](/councillors/former/b-armstrong)
-
-</details>
 
 ### 17. Business Licensing
   By-law - New Categories and Proposed Regulations

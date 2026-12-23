@@ -1031,7 +1031,7 @@ Motion
 
 ## Votes
 
-*28 substantive votes at this meeting (12 contested, 16 unanimous). Procedural motions excluded.*
+*27 substantive votes at this meeting (11 contested, 16 unanimous). Procedural motions excluded.*
 
 ### 2. City Manager -
   Strategic Plan Progress Report
@@ -1202,23 +1202,6 @@ Unanimous (15-0)
 **Yea (13):** [Paul Van Meerbergen](/councillors/current/p-van-meerbergen), [Matt Brown](/councillors/former/m-brown), [Bill Armstrong](/councillors/former/b-armstrong), [Paul Hubert](/councillors/former/p-hubert), [Harold Usher](/councillors/former/h-l-usher), [Joe Fontana](/councillors/former/j-f-fontana), [Joe Swan](/councillors/former/j-b-swan), [Joni Baechler](/councillors/former/j-l-baechler), [Dale Henderson](/councillors/former/d-g-henderson), [Bud Polhill](/councillors/former/b-polhill), [Sandy White](/councillors/former/s-white), [Judy Bryant](/councillors/former/j-p-bryant), [Denise Brown](/councillors/former/d-brown)
 
 **Nay (2):** [Stephen Orser](/councillors/former/s-orser), [Nancy Branscombe](/councillors/former/n-branscombe)
-
-</details>
-
-### 3. 2013 Council
-  Compensation Review Task Force
-
-> Motion   Failed
-
-**❌ Motion
-  Failed 🔥**
-
-<details>
-<summary>View roll call</summary>
-
-**Yea (6):** [Paul Van Meerbergen](/councillors/current/p-van-meerbergen), [Matt Brown](/councillors/former/m-brown), [Paul Hubert](/councillors/former/p-hubert), [Joni Baechler](/councillors/former/j-l-baechler), [Nancy Branscombe](/councillors/former/n-branscombe), [Denise Brown](/councillors/former/d-brown)
-
-**Nay (7):** [Harold Usher](/councillors/former/h-l-usher), [Joe Fontana](/councillors/former/j-f-fontana), [Joe Swan](/councillors/former/j-b-swan), [Stephen Orser](/councillors/former/s-orser), [Bud Polhill](/councillors/former/b-polhill), [Sandy White](/councillors/former/s-white), [Judy Bryant](/councillors/former/j-p-bryant)
 
 </details>
 

@@ -608,7 +608,7 @@ The Corporate Services Committee convened
 **✅ Motion
   Passed**
 
-Unanimous (2-0)
+Unanimous (3-0)
 
 ### 3. Use of Corporate
   Resources for Election Purposes

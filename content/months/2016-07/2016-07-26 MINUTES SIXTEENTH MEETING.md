@@ -3847,7 +3847,7 @@ Motion Passed
 
 **✅ Motion Passed**
 
-Unanimous (11-0)
+Unanimous (12-0)
 
 ### 13#4. Potential Policy for Addressing Temporary
   Standing Committee Vacancies
@@ -3938,7 +3938,7 @@ Unanimous (13-0)
 
 **✅ Motion Passed**
 
-Unanimous (11-0)
+Unanimous (12-0)
 
 ### 17#3. Thames Valley
   Parkway North Branch Connection Class Environmental Assessment
@@ -4007,7 +4007,7 @@ Unanimous (13-0)
 
 **✅ Motion Passed**
 
-Unanimous (11-0)
+Unanimous (12-0)
 
 ### 5#4. Vacant Buildings
   Policy (Relates to Bill No. 261)

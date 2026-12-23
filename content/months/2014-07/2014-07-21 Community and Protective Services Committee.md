@@ -489,7 +489,7 @@ Unanimous (4-0)
 **✅ Motion
   Passed**
 
-Unanimous (2-0)
+Unanimous (3-0)
 
 ### 12. By-law Amendments
   for Expanded Animal Welfare Initiatives

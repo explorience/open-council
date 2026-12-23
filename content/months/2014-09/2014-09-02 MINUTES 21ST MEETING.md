@@ -4728,7 +4728,7 @@ Unanimous (15-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### 13#2. Diversecity Onboard
   Program
@@ -4798,7 +4798,7 @@ Unanimous (14-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### 22#3. Installation of
   Sidewalks on Shavian Blvd.
@@ -4864,7 +4864,7 @@ Unanimous (15-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### 3#3. Richmond to
   Adelaide Street North Thames Valley Parkway Environmental Assessment Study -
@@ -5012,7 +5012,7 @@ Unanimous (14-0)
 
 **✅ Motion Passed**
 
-Unanimous (12-0)
+Unanimous (13-0)
 
 ### XIII. BY-LAWS
 
@@ -5065,7 +5065,7 @@ Unanimous (12-0)
 
 **✅ Motion Passed**
 
-Unanimous (12-0)
+Unanimous (13-0)
 
 ### 4. (ADDED) Amending
   Agreement between the Corporation of the City of London and Fanshawe College

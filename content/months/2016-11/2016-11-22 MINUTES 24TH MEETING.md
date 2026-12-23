@@ -3791,6 +3791,18 @@ Unanimous (11-0)
   consideration with clause 6 of the 27th Report of the Corporate Services
   Committee.)
 
+> Motion Passed
+
+**✅ Motion Passed**
+
+Unanimous (10-0)
+
+### 3. Manager, Realty
+  Services - Expropriation of Land - Western Road Widening and Improvement
+  Project TS1489-1 (Refer to the Corporate Services Committee stage for
+  consideration with clause 6 of the 27th Report of the Corporate Services
+  Committee.)
+
 > Approve that speakers be limited to 3   minutes.
 
 **✅ Motion Passed 🔥**
@@ -3803,18 +3815,6 @@ Unanimous (11-0)
 **Nay (5):** [Josh Morgan](/councillors/current/j-morgan), [Mo Salih](/councillors/former/m-salih), [Jesse Helmer](/councillors/former/j-helmer), [Maureen Cassidy](/councillors/former/m-cassidy), [Tanya Park](/councillors/former/t-park)
 
 </details>
-
-### 3. Manager, Realty
-  Services - Expropriation of Land - Western Road Widening and Improvement
-  Project TS1489-1 (Refer to the Corporate Services Committee stage for
-  consideration with clause 6 of the 27th Report of the Corporate Services
-  Committee.)
-
-> Motion Passed
-
-**✅ Motion Passed**
-
-Unanimous (9-0)
 
 ### 4. (ADDED) F. Joseph,
   Lerners Lawyers - 1st Report of the Diversity, Inclusion and Anti-Oppression

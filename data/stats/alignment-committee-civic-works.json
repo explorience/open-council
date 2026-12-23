@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-08-31T05:06:55.794Z",
+  "generatedAt": "2026-12-23T12:11:28.180Z",
   "matrix": {
     "j-morgan": {
       "h-mcalister": 100,
@@ -7,7 +7,7 @@
       "j-pribil": 80,
       "s-trosow": 92.3076923076923,
       "c-rahman": 100,
-      "a-hopkins": 97.89915966386555,
+      "a-hopkins": 97.91666666666666,
       "p-van-meerbergen": 77.77777777777779,
       "s-franke": 80,
       "e-peloza": 100,
@@ -72,7 +72,7 @@
       "e-peloza": 94.54545454545455
     },
     "a-hopkins": {
-      "j-morgan": 97.89915966386555,
+      "j-morgan": 97.91666666666666,
       "j-pribil": 97.61904761904762,
       "s-trosow": 97.2972972972973,
       "s-franke": 100,
@@ -165,6 +165,6 @@
     }
   ],
   "type": "committee",
-  "motionCount": 1419,
+  "motionCount": 1418,
   "committeeName": "Civic Works Committee"
 }

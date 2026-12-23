@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T23:52:09.890Z",
+  "generatedAt": "2026-12-23T12:11:28.194Z",
   "matrix": {
     "j-morgan": {
       "h-mcalister": 91.30434782608695,
@@ -10,7 +10,7 @@
       "s-trosow": 68.42105263157895,
       "c-rahman": 85.43689320388349,
       "s-lehman": 94.83568075117371,
-      "a-hopkins": 91.0941475826972,
+      "a-hopkins": 91.13924050632912,
       "p-van-meerbergen": 85.78680203045685,
       "s-franke": 79.7872340425532,
       "e-peloza": 89.42307692307693,
@@ -146,7 +146,7 @@
       "s-hillier": 93.3085501858736
     },
     "a-hopkins": {
-      "j-morgan": 91.0941475826972,
+      "j-morgan": 91.13924050632912,
       "h-mcalister": 86.66666666666667,
       "s-lewis": 86.5079365079365,
       "p-cuddy": 81.25,
@@ -306,5 +306,5 @@
   ],
   "type": "topic",
   "topicName": "parks-recreation",
-  "motionCount": 1055
+  "motionCount": 1054
 }

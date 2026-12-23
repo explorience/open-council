@@ -17,6 +17,8 @@ import {
 } from "../lib/councillors/index.js"
 import { classifyVoteType, isProcedural, type VoteType, MOTION_TEXT_TRUNCATION_MARKER } from "../lib/votes/vote-type.js"
 
+import { expandRollCallRows, resolveRollCall } from "../lib/votes/roll-call.js"
+
 // Cap on stored motion text length. Was 500 chars, which cut off ~25% of real motions
 // mid-word/mid-sentence while still being packaged downstream as "Full Motion Text" -
 // see MOTION_TEXT_TRUNCATION_MARKER for how the cut is now signaled instead of hidden.
@@ -156,18 +158,25 @@ function normalizeVoterName(name: string): string | null {
   return normalizeCouncillorName(cleaned)
 }
 
+// Read a roll call's rows into (side, councillor) pairs, checked against
+// the minutes' own printed counts - see lib/votes/roll-call.ts. A name
+// only resolves when it is in the registry.
+export function readRollCall(voteRows: VoteRow[], registry: ReturnType<typeof loadRegistry>) {
+  return resolveRollCall(voteRows, name => {
+    const canonical = normalizeVoterName(name)
+    return canonical && registry[canonical] ? canonical : null
+  })
+}
+
 // Does this vote have at least one Nay row naming a councillor the
 // registry can actually resolve? Shared by parseResult()'s tri-state
 // fallback and the procedural dissent-gate - both need the same "is there
 // real, attributable dissent" signal (issue #199 d1/d4).
 function hasResolvableNay(voteRows: VoteRow[], registry: ReturnType<typeof loadRegistry>): boolean {
-  return voteRows.some(row => {
-    if (classifyVoteType(row.vote) !== "nay") return false
-    return row.voters.some(voterName => {
-      const canonical = normalizeVoterName(voterName)
-      return canonical !== null && !!registry[canonical]
-    })
-  })
+  // Read through resolveRollCall() so a Nay fused into a cell with a
+  // RECUSED: label still counts, and a recused name printed in the Nays
+  // column does not (see lib/votes/roll-call.ts).
+  return readRollCall(voteRows, registry).voters.some(v => v.type === "nay")
 }
 
 // Does this vote have a Nay row that names at least one voter, but NONE of
@@ -178,14 +187,10 @@ function hasResolvableNay(voteRows: VoteRow[], registry: ReturnType<typeof loadR
 // not be silently folded into "no dissent recorded" (which parseResult()
 // treats as presumed-unanimous) - see the "unresolved" unanimousSource.
 function hasUnresolvableNay(voteRows: VoteRow[], registry: ReturnType<typeof loadRegistry>): boolean {
-  return voteRows.some(row => {
-    if (classifyVoteType(row.vote) !== "nay") return false
-    if (row.voters.length === 0) return false
-    return !row.voters.some(voterName => {
-      const canonical = normalizeVoterName(voterName)
-      return canonical !== null && !!registry[canonical]
-    })
-  })
+  const { entries } = expandRollCallRows(voteRows)
+  const nayEntries = entries.filter(e => e.type === "nay" && !PURE_TALLY_MARKER.test(e.name))
+  if (nayEntries.length === 0) return false
+  return !readRollCall(voteRows, registry).voters.some(v => v.type === "nay")
 }
 
 // London City Council: Mayor + 14 Councillors, but that "15" must not be a
@@ -392,32 +397,25 @@ function findVotes(
           // just because one fragment coincidentally matches a real name.
           // The roll call itself is still recorded (unanimousSource
           // "unresolved" above), just with an empty voter attribution.
-          if (!isGarbledRollCall(content.vote.rows, registry, year)) {
-            // Process each voter
-            for (const row of content.vote.rows) {
-              const voteType = classifyVoteType(row.vote)
-
-              for (const voterName of row.voters) {
-                const canonicalName = normalizeVoterName(voterName)
-                if (canonicalName && registry[canonicalName]) {
-                  votes.push({
-                    date: meeting.datetime.split(" ")[0],
-                    meetingSlug,
-                    meetingTitle: meeting.title,
-                    meetingType: meeting.meeting_type || "Unknown",
-                    meetingUrl: meeting.url,
-                    itemNumber: itemPath,
-                    itemTitle: item.title,
-                    motionText,
-                    vote: voteType,
-                    result: resultStr,
-                    passed,
-                    unanimous,
-                    unanimousSource,
-                    rollCallOrdinal: ordinal,
-                  })
-                }
-              }
+          const rollCall = readRollCall(content.vote.rows, registry)
+          if (!isGarbledRollCall(content.vote.rows, registry, year) && !rollCall.unclear) {
+            for (const voter of rollCall.voters) {
+              votes.push({
+                date: meeting.datetime.split(" ")[0],
+                meetingSlug,
+                meetingTitle: meeting.title,
+                meetingType: meeting.meeting_type || "Unknown",
+                meetingUrl: meeting.url,
+                itemNumber: itemPath,
+                itemTitle: item.title,
+                motionText,
+                vote: voter.type,
+                result: resultStr,
+                passed,
+                unanimous,
+                unanimousSource,
+                rollCallOrdinal: ordinal,
+              })
             }
           }
         }
@@ -540,7 +538,7 @@ async function main() {
   // Initialize vote collections per councillor
   const councillorVotes: Record<string, VoteRecord[]> = {}
   const councillorMeetings: Record<string, Set<string>> = {}
-  const garbledStats = { excludedRollCalls: 0 }
+  const garbledStats: { excludedRollCalls: number; unclearRollCalls?: number } = { excludedRollCalls: 0 }
   const unresolvedStats = new Map<string, number>()
 
   for (const canonicalName of Object.keys(registry)) {
@@ -895,6 +893,10 @@ async function main() {
     // isGarbledRollCall(). These get NO per-councillor vote records at
     // all (issue #199 punch list item 1).
     garbledRollCallsExcluded: garbledStats.excludedRollCalls,
+    // Roll calls whose names could not be reconciled with the minutes'
+    // own printed count for a side (see lib/votes/roll-call.ts). These
+    // get NO per-councillor vote records: no list rather than a guess.
+    unclearRollCallsExcluded: garbledStats.unclearRollCalls ?? 0,
     // Disclosure list (issue #199 final verify, punch list item 1): raw
     // voter-array entries that ARE name-shaped - so their roll call was
     // kept alive, not garbled - but still didn't resolve against
@@ -937,7 +939,7 @@ function findVotesWithAttribution(
   // level shares one running total): counts garbled roll calls excluded
   // from per-councillor attribution, exposed in _meta.json's
   // garbledRollCallsExcluded (issue #199 punch list item 1).
-  garbledStats: { excludedRollCalls: number },
+  garbledStats: { excludedRollCalls: number; unclearRollCalls?: number },
   // Also mutated in place: entries that ARE name-shaped (so their roll
   // call stays alive - see isGarbledRollCall()'s doc comment) but that
   // normalizeVoterName() still couldn't resolve to a registry entry - a
@@ -968,42 +970,40 @@ function findVotesWithAttribution(
           if (isGarbledRollCall(content.vote.rows, registry, year)) {
             garbledStats.excludedRollCalls++
           } else {
-            for (const row of content.vote.rows) {
-              const voteType = classifyVoteType(row.vote)
-
-              for (const voterName of row.voters) {
-                if (PURE_TALLY_MARKER.test(voterName.trim())) continue // "(0)" bookkeeping, not a name
-                const canonicalName = normalizeVoterName(voterName)
-                if (canonicalName && registry[canonicalName]) {
-                  const slug = registry[canonicalName].slug
-
-                  if (councillorVotes[slug]) {
-                    councillorVotes[slug].push({
-                      date: meeting.datetime.split(" ")[0],
-                      meetingSlug,
-                      meetingTitle: meeting.title,
-                      meetingType: meeting.meeting_type || "Unknown",
-                      meetingUrl: meeting.url,
-                      itemNumber: itemPath,
-                      itemTitle: item.title,
-                      motionText,
-                      vote: voteType,
-                      result: resultStr,
-                      passed,
-                      unanimous,
-                      unanimousSource,
-                      rollCallOrdinal: ordinal,
-                    })
-
-                    councillorMeetings[slug]?.add(meetingSlug)
-                  }
-                } else if (isNameShaped(voterName)) {
-                  // The row survived (it's not garbled), this entry looks
-                  // like a name, and it still didn't resolve - disclose it
-                  // rather than silently dropping it (issue #199 final
-                  // verify's disclosure requirement).
-                  unresolvedStats.set(voterName, (unresolvedStats.get(voterName) ?? 0) + 1)
-                }
+            // Read the rows as the minutes print them: a column can hold
+            // more than one side ("J. Morgan (3) RECUSED: V. Ridley"), and
+            // each side's printed count must match the names read. Where
+            // it does not, the roll call is unclear and NO per-councillor
+            // record is emitted - no list rather than a guess.
+            const rollCall = readRollCall(content.vote.rows, registry)
+            if (rollCall.unclear) {
+              garbledStats.unclearRollCalls = (garbledStats.unclearRollCalls ?? 0) + 1
+            } else {
+              for (const voter of rollCall.voters) {
+                const slug = registry[voter.canonicalName].slug
+                if (!councillorVotes[slug]) continue
+                councillorVotes[slug].push({
+                  date: meeting.datetime.split(" ")[0],
+                  meetingSlug,
+                  meetingTitle: meeting.title,
+                  meetingType: meeting.meeting_type || "Unknown",
+                  meetingUrl: meeting.url,
+                  itemNumber: itemPath,
+                  itemTitle: item.title,
+                  motionText,
+                  vote: voter.type,
+                  result: resultStr,
+                  passed,
+                  unanimous,
+                  unanimousSource,
+                  rollCallOrdinal: ordinal,
+                })
+                councillorMeetings[slug]?.add(meetingSlug)
+              }
+              for (const name of rollCall.unresolved) {
+                // Name-shaped but not in the registry - disclose it rather
+                // than silently dropping it (issue #199 final verify).
+                if (isNameShaped(name)) unresolvedStats.set(name, (unresolvedStats.get(name) ?? 0) + 1)
               }
             }
           }

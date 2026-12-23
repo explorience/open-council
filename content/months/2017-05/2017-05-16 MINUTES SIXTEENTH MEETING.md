@@ -3438,7 +3438,7 @@ Unanimous (13-0)
 
 **✅ Motion Passed**
 
-Unanimous (11-0)
+Unanimous (12-0)
 
 ### 3#6. Council Policy Manual Review of Chapters 1,
   2, 3, 4, 6 and 8
@@ -3722,6 +3722,47 @@ Unanimous (13-0)
 ### 10. Rapid Transit
   Corridors
 
+> Approve part b) of clause 10:   b)         the   Richmond Street corridor BE APPROVED as the preferred northern corridor   through the downtown;
+
+**✅ Motion Passed**
+
+<details>
+<summary>View roll call</summary>
+
+**Yea (9):** [Anna Hopkins](/councillors/current/a-hopkins), [Jesse Helmer](/councillors/former/j-helmer), [Maureen Cassidy](/councillors/former/m-cassidy), [Stephen Turner](/councillors/former/s-turner), [Matt Brown](/councillors/former/m-brown), [Paul Hubert](/councillors/former/p-hubert), [Virginia Ridley](/councillors/former/v-ridley), [Harold Usher](/councillors/former/h-l-usher), [Tanya Park](/councillors/former/t-park)
+
+**Nay (3):** [Michael van Holst](/councillors/former/m-van-holst), [Mo Salih](/councillors/former/m-salih), [Phil Squire](/councillors/former/p-squire)
+
+</details>
+
+### 10. Rapid Transit
+  Corridors
+
+> Approve part c) of clause 10:   c)         an   at-grade level crossing at the CP Railway with dedicated bus lanes BE   APPROVED as the preferred cross section on the Richmond Street corridor at   this time;
+
+**✅ Motion Passed 🔥**
+
+<details>
+<summary>View roll call</summary>
+
+**Yea (7):** [Anna Hopkins](/councillors/current/a-hopkins), [Maureen Cassidy](/councillors/former/m-cassidy), [Matt Brown](/councillors/former/m-brown), [Paul Hubert](/councillors/former/p-hubert), [Virginia Ridley](/councillors/former/v-ridley), [Harold Usher](/councillors/former/h-l-usher), [Tanya Park](/councillors/former/t-park)
+
+**Nay (5):** [Michael van Holst](/councillors/former/m-van-holst), [Mo Salih](/councillors/former/m-salih), [Jesse Helmer](/councillors/former/j-helmer), [Phil Squire](/councillors/former/p-squire), [Stephen Turner](/councillors/former/s-turner)
+
+</details>
+
+### 10. Rapid Transit
+  Corridors
+
+> Approve part d) of clause 10:   d)         alternative   methods to separate both automobile and transit vehicles from the railway in   the downtown (for example, a tunnel or grade separation, etc.) BE EVALUATED   for long term implementation; it being noted that this evaluation would be   subjec...
+
+**✅ Motion Passed**
+
+Unanimous (12-0)
+
+### 10. Rapid Transit
+  Corridors
+
 > Approve part e) of clause 10:   e)         staff   BE AUTHORIZED to contact the Canadian Transportation Agency (CTA) to request   they facilitate discussion between CP and CN Rail in order to negotiate an   agreement for CP operations to relocate and merge onto the CN operational   tracks within ...
 
 **✅ Motion Passed**
@@ -3740,6 +3781,22 @@ Unanimous (13-0)
 ### 10. Rapid Transit
   Corridors
 
+> the Richmond Corridor:  north of Queens   Avenue.
+
+**✅ Motion Passed**
+
+<details>
+<summary>View roll call</summary>
+
+**Yea (8):** [Anna Hopkins](/councillors/current/a-hopkins), [Maureen Cassidy](/councillors/former/m-cassidy), [Stephen Turner](/councillors/former/s-turner), [Matt Brown](/councillors/former/m-brown), [Paul Hubert](/councillors/former/p-hubert), [Virginia Ridley](/councillors/former/v-ridley), [Harold Usher](/councillors/former/h-l-usher), [Tanya Park](/councillors/former/t-park)
+
+**Nay (4):** [Michael van Holst](/councillors/former/m-van-holst), [Mo Salih](/councillors/former/m-salih), [Jesse Helmer](/councillors/former/j-helmer), [Phil Squire](/councillors/former/p-squire)
+
+</details>
+
+### 10. Rapid Transit
+  Corridors
+
 > Approve part f) of clause 10 as it relates to the South Corridor:  Wellington   Road south of King Street regardless of King Street or couplet.
 
 **✅ Motion Passed**
@@ -3749,7 +3806,7 @@ Unanimous (13-0)
 
 **Yea (8):** [Josh Morgan](/councillors/current/j-morgan), [Anna Hopkins](/councillors/current/a-hopkins), [Mo Salih](/councillors/former/m-salih), [Jesse Helmer](/councillors/former/j-helmer), [Maureen Cassidy](/councillors/former/m-cassidy), [Matt Brown](/councillors/former/m-brown), [Paul Hubert](/councillors/former/p-hubert), [Harold Usher](/councillors/former/h-l-usher)
 
-**Nay (3):** [Michael van Holst](/councillors/former/m-van-holst), [Stephen Turner](/councillors/former/s-turner), [Tanya Park](/councillors/former/t-park)
+**Nay (2):** [Michael van Holst](/councillors/former/m-van-holst), [Phil Squire](/councillors/former/p-squire)
 
 </details>
 
@@ -3782,6 +3839,22 @@ Unanimous (13-0)
 **Yea (12):** [Josh Morgan](/councillors/current/j-morgan), [Anna Hopkins](/councillors/current/a-hopkins), [Michael van Holst](/councillors/former/m-van-holst), [Mo Salih](/councillors/former/m-salih), [Jesse Helmer](/councillors/former/j-helmer), [Maureen Cassidy](/councillors/former/m-cassidy), [Stephen Turner](/councillors/former/s-turner), [Matt Brown](/councillors/former/m-brown), [Paul Hubert](/councillors/former/p-hubert), [Virginia Ridley](/councillors/former/v-ridley), [Harold Usher](/councillors/former/h-l-usher), [Tanya Park](/councillors/former/t-park)
 
 **Nay (1):** [Phil Squire](/councillors/former/p-squire)
+
+</details>
+
+### 10. Rapid Transit
+  Corridors
+
+> Approve part g) of clause 10:   g)         subject   to the approval of c), the implementation of the Adelaide Street / CP railway   grade separation BE CONSIDERED a necessary element of the rapid transit   system and a request for funding under the Public Transit Infrastructure Fund   Phase II p...
+
+**✅ Motion Passed**
+
+<details>
+<summary>View roll call</summary>
+
+**Yea (11):** [Anna Hopkins](/councillors/current/a-hopkins), [Michael van Holst](/councillors/former/m-van-holst), [Mo Salih](/councillors/former/m-salih), [Maureen Cassidy](/councillors/former/m-cassidy), [Phil Squire](/councillors/former/p-squire), [Stephen Turner](/councillors/former/s-turner), [Matt Brown](/councillors/former/m-brown), [Paul Hubert](/councillors/former/p-hubert), [Virginia Ridley](/councillors/former/v-ridley), [Harold Usher](/councillors/former/h-l-usher), [Tanya Park](/councillors/former/t-park)
+
+**Nay (1):** [Jesse Helmer](/councillors/former/j-helmer)
 
 </details>
 
@@ -3836,77 +3909,6 @@ Unanimous (13-0)
 **✅ Motion Passed**
 
 Unanimous (13-0)
-
-### 10. Rapid Transit
-  Corridors
-
-> Approve part b) of clause 10:   b)         the   Richmond Street corridor BE APPROVED as the preferred northern corridor   through the downtown;
-
-**✅ Motion Passed**
-
-<details>
-<summary>View roll call</summary>
-
-**Yea (9):** [Anna Hopkins](/councillors/current/a-hopkins), [Jesse Helmer](/councillors/former/j-helmer), [Maureen Cassidy](/councillors/former/m-cassidy), [Stephen Turner](/councillors/former/s-turner), [Matt Brown](/councillors/former/m-brown), [Paul Hubert](/councillors/former/p-hubert), [Virginia Ridley](/councillors/former/v-ridley), [Harold Usher](/councillors/former/h-l-usher), [Tanya Park](/councillors/former/t-park)
-
-**Nay (2):** [Michael van Holst](/councillors/former/m-van-holst), [Mo Salih](/councillors/former/m-salih)
-
-</details>
-
-### 10. Rapid Transit
-  Corridors
-
-> Approve part c) of clause 10:   c)         an   at-grade level crossing at the CP Railway with dedicated bus lanes BE   APPROVED as the preferred cross section on the Richmond Street corridor at   this time;
-
-**✅ Motion Passed 🔥**
-
-<details>
-<summary>View roll call</summary>
-
-**Yea (7):** [Anna Hopkins](/councillors/current/a-hopkins), [Maureen Cassidy](/councillors/former/m-cassidy), [Matt Brown](/councillors/former/m-brown), [Paul Hubert](/councillors/former/p-hubert), [Virginia Ridley](/councillors/former/v-ridley), [Harold Usher](/councillors/former/h-l-usher), [Tanya Park](/councillors/former/t-park)
-
-**Nay (4):** [Michael van Holst](/councillors/former/m-van-holst), [Mo Salih](/councillors/former/m-salih), [Jesse Helmer](/councillors/former/j-helmer), [Phil Squire](/councillors/former/p-squire)
-
-</details>
-
-### 10. Rapid Transit
-  Corridors
-
-> Approve part d) of clause 10:   d)         alternative   methods to separate both automobile and transit vehicles from the railway in   the downtown (for example, a tunnel or grade separation, etc.) BE EVALUATED   for long term implementation; it being noted that this evaluation would be   subjec...
-
-**✅ Motion Passed**
-
-Unanimous (11-0)
-
-### 10. Rapid Transit
-  Corridors
-
-> the Richmond Corridor:  north of Queens   Avenue.
-
-**✅ Motion Passed**
-
-<details>
-<summary>View roll call</summary>
-
-**Yea (8):** [Anna Hopkins](/councillors/current/a-hopkins), [Maureen Cassidy](/councillors/former/m-cassidy), [Stephen Turner](/councillors/former/s-turner), [Matt Brown](/councillors/former/m-brown), [Paul Hubert](/councillors/former/p-hubert), [Virginia Ridley](/councillors/former/v-ridley), [Harold Usher](/councillors/former/h-l-usher), [Tanya Park](/councillors/former/t-park)
-
-**Nay (3):** [Michael van Holst](/councillors/former/m-van-holst), [Mo Salih](/councillors/former/m-salih), [Jesse Helmer](/councillors/former/j-helmer)
-
-</details>
-
-### 10. Rapid Transit
-  Corridors
-
-> Approve part g) of clause 10:   g)         subject   to the approval of c), the implementation of the Adelaide Street / CP railway   grade separation BE CONSIDERED a necessary element of the rapid transit   system and a request for funding under the Public Transit Infrastructure Fund   Phase II p...
-
-**✅ Motion Passed**
-
-<details>
-<summary>View roll call</summary>
-
-**Yea (11):** [Anna Hopkins](/councillors/current/a-hopkins), [Michael van Holst](/councillors/former/m-van-holst), [Mo Salih](/councillors/former/m-salih), [Maureen Cassidy](/councillors/former/m-cassidy), [Phil Squire](/councillors/former/p-squire), [Stephen Turner](/councillors/former/s-turner), [Matt Brown](/councillors/former/m-brown), [Paul Hubert](/councillors/former/p-hubert), [Virginia Ridley](/councillors/former/v-ridley), [Harold Usher](/councillors/former/h-l-usher), [Tanya Park](/councillors/former/t-park)
-
-</details>
 
 ### 13. Amendments To The
   Traffic And Parking By-law (Relates to Bill No. 205)

@@ -2354,7 +2354,7 @@ Unanimous (15-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### 5#5. Appointment to the University of Western
   Ontario Board of Governors
@@ -2381,7 +2381,7 @@ Unanimous (15-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### 8#3. Request for
   Municipal Council Support Resolution - Ground Mounted Solar Project Under the
@@ -2391,7 +2391,7 @@ Unanimous (13-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### IV. COMMITTEE
   OF THE WHOLE, IN CAMERA
@@ -2437,7 +2437,7 @@ Unanimous (15-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### 8. Fees for Fire
   Prevention Office Services

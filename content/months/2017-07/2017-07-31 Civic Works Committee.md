@@ -473,7 +473,7 @@ Unanimous (3-0)
 **✅ Motion
   Passed**
 
-Unanimous (1-0)
+Unanimous (2-0)
 
 ### 9. 8th Report of the
   Cycling Advisory Committee

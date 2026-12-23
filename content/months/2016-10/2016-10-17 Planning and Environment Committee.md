@@ -994,7 +994,7 @@ Unanimous (4-0)
 **✅ Motion
   Passed**
 
-Unanimous (3-0)
+Unanimous (4-0)
 
 ### 8. Properties located
   at 1680 Richmond Street and 95 and 97 Fanshawe Park Road East (Z-8652)

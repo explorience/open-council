@@ -862,7 +862,7 @@ The meeting adjourned at 7:10 PM.
 **✅ Motion
   Passed**
 
-Unanimous (4-0)
+Unanimous (5-0)
 
 ### 3. STAFF REPORT -
   Subdivision Special Provisions - Hajjar Subdivision (39T-15505)
@@ -892,7 +892,7 @@ Unanimous (6-0)
 **✅ Motion
   Passed**
 
-Unanimous (4-0)
+Unanimous (5-0)
 
 ### 6. STAFF REPORT - Property
   located at 1295 Riverbend Road (H-8784)

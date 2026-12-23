@@ -858,6 +858,16 @@ Unanimous (5-0)
 > Motion   Passed
 
 **✅ Motion
+  Passed**
+
+Unanimous (4-0)
+
+### 11. STAFF REPORT -
+  Ministers Modifications to the London Plan - Secondary Dwelling Units
+
+> Motion   Passed
+
+**✅ Motion
   Passed 🔥**
 
 <details>
@@ -868,16 +878,6 @@ Unanimous (5-0)
 **Nay (1):** [Stephen Turner](/councillors/former/s-turner)
 
 </details>
-
-### 11. STAFF REPORT -
-  Ministers Modifications to the London Plan - Secondary Dwelling Units
-
-> Motion   Passed
-
-**✅ Motion
-  Passed**
-
-Unanimous (3-0)
 
 ### 12. STAFF REPORT - The
   London Plan - Appeals to the Ontario Municipal Board

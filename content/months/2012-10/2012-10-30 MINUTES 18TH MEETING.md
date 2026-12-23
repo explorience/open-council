@@ -4455,7 +4455,7 @@ Motion Passed
 
 ## Votes
 
-*48 substantive votes at this meeting (19 contested, 29 unanimous). Procedural motions excluded.*
+*47 substantive votes at this meeting (19 contested, 28 unanimous). Procedural motions excluded.*
 
 ### 1#11. Disclosures
   of Pecuniary Interest
@@ -4501,15 +4501,6 @@ Unanimous (13-0)
 Passed**
 
 Unanimous (13-0)
-
-### 11#5. Banner Signs
-
-> The   motion to Approve clauses 10 and 11 is put.
-
-**✅ Motion
-Passed**
-
-Unanimous (10-0)
 
 ### 16#2. Property located at
   1476 Aldersbrook Road (OZ-8069)
@@ -4876,6 +4867,8 @@ Unanimous (13-0)
 
 **Yea (10):** [Paul Van Meerbergen](/councillors/current/p-van-meerbergen), [Matt Brown](/councillors/former/m-brown), [Harold Usher](/councillors/former/h-l-usher), [Joe Fontana](/councillors/former/j-f-fontana), [Nancy Branscombe](/councillors/former/n-branscombe), [Dale Henderson](/councillors/former/d-g-henderson), [Bud Polhill](/councillors/former/b-polhill), [Sandy White](/councillors/former/s-white), [Judy Bryant](/councillors/former/j-p-bryant), [Denise Brown](/councillors/former/d-brown)
 
+**Nay (1):** [Stephen Orser](/councillors/former/s-orser)
+
 </details>
 
 ### 8#4. Property located at
@@ -4890,7 +4883,7 @@ Unanimous (13-0)
 
 **Yea (2):** [Nancy Branscombe](/councillors/former/n-branscombe), [Judy Bryant](/councillors/former/j-p-bryant)
 
-**Nay (8):** [Paul Van Meerbergen](/councillors/current/p-van-meerbergen), [Matt Brown](/councillors/former/m-brown), [Harold Usher](/councillors/former/h-l-usher), [Joe Fontana](/councillors/former/j-f-fontana), [Stephen Orser](/councillors/former/s-orser), [Dale Henderson](/councillors/former/d-g-henderson), [Bud Polhill](/councillors/former/b-polhill), [Denise Brown](/councillors/former/d-brown)
+**Nay (9):** [Paul Van Meerbergen](/councillors/current/p-van-meerbergen), [Matt Brown](/councillors/former/m-brown), [Harold Usher](/councillors/former/h-l-usher), [Joe Fontana](/councillors/former/j-f-fontana), [Stephen Orser](/councillors/former/s-orser), [Dale Henderson](/councillors/former/d-g-henderson), [Bud Polhill](/councillors/former/b-polhill), [Sandy White](/councillors/former/s-white), [Denise Brown](/councillors/former/d-brown)
 
 </details>
 
@@ -4901,7 +4894,7 @@ Unanimous (13-0)
 
 **✅ Motion Passed**
 
-Unanimous (10-0)
+Unanimous (11-0)
 
 ### 9#2. Offer from 1803302
   Ontario Limited to Purchase 2.87 Acres Identified as Part Lot 27, Plan
@@ -4911,7 +4904,7 @@ Unanimous (10-0)
 
 **✅ Motion Passed**
 
-Unanimous (11-0)
+Unanimous (12-0)
 
 ### III. CONFIRMATION
   AND SIGNING OF THE MINUTES OF THE SEVENTEENTH MEETING HELD ON OCTOBER 9, 2012
@@ -4937,7 +4930,7 @@ Unanimous (13-0)
 
 **✅ Motion Passed**
 
-Unanimous (11-0)
+Unanimous (12-0)
 
 ### XII. BY-LAWS
 
@@ -4945,7 +4938,7 @@ Unanimous (11-0)
 
 **✅ Motion Passed**
 
-Unanimous (11-0)
+Unanimous (12-0)
 
 ### XII. BY-LAWS
 
@@ -4953,7 +4946,7 @@ Unanimous (11-0)
 
 **✅ Motion Passed**
 
-Unanimous (11-0)
+Unanimous (12-0)
 
 ### XII. BY-LAWS
 
@@ -5007,7 +5000,7 @@ Unanimous (13-0)
 
 **✅ Motion Passed**
 
-Unanimous (11-0)
+Unanimous (12-0)
 
 ### 13. Make your
   Municipality more Cardiac Safe

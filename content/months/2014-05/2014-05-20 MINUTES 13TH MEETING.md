@@ -2375,6 +2375,8 @@ Unanimous (11-0)
 
 **Yea (10):** [Matt Brown](/councillors/former/m-brown), [Bill Armstrong](/councillors/former/b-armstrong), [Paul Hubert](/councillors/former/p-hubert), [Harold Usher](/councillors/former/h-l-usher), [Joe Fontana](/councillors/former/j-f-fontana), [Joni Baechler](/councillors/former/j-l-baechler), [Bud Polhill](/councillors/former/b-polhill), [Sandy White](/councillors/former/s-white), [Judy Bryant](/councillors/former/j-p-bryant), [Denise Brown](/councillors/former/d-brown)
 
+**Nay (1):** [Dale Henderson](/councillors/former/d-g-henderson)
+
 </details>
 
 ### 4#6. London &
@@ -2444,7 +2446,7 @@ Unanimous (12-0)
 
 **✅ Motion Passed**
 
-Unanimous (10-0)
+Unanimous (11-0)
 
 ### 6#4. Consideration of
   Nominees for Appointment to the Board of Directors of the Greater London

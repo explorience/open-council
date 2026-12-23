@@ -5,18 +5,18 @@ slug: "b-armstrong"
 meetingCount: 286
 yearsActive: "2010 - 2018"
 isCurrent: false
-totalVotes: 6510
-votesYea: 6099
-votesNay: 328
+totalVotes: 6531
+votesYea: 6100
+votesNay: 337
 votesAbsent: 83
-votesRecused: 0
+votesRecused: 11
 votesAbstained: 0
 votesOther: 0
 attendanceRate: 94.0
-participationRate: 98.7
-yeaRate: 94.9
-contestedDissentRate: 19.4
-contestedVotes: 1543
+participationRate: 98.6
+yeaRate: 94.8
+contestedDissentRate: 20.1
+contestedVotes: 1539
 prefillQuestions:
   - "What were the key decisions?"
   - "What topics were discussed most?"
@@ -33,11 +33,11 @@ prefillQuestions:
 
 | Statistic | Count |
 |-----------|-------|
-| Total Votes | 6,510 |
-| Voted Yea | 6,099 (93.7%) |
-| Voted Nay | 328 (5.0%) |
+| Total Votes | 6,531 |
+| Voted Yea | 6,100 (93.4%) |
+| Voted Nay | 337 (5.2%) |
 | Absent | 83 (1.3%) |
-| Recused (conflict of interest) | 0 (0.0%) |
+| Recused (conflict of interest) | 11 (0.2%) |
 | Abstained | 0 (0.0%) |
 
 *Recused = declared a pecuniary interest and stepped out of the vote, an ethical/legal requirement - not the same as being absent.*
@@ -49,17 +49,17 @@ prefillQuestions:
 
 | Statistic | Count |
 |-----------|-------|
-| Substantive Votes | 5,396 |
-| Voted Yea | 5,022 (93.9%) |
-| Voted Nay | 328 (6.1%) |
+| Substantive Votes | 5,418 |
+| Voted Yea | 5,026 (93.7%) |
+| Voted Nay | 337 (6.3%) |
 
 
 ### Dissent on Contested Votes
 
 *Only counts non-unanimous votes where the councillor participated*
 
-- **Dissent Rate**: 19.4%
-- **Contested Votes**: 1,543
+- **Dissent Rate**: 20.1%
+- **Contested Votes**: 1,539
 
 *Dissent = voting against the final outcome (e.g., voting "nay" on a motion that passed)*
 
@@ -70,9 +70,9 @@ prefillQuestions:
 
 | Statistic | Count |
 |-----------|-------|
-| Budget Votes | 762 |
-| Voted Yea | 684 (90.0%) |
-| Voted Nay | 76 (10.0%) |
+| Budget Votes | 779 |
+| Voted Yea | 695 (89.7%) |
+| Voted Nay | 80 (10.3%) |
 | Absent | 2 |
 
 
@@ -94,10 +94,10 @@ prefillQuestions:
 
 | Committee | Votes | Yea | Nay | Participation |
 |-----------|------:|----:|----:|--------------:|
-| Council | 4,444 | 4,156 | 219 | 98.4% |
-| Strategic Priorities and Policy Committee | 1,018 | 916 | 94 | 99.2% |
-| Community and Protective Services Committee | 787 | 767 | 14 | 99.2% |
-| Civic Works Committee | 261 | 260 | 1 | 100.0% |
+| Council | 4,445 | 4,143 | 222 | 98.2% |
+| Strategic Priorities and Policy Committee | 1,039 | 930 | 101 | 99.2% |
+| Community and Protective Services Committee | 785 | 766 | 13 | 99.2% |
+| Civic Works Committee | 262 | 261 | 1 | 100.0% |
 
 
 ## Notable Dissenting Votes

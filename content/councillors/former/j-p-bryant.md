@@ -5,18 +5,18 @@ slug: "j-p-bryant"
 meetingCount: 168
 yearsActive: "2010 - 2014"
 isCurrent: false
-totalVotes: 2851
-votesYea: 2640
-votesNay: 211
+totalVotes: 2917
+votesYea: 2659
+votesNay: 219
 votesAbsent: 0
-votesRecused: 0
+votesRecused: 39
 votesAbstained: 0
 votesOther: 0
 attendanceRate: 89.7
-participationRate: 100.0
-yeaRate: 92.6
-contestedDissentRate: 25.8
-contestedVotes: 712
+participationRate: 98.7
+yeaRate: 92.4
+contestedDissentRate: 26.8
+contestedVotes: 717
 prefillQuestions:
   - "What were the key decisions?"
   - "What topics were discussed most?"
@@ -33,11 +33,11 @@ prefillQuestions:
 
 | Statistic | Count |
 |-----------|-------|
-| Total Votes | 2,851 |
-| Voted Yea | 2,640 (92.6%) |
-| Voted Nay | 211 (7.4%) |
+| Total Votes | 2,917 |
+| Voted Yea | 2,659 (91.2%) |
+| Voted Nay | 219 (7.5%) |
 | Absent | 0 (0.0%) |
-| Recused (conflict of interest) | 0 (0.0%) |
+| Recused (conflict of interest) | 39 (1.3%) |
 | Abstained | 0 (0.0%) |
 
 *Recused = declared a pecuniary interest and stepped out of the vote, an ethical/legal requirement - not the same as being absent.*
@@ -49,17 +49,17 @@ prefillQuestions:
 
 | Statistic | Count |
 |-----------|-------|
-| Substantive Votes | 2,551 |
-| Voted Yea | 2,340 (91.7%) |
-| Voted Nay | 211 (8.3%) |
+| Substantive Votes | 2,599 |
+| Voted Yea | 2,346 (91.5%) |
+| Voted Nay | 219 (8.5%) |
 
 
 ### Dissent on Contested Votes
 
 *Only counts non-unanimous votes where the councillor participated*
 
-- **Dissent Rate**: 25.8%
-- **Contested Votes**: 712
+- **Dissent Rate**: 26.8%
+- **Contested Votes**: 717
 
 *Dissent = voting against the final outcome (e.g., voting "nay" on a motion that passed)*
 
@@ -70,9 +70,9 @@ prefillQuestions:
 
 | Statistic | Count |
 |-----------|-------|
-| Budget Votes | 444 |
-| Voted Yea | 399 (89.9%) |
-| Voted Nay | 45 (10.1%) |
+| Budget Votes | 445 |
+| Voted Yea | 396 (89.2%) |
+| Voted Nay | 48 (10.8%) |
 | Absent | 0 |
 
 
@@ -94,10 +94,10 @@ prefillQuestions:
 
 | Committee | Votes | Yea | Nay | Participation |
 |-----------|------:|----:|----:|--------------:|
-| Council | 2,120 | 1,968 | 152 | 100.0% |
-| Strategic Priorities and Policy Committee | 314 | 267 | 47 | 100.0% |
-| Corporate Services Committee | 223 | 216 | 7 | 100.0% |
-| Community and Protective Services Committee | 166 | 162 | 4 | 100.0% |
+| Council | 2,187 | 1,993 | 161 | 98.5% |
+| Strategic Priorities and Policy Committee | 311 | 262 | 46 | 99.0% |
+| Corporate Services Committee | 225 | 216 | 7 | 99.1% |
+| Community and Protective Services Committee | 166 | 161 | 4 | 99.4% |
 | Planning and Environment Committee | 28 | 27 | 1 | 100.0% |
 
 

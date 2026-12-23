@@ -5,18 +5,18 @@ slug: "j-b-swan"
 meetingCount: 147
 yearsActive: "2010 - 2014"
 isCurrent: false
-totalVotes: 2767
-votesYea: 2580
-votesNay: 187
+totalVotes: 2788
+votesYea: 2564
+votesNay: 185
 votesAbsent: 0
-votesRecused: 0
+votesRecused: 39
 votesAbstained: 0
 votesOther: 0
 attendanceRate: 88.2
-participationRate: 100.0
-yeaRate: 93.2
-contestedDissentRate: 17.5
-contestedVotes: 725
+participationRate: 98.6
+yeaRate: 93.3
+contestedDissentRate: 17.6
+contestedVotes: 715
 prefillQuestions:
   - "What were the key decisions?"
   - "What topics were discussed most?"
@@ -33,11 +33,11 @@ prefillQuestions:
 
 | Statistic | Count |
 |-----------|-------|
-| Total Votes | 2,767 |
-| Voted Yea | 2,580 (93.2%) |
-| Voted Nay | 187 (6.8%) |
+| Total Votes | 2,788 |
+| Voted Yea | 2,564 (92.0%) |
+| Voted Nay | 185 (6.6%) |
 | Absent | 0 (0.0%) |
-| Recused (conflict of interest) | 0 (0.0%) |
+| Recused (conflict of interest) | 39 (1.4%) |
 | Abstained | 0 (0.0%) |
 
 *Recused = declared a pecuniary interest and stepped out of the vote, an ethical/legal requirement - not the same as being absent.*
@@ -49,17 +49,17 @@ prefillQuestions:
 
 | Statistic | Count |
 |-----------|-------|
-| Substantive Votes | 2,457 |
-| Voted Yea | 2,270 (92.4%) |
-| Voted Nay | 187 (7.6%) |
+| Substantive Votes | 2,470 |
+| Voted Yea | 2,255 (92.4%) |
+| Voted Nay | 185 (7.6%) |
 
 
 ### Dissent on Contested Votes
 
 *Only counts non-unanimous votes where the councillor participated*
 
-- **Dissent Rate**: 17.5%
-- **Contested Votes**: 725
+- **Dissent Rate**: 17.6%
+- **Contested Votes**: 715
 
 *Dissent = voting against the final outcome (e.g., voting "nay" on a motion that passed)*
 
@@ -70,9 +70,9 @@ prefillQuestions:
 
 | Statistic | Count |
 |-----------|-------|
-| Budget Votes | 464 |
-| Voted Yea | 417 (89.9%) |
-| Voted Nay | 47 (10.1%) |
+| Budget Votes | 470 |
+| Voted Yea | 412 (89.8%) |
+| Voted Nay | 47 (10.2%) |
 | Absent | 0 |
 
 
@@ -94,9 +94,9 @@ prefillQuestions:
 
 | Committee | Votes | Yea | Nay | Participation |
 |-----------|------:|----:|----:|--------------:|
-| Council | 2,183 | 2,053 | 130 | 100.0% |
-| Strategic Priorities and Policy Committee | 351 | 301 | 50 | 100.0% |
-| Corporate Services Committee | 233 | 226 | 7 | 100.0% |
+| Council | 2,204 | 2,043 | 129 | 98.5% |
+| Strategic Priorities and Policy Committee | 350 | 295 | 49 | 98.3% |
+| Corporate Services Committee | 234 | 226 | 7 | 99.6% |
 
 
 ## Notable Dissenting Votes

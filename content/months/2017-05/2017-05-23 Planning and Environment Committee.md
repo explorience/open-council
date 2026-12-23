@@ -1179,7 +1179,7 @@ The meeting adjourned at 11:40 PM.
 
 ## Votes
 
-*22 substantive votes at this meeting (3 contested, 19 unanimous). Procedural motions excluded.*
+*21 substantive votes at this meeting (2 contested, 19 unanimous). Procedural motions excluded.*
 
 ### 2. 6th Report of the
   Advisory Committee on the Environment
@@ -1189,7 +1189,7 @@ The meeting adjourned at 11:40 PM.
 **✅ Motion
   Passed**
 
-Unanimous (3-0)
+Unanimous (4-0)
 
 ### 3. Old Victoria East
   Subdivision - South Parcel - 1691 Hamilton Road (39T-13502)
@@ -1289,23 +1289,6 @@ Unanimous (5-0)
   Passed**
 
 Unanimous (5-0)
-
-### 8. PUBLIC
-  PARTICIPATION MEETING - Property located at 8076 Longwoods Road (Z-8735)
-
-> Motion   Passed
-
-**✅ Motion
-  Passed 🔥**
-
-<details>
-<summary>View roll call</summary>
-
-**Yea (4):** [Anna Hopkins](/councillors/current/a-hopkins), [Stephen Turner](/councillors/former/s-turner), [Matt Brown](/councillors/former/m-brown), [Tanya Park](/councillors/former/t-park)
-
-**Nay (2):** [Jesse Helmer](/councillors/former/j-helmer), [Maureen Cassidy](/councillors/former/m-cassidy)
-
-</details>
 
 ### 8. PUBLIC
   PARTICIPATION MEETING - Property located at 8076 Longwoods Road (Z-8735)

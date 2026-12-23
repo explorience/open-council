@@ -404,7 +404,7 @@ Unanimous (12-0)
 **✅ Motion
   Passed**
 
-Unanimous (10-0)
+Unanimous (11-0)
 
 ### 3. Appointments to the
   Striking Committee

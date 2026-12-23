@@ -36,23 +36,23 @@
     "trendDirection": "stable"
   },
   "voting": {
-    "totalVotes": 3635,
-    "yeas": 3436,
-    "nays": 199,
+    "totalVotes": 3640,
+    "yeas": 3421,
+    "nays": 198,
     "absent": 0,
-    "participationRate": 100,
-    "yeaRate": 94.52544704264099,
-    "contestedDissentRate": 21.984924623115578,
-    "contestedVotes": 796,
-    "substantiveVotes": 3301,
-    "substantiveYeas": 3102,
-    "substantiveNays": 199,
-    "substantiveParticipationRate": 100,
-    "substantiveYeaRate": 93.97152378067253
+    "participationRate": 99.42307692307692,
+    "yeaRate": 94.52887537993921,
+    "contestedDissentRate": 22.025316455696203,
+    "contestedVotes": 790,
+    "substantiveVotes": 3303,
+    "substantiveYeas": 3090,
+    "substantiveNays": 198,
+    "substantiveParticipationRate": 99.54586739327884,
+    "substantiveYeaRate": 93.97810218978103
   },
   "budgetVoting": {
-    "totalBudgetVotes": 461,
-    "budgetYeas": 415,
+    "totalBudgetVotes": 457,
+    "budgetYeas": 411,
     "budgetNays": 46,
     "budgetAbsent": 0
   },
@@ -153,29 +153,29 @@
   "committeeActivity": [
     {
       "committee": "Council",
-      "totalVotes": 2313,
-      "yeas": 2179,
+      "totalVotes": 2322,
+      "yeas": 2169,
       "nays": 134,
-      "participationRate": 100
+      "participationRate": 99.1817398794143
     },
     {
       "committee": "Planning and Environment Committee",
-      "totalVotes": 728,
-      "yeas": 717,
+      "totalVotes": 727,
+      "yeas": 714,
       "nays": 11,
-      "participationRate": 100
+      "participationRate": 99.72489683631362
     },
     {
       "committee": "Strategic Priorities and Policy Committee",
-      "totalVotes": 338,
-      "yeas": 288,
-      "nays": 50,
+      "totalVotes": 334,
+      "yeas": 285,
+      "nays": 49,
       "participationRate": 100
     },
     {
       "committee": "Corporate Services Committee",
-      "totalVotes": 256,
-      "yeas": 252,
+      "totalVotes": 257,
+      "yeas": 253,
       "nays": 4,
       "participationRate": 100
     }

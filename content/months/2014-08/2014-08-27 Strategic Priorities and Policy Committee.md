@@ -289,27 +289,7 @@ The
 
 ## Votes
 
-*6 substantive votes at this meeting (0 contested, 6 unanimous). Procedural motions excluded.*
-
-### 2. London Hydro
-  Promissory Note - Agreements
-
-> Motion   Passed
-
-**✅ Motion
-  Passed**
-
-Unanimous (8-0)
-
-### 3. Composition -
-  London Public Library Board
-
-> Motion   Passed
-
-**✅ Motion
-  Passed**
-
-Unanimous (8-0)
+*4 substantive votes at this meeting (0 contested, 4 unanimous). Procedural motions excluded.*
 
 ### 4. 2011 - 2014 Report
   to the Community - Verbal (City Manager)

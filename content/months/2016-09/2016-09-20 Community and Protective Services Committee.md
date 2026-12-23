@@ -323,7 +323,7 @@ C-3      ADDED
 
 ## Votes
 
-*8 substantive votes at this meeting (1 contested, 7 unanimous). Procedural motions excluded.*
+*7 substantive votes at this meeting (0 contested, 7 unanimous). Procedural motions excluded.*
 
 ### 2. Museum London
   Endowment Fund
@@ -355,23 +355,6 @@ Unanimous (3-0)
   Passed**
 
 Unanimous (5-0)
-
-### 6. 8th Report of the
-  London Diversity and Race Relations Advisory Committee
-
-> Motion   Passed    Voting   Record:   Motion   to approve part a).
-
-**✅ Motion
-  Passed 🔥**
-
-<details>
-<summary>View roll call</summary>
-
-**Yea (3):** [Mo Salih](/councillors/former/m-salih), [Bill Armstrong](/councillors/former/b-armstrong), [Virginia Ridley](/councillors/former/v-ridley)
-
-**Nay (3):** [Mo Salih](/councillors/former/m-salih), [Virginia Ridley](/councillors/former/v-ridley), [Harold Usher](/councillors/former/h-l-usher)
-
-</details>
 
 ### 7. 8th Report of the
   Accessibility Advisory Committee

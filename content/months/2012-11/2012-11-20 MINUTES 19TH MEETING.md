@@ -3586,7 +3586,7 @@ Passed
 
 **✅ Motion Passed**
 
-Unanimous (11-0)
+Unanimous (12-0)
 
 ### 10#2. Property located at
   181 Skyline Avenue
@@ -3700,7 +3700,7 @@ Unanimous (12-0)
 
 **✅ Motion Passed**
 
-Unanimous (11-0)
+Unanimous (12-0)
 
 ### 2#6. Property
   located at 4675 Wellington Road South
@@ -3709,7 +3709,7 @@ Unanimous (11-0)
 
 **✅ Motion Passed**
 
-Unanimous (11-0)
+Unanimous (12-0)
 
 ### 2#9. Investment and Economic Prosperity
     Proposal Assessment Process

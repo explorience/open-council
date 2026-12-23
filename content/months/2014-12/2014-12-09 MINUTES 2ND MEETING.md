@@ -1698,7 +1698,7 @@ Unanimous (15-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### 12. Consideration of
     Appointment to the City of London and London District Catholic School Board
@@ -1708,7 +1708,7 @@ Unanimous (13-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### 13. Consideration of
     Appointment to the City of London and Thames Valley District School Board
@@ -1718,7 +1718,7 @@ Unanimous (13-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### 13. Consideration of
     Appointment to the City of London and Thames Valley District School Board
@@ -1854,7 +1854,7 @@ Unanimous (15-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### 45. Consideration of Appointment to the
   Plumbers' and Drain Layers' Examining Board

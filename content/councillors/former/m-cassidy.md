@@ -5,9 +5,9 @@ slug: "m-cassidy"
 meetingCount: 536
 yearsActive: "2014 - 2022"
 isCurrent: false
-totalVotes: 9650
-votesYea: 8780
-votesNay: 396
+totalVotes: 9643
+votesYea: 8774
+votesNay: 395
 votesAbsent: 184
 votesRecused: 18
 votesAbstained: 2
@@ -33,9 +33,9 @@ prefillQuestions:
 
 | Statistic | Count |
 |-----------|-------|
-| Total Votes | 9,650 |
-| Voted Yea | 8,780 (91.0%) |
-| Voted Nay | 396 (4.1%) |
+| Total Votes | 9,643 |
+| Voted Yea | 8,774 (91.0%) |
+| Voted Nay | 395 (4.1%) |
 | Absent | 184 (1.9%) |
 | Recused (conflict of interest) | 18 (0.2%) |
 | Abstained | 2 (0.0%) |
@@ -50,9 +50,9 @@ prefillQuestions:
 
 | Statistic | Count |
 |-----------|-------|
-| Substantive Votes | 6,852 |
-| Voted Yea | 6,089 (93.9%) |
-| Voted Nay | 396 (6.1%) |
+| Substantive Votes | 6,850 |
+| Voted Yea | 6,088 (93.9%) |
+| Voted Nay | 395 (6.1%) |
 
 
 ### Dissent on Contested Votes
@@ -95,12 +95,12 @@ prefillQuestions:
 
 | Committee | Votes | Yea | Nay | Participation |
 |-----------|------:|----:|----:|--------------:|
-| Council | 4,338 | 3,984 | 234 | 97.2% |
-| Planning and Environment Committee | 1,956 | 1,871 | 33 | 97.3% |
+| Council | 4,334 | 3,980 | 234 | 97.2% |
+| Planning and Environment Committee | 1,955 | 1,871 | 32 | 97.3% |
 | Strategic Priorities and Policy Committee | 1,858 | 1,487 | 104 | 85.6% |
-| Community and Protective Services Committee | 601 | 588 | 12 | 99.8% |
+| Community and Protective Services Committee | 600 | 587 | 12 | 99.8% |
 | Corporate Services Committee | 502 | 470 | 3 | 94.2% |
-| Civic Works Committee | 395 | 380 | 10 | 98.7% |
+| Civic Works Committee | 394 | 379 | 10 | 98.7% |
 
 
 ## Notable Dissenting Votes

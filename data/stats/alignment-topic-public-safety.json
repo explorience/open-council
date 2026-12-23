@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T23:52:09.885Z",
+  "generatedAt": "2026-12-23T12:11:28.189Z",
   "matrix": {
     "j-morgan": {
       "h-mcalister": 98.02371541501977,
@@ -10,7 +10,7 @@
       "s-trosow": 92.7710843373494,
       "c-rahman": 98.82352941176471,
       "s-lehman": 98.6784140969163,
-      "a-hopkins": 95.76988155668359,
+      "a-hopkins": 96.09507640067912,
       "p-van-meerbergen": 95.85152838427948,
       "s-franke": 95.96774193548387,
       "e-peloza": 96.99570815450643,
@@ -146,7 +146,7 @@
       "s-hillier": 98.05068226120858
     },
     "a-hopkins": {
-      "j-morgan": 95.76988155668359,
+      "j-morgan": 96.09507640067912,
       "h-mcalister": 96.91629955947137,
       "s-lewis": 95.80838323353294,
       "p-cuddy": 95.57522123893806,
@@ -306,5 +306,5 @@
   ],
   "type": "topic",
   "topicName": "public-safety",
-  "motionCount": 1292
+  "motionCount": 1291
 }

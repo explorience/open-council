@@ -1156,7 +1156,7 @@ Unanimous (13-0)
 
 **✅ Motion Passed**
 
-Unanimous (11-0)
+Unanimous (12-0)
 
 ### XIII. BY-LAWS
 
@@ -1164,7 +1164,7 @@ Unanimous (11-0)
 
 **✅ Motion Passed**
 
-Unanimous (11-0)
+Unanimous (12-0)
 
 ### XIII. BY-LAWS
 
@@ -1172,7 +1172,7 @@ Unanimous (11-0)
 
 **✅ Motion Passed**
 
-Unanimous (11-0)
+Unanimous (12-0)
 
 ### XIII. BY-LAWS
 
@@ -1189,7 +1189,7 @@ Unanimous (12-0)
 
 **✅ Motion Passed**
 
-Unanimous (10-0)
+Unanimous (11-0)
 
 ### 14. Enquiry - Property
   located at Huron Street and Adelaide Street North

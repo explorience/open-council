@@ -131,27 +131,3 @@ Motion
   Passed**
 
 ****
-
----
-
-## Votes
-
-*1 substantive vote at this meeting (1 contested, 0 unanimous). Procedural motions excluded.*
-
-### 2. Vehicle for Hire
-  By-law - Action Items From Public Participation Meeting
-
-> Motion   Passed    Voting   Record:   Motion   to Approve part a) i).   Motion   Passed
-
-**✅ Motion
-  Passed 🔥**
-
-<details>
-<summary>View roll call</summary>
-
-**Yea (5):** [Mo Salih](/councillors/former/m-salih), [Maureen Cassidy](/councillors/former/m-cassidy), [Matt Brown](/councillors/former/m-brown), [Bill Armstrong](/councillors/former/b-armstrong), [Virginia Ridley](/councillors/former/v-ridley)
-
-**Nay (2):** [Matt Brown](/councillors/former/m-brown), [Virginia Ridley](/councillors/former/v-ridley)
-
-</details>
-

@@ -246,5 +246,5 @@ Unanimous (5-0)
 **✅ Motion
   Passed**
 
-Unanimous (4-0)
+Unanimous (5-0)
 

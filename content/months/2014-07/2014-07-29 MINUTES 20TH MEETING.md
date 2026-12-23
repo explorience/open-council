@@ -3749,7 +3749,7 @@ Motion Passed
 
 **✅ Motion Passed**
 
-Unanimous (10-0)
+Unanimous (11-0)
 
 ### 13#3. Appointment to the
   Trees and Forests Advisory Committee
@@ -3758,7 +3758,7 @@ Unanimous (10-0)
 
 **✅ Motion Passed**
 
-Unanimous (11-0)
+Unanimous (12-0)
 
 ### 16#2. 7th and 8th Reports
   of the London Advisory Committee on Heritage
@@ -3844,7 +3844,7 @@ Unanimous (14-0)
 
 **✅ Motion Passed**
 
-Unanimous (12-0)
+Unanimous (13-0)
 
 ### 3#8. Appointment to the Greater London
   International Airport Authority Board of Directors
@@ -3853,7 +3853,7 @@ Unanimous (12-0)
 
 **✅ Motion Passed**
 
-Unanimous (10-0)
+Unanimous (11-0)
 
 ### 7#5. Quarterly Report on
   Internal Audit Results - Housing, Social Services & Dearness Home:
@@ -3894,20 +3894,11 @@ Unanimous (12-0)
 ### 8#5. Appointments to the London Public Library
   2014 – Terms December 1, 2014 to November 30, 2018
 
-> 2.                     That, as a   procedural matter pursuant to Section 239 (6) of the Municipal Act, 2001, the   following recommendation be forwarded to City Council for deliberation and a   vote in public session:   That, on the recommendation of the Managing   Director, Corporate Services a...
-
-**✅ Motion Passed**
-
-Unanimous (12-0)
-
-### 8#5. Appointments to the London Public Library
-  2014 – Terms December 1, 2014 to November 30, 2018
-
 > Motion Passed
 
 **✅ Motion Passed**
 
-Unanimous (10-0)
+Unanimous (11-0)
 
 ### 8#5. Appointments to the London Public Library
   2014 – Terms December 1, 2014 to November 30, 2018
@@ -3916,7 +3907,16 @@ Unanimous (10-0)
 
 **✅ Motion Passed**
 
-Unanimous (10-0)
+Unanimous (11-0)
+
+### 8#5. Appointments to the London Public Library
+  2014 – Terms December 1, 2014 to November 30, 2018
+
+> 2.                     That, as a   procedural matter pursuant to Section 239 (6) of the Municipal Act, 2001, the   following recommendation be forwarded to City Council for deliberation and a   vote in public session:   That, on the recommendation of the Managing   Director, Corporate Services a...
+
+**✅ Motion Passed**
+
+Unanimous (12-0)
 
 ### I. DISCLOSURES
   OF PECUNIARY INTEREST
@@ -4007,7 +4007,7 @@ Unanimous (14-0)
 
 **✅ Motion Passed**
 
-Unanimous (12-0)
+Unanimous (13-0)
 
 ### 5. Mixed - Use
   Development Including a Performing Arts Centre: Business Plan Proposed

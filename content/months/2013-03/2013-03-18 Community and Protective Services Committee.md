@@ -275,7 +275,7 @@ The
 
 ## Votes
 
-*11 substantive votes at this meeting (0 contested, 11 unanimous). Procedural motions excluded.*
+*10 substantive votes at this meeting (0 contested, 10 unanimous). Procedural motions excluded.*
 
 ### 2. 3rd Report of the
   London Housing Advisory Committee
@@ -350,16 +350,6 @@ Unanimous (4-0)
 **❌ **
 
 Unanimous (4-0)
-
-### 10. London Taxicab
-  Owners' and Drivers' Group Inc. Application to the Ontario Superior Court of
-  Justice
-
-> 
-
-**❌ **
-
-Unanimous (2-0)
 
 ### 11. 4th Report of the
   Animal Welfare Advisory Committee

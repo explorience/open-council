@@ -1,13 +1,13 @@
 {
   "councillor": "M. Cassidy",
   "slug": "m-cassidy",
-  "generatedAt": "2026-12-22T14:31:16.849Z",
+  "generatedAt": "2026-12-23T12:14:06.599Z",
   "sourceHash": "422ef2a91e4a3692",
   "summary": {
-    "totalMeetings": 556,
-    "totalVotes": 9650,
-    "yeas": 8780,
-    "nays": 396,
+    "totalMeetings": 554,
+    "totalVotes": 9643,
+    "yeas": 8774,
+    "nays": 395,
     "absent": 184,
     "recuse": 18,
     "abstain": 2,
@@ -86852,22 +86852,6 @@
       "meetingTitle": "MINUTES FIRST MEETING",
       "meetingType": "Council",
       "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=54c7bed2-4c64-423b-9ebc-e0e573e394ab&Agenda=PostMinutes&lang=English",
-      "itemNumber": "9#4",
-      "itemTitle": "Community Mental\n  Health and Addiction Strategy for London: Moving Forward Together",
-      "motionText": "The motion to Approve part b) is put.",
-      "vote": "yea",
-      "result": "Motion Passed",
-      "passed": true,
-      "unanimous": false,
-      "unanimousSource": "votes",
-      "rollCallOrdinal": 2
-    },
-    {
-      "date": "2017-12-12",
-      "meetingSlug": "months/2017-12/2017-12-12 MINUTES FIRST MEETING",
-      "meetingTitle": "MINUTES FIRST MEETING",
-      "meetingType": "Council",
-      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=54c7bed2-4c64-423b-9ebc-e0e573e394ab&Agenda=PostMinutes&lang=English",
       "itemNumber": "12#4",
       "itemTitle": "Business Licensing\n  By-law Review - New and Revised Regulations (Relates to Bill No. 17)",
       "motionText": "Approve the addition of a new part b), as\n  follows:\n \nb)         the\n  City Clerk BE DIRECTED to update the web page that appeared on the City’s\n  previous website, for inclusion on the current website, that sets out the\n  process for members of the public to seek delegation status at a Standing\n  Committee meeting, including information as to what to expect at the meeting.",
@@ -88075,7 +88059,7 @@
       "result": "Motion\n  Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 0
     },
     {
@@ -88107,7 +88091,7 @@
       "result": "Motion\n  Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 2
     },
     {
@@ -90379,7 +90363,7 @@
       "result": "Motion Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 0
     },
     {
@@ -97067,7 +97051,7 @@
       "result": "Motion Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 1
     },
     {
@@ -97387,7 +97371,7 @@
       "result": "Motion Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 2
     },
     {
@@ -97627,7 +97611,7 @@
       "result": "Motion Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 2
     },
     {
@@ -98363,7 +98347,7 @@
       "result": "Motion\n  Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 0
     },
     {
@@ -102199,22 +102183,6 @@
       "itemNumber": "8",
       "itemTitle": "PUBLIC\n  PARTICIPATION MEETING - Property located at 8076 Longwoods Road (Z-8735)",
       "motionText": "Motion\n  Passed",
-      "vote": "nay",
-      "result": "Motion\n  Passed",
-      "passed": true,
-      "unanimous": false,
-      "unanimousSource": "votes",
-      "rollCallOrdinal": 0
-    },
-    {
-      "date": "2017-05-23",
-      "meetingSlug": "months/2017-05/2017-05-23 Planning and Environment Committee",
-      "meetingTitle": "Planning and Environment Committee",
-      "meetingType": "Planning and Environment Committee",
-      "meetingUrl": "https://pub-london.escribemeetings.com/Meeting.aspx?Id=14c7c95c-8de5-4cb9-97f4-2bf3e6cc47e5&Agenda=PostMinutes&lang=English",
-      "itemNumber": "8",
-      "itemTitle": "PUBLIC\n  PARTICIPATION MEETING - Property located at 8076 Longwoods Road (Z-8735)",
-      "motionText": "Motion\n  Passed",
       "vote": "yea",
       "result": "Motion\n  Passed",
       "passed": true,
@@ -102651,7 +102619,7 @@
       "result": "Motion Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 10
     },
     {
@@ -103643,7 +103611,7 @@
       "result": "Motion Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 3
     },
     {
@@ -110283,7 +110251,7 @@
       "result": "Motion Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 2
     },
     {
@@ -116268,38 +116236,6 @@
       "passed": true,
       "unanimous": true,
       "unanimousSource": "unknown",
-      "rollCallOrdinal": 0
-    },
-    {
-      "date": "2016-11-08",
-      "meetingSlug": "months/2016-11/2016-11-08 MINUTES TWENTY-SECOND MEETING",
-      "meetingTitle": "MINUTES TWENTY-SECOND MEETING",
-      "meetingType": "Council",
-      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=86eb409f-a82e-494a-bf30-6a71de75d075&Agenda=PostMinutes&lang=English",
-      "itemNumber": "IV",
-      "itemTitle": "COUNCIL, IN\n  CLOSED SESSION",
-      "motionText": "Approve that Council rise and go into\n  Council, In closed session, with respect to the following matters:",
-      "vote": "yea",
-      "result": "Motion Passed",
-      "passed": true,
-      "unanimous": true,
-      "unanimousSource": "unknown",
-      "rollCallOrdinal": 0
-    },
-    {
-      "date": "2016-11-07",
-      "meetingSlug": "months/2016-11/2016-11-07 Community and Protective Services Committee",
-      "meetingTitle": "Community and Protective Services Committee",
-      "meetingType": "Community and Protective Services Committee",
-      "meetingUrl": "https://pub-london.escribemeetings.com/Meeting.aspx?Id=fbe7523b-ae98-48cd-80f7-4022e4c8643e&Agenda=PostMinutes&lang=English",
-      "itemNumber": "2",
-      "itemTitle": "Vehicle for Hire\n  By-law - Action Items From Public Participation Meeting",
-      "motionText": "Motion\n  Passed \n \nVoting\n  Record:\n \nMotion\n  to Approve part a) i).\n \nMotion\n  Passed",
-      "vote": "yea",
-      "result": "Motion\n  Passed",
-      "passed": true,
-      "unanimous": false,
-      "unanimousSource": "votes",
       "rollCallOrdinal": 0
     },
     {
@@ -123796,22 +123732,6 @@
       "meetingTitle": "Civic Works Committee",
       "meetingType": "Civic Works Committee",
       "meetingUrl": "https://pub-london.escribemeetings.com/Meeting.aspx?Id=cfa7ce97-8687-48b0-9bd1-0b784a240ee8&Agenda=PostMinutes&lang=English",
-      "itemNumber": "21",
-      "itemTitle": "Deferred Matter List",
-      "motionText": "Motion\n  Passed",
-      "vote": "yea",
-      "result": "Motion\n  Passed",
-      "passed": true,
-      "unanimous": true,
-      "unanimousSource": "unknown",
-      "rollCallOrdinal": 0
-    },
-    {
-      "date": "2016-03-29",
-      "meetingSlug": "months/2016-03/2016-03-29 Civic Works Committee",
-      "meetingTitle": "Civic Works Committee",
-      "meetingType": "Civic Works Committee",
-      "meetingUrl": "https://pub-london.escribemeetings.com/Meeting.aspx?Id=cfa7ce97-8687-48b0-9bd1-0b784a240ee8&Agenda=PostMinutes&lang=English",
       "itemNumber": "22",
       "itemTitle": "Canada Post Community Mail Box Program",
       "motionText": "Motion\n  Passed",
@@ -124427,7 +124347,7 @@
       "result": "Motion Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 0
     },
     {
@@ -124475,7 +124395,7 @@
       "result": "Motion Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 3
     },
     {
@@ -125947,7 +125867,7 @@
       "result": "Motion Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 9
     },
     {
@@ -125963,7 +125883,7 @@
       "result": "Motion Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 10
     },
     {
@@ -125979,7 +125899,7 @@
       "result": "Motion Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 11
     },
     {
@@ -126219,7 +126139,7 @@
       "result": "Motion Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 14
     },
     {
@@ -127323,7 +127243,7 @@
       "result": "Motion Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 14
     },
     {
@@ -130260,22 +130180,6 @@
       "meetingTitle": "MINUTES 1ST MEETING",
       "meetingType": "Council",
       "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=a5d561e5-c2a7-44af-b5fe-bba917d59e6c&Agenda=PostMinutes&lang=English",
-      "itemNumber": "6#2",
-      "itemTitle": "Properties located\n  at 1155-1236 Gough Road and 1974-2119 Gough Avenue (Z-8509) (Relates to Bill No.\n  18)",
-      "motionText": "That, on the recommendation of the Managing\n  Director, Planning and City Planner, with respect to the application of\n  Sifton Properties Limited, relating to the properties located at 1155-1236\n  Gough Road and 1974-2119 Gough Avenue, the proposed by-law appended to the\n  staff report dated November 30, 2015, BE INTRODUCED at the Municipal Council\n  meeting to be held on December 8, 2015 to amend Zoning By-law No. Z.-1, (in\n  conformity with the Official Plan), to change the zoning of the subject lands\n  FROM a Residential R1 Special Provision (R1-3(7)) Zone TO a Residential R1\n  Special Provision (R1-3(_)) Zone;\n \nit being pointed out that at the public\n  participation meeting associated with this matter, the individual indicated\n  on the attached public participation meeting record made an\n  oral submission in connection therewith.   (2015-D09)",
-      "vote": "yea",
-      "result": "Motion Passed",
-      "passed": true,
-      "unanimous": false,
-      "unanimousSource": "votes",
-      "rollCallOrdinal": 0
-    },
-    {
-      "date": "2015-12-08",
-      "meetingSlug": "months/2015-12/2015-12-08 MINUTES 1ST MEETING",
-      "meetingTitle": "MINUTES 1ST MEETING",
-      "meetingType": "Council",
-      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=a5d561e5-c2a7-44af-b5fe-bba917d59e6c&Agenda=PostMinutes&lang=English",
       "itemNumber": "7#2",
       "itemTitle": "Property located at\n  1080 Westdel Bourne - Application for Approval of Draft Plan of Subdivision,\n  Official Plan and Zoning By-law Amendments (39T-14503/OZ-8410) (Relates to\n  Bill No. 6 and Bill No. 19)",
       "motionText": "Approve that clause 7 be amended as\n  follows:\n \ni)             \n  by\n  deleting part b) in its entirety and by replacing it with the following new\n  part b):\n \n“b)                  the proposed attached\n  revised by-law BE INTRODUCED at the Municipal Council meeting to be held on\n  December 21, 2015, to amend Zoning By-law No. Z.-1, (in conformity\n  with the Official Plan, as amended in part a) above), to change the zoning of\n  the subject lands FROM an\n  Urban Reserve (UR3) Zone, a Community Shopping Area (CSA5) Zone, and a\n  holding Community Shopping Area (h-h-25-CSA5) Zone TO:\n \n-                    \n  a\n  Holding Business District Commercial Special Provision (h-h-  -BDC( \n  )) Zone, to permit a range of uses such as animal clinics, apartment\n  buildings, assembly halls, bake shops, cinemas, clinics, commercial\n  recreation establishments, convenience service establishments, financial\n  institutions, hotels, medical/ dental offices, nursing homes, offices, places\n  of entertainment, private clubs, private schools, restaurants, retail stores,\n  service and repair establishments, supermarkets, taverns, cluster townhouses,\n  cluster stacked townhouses and street townhouses together with special zone\n  regulations for a front and exterior side yard depth maximum of 8.0 metres;\n  interior side and rear yard depth minimum abutting a residential zone of 6.0\n  metres; interior side and rear yard depth minimum abutting a non-residential\n  zone of 3.0 metres from any other zone boundary and 0.0 metres within the\n  same BDC( ) zone; building height minimum of 8.0 metres; building height\n  maximum of 38.0 metres; gross floor area for retail uses maximum 30,000\n  square metres; total gross floor area for office uses maximum 9,500 square\n  metres; gross floor area for offices per building maximum 5,000 square\n  metres; landscaped open space minimum 10%; lot coverage maximum 60%;\n  off-street parking minimum for commercial – one (1) space per 30 square\n  metres; off-street p […motion text truncated]",
@@ -132587,7 +132491,7 @@
       "result": "Motion Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 0
     },
     {
@@ -133131,7 +133035,7 @@
       "result": "Motion Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 6
     },
     {
@@ -137545,22 +137449,6 @@
       "motionText": "That, the following actions be taken with\n  respect to the 10th Report of the London Advisory Committee on Heritage, from\n  its meeting held on August 19, 2015:\n \na)         the\n  London Advisory Committee on Heritage (LACH) asked that the following\n  comments, relating to the redevelopment of the former McCormick Factory site,\n  BE FORWARDED to the Civic Administration for consideration:\n \ni)          the\n  LACH is pleased to see the site being redeveloped and generally supportive of\n  the proposed concept;\nii)         consideration\n  should be given to the balance position and Tower materials in relation to\n  the existing façade; \niii)         the\n  smoke stack should be retained; and,\niv)        consideration\n  should be given to recognition/commemoration of the original use of the site;\n \nit being noted that\n  the LACH reviewed and received the Notice dated July 17, 2015, from M.\n  Tomazincic, Manager, Current Planning, with respect to the application from\n  the City of London, relating to the properties located at 1156 Dundas Street\n  and 463 Ashland Avenue;\n \nb)         on\n  the recommendation of the Managing Director, Planning and City Planner, with\n  the advice of the Heritage Planner, the Heritage Alteration Permit\n  application of B. Baillargeon and P. Jones, to remove the existing building\n  at 122 Wortley Road, located within the Wortley Village-Old South Heritage\n  Conservation District and to erect a new structure BE PERMITTED as described\n  in the drawings appended to the staff report dated August 19, 2015, as\n  Appendix D to the 10th Report of the LACH; and,\n \nc)         clauses 1 to 7, 9 to 12, 14, 15\n  and 16, BE RECEIVED.",
       "vote": "yea",
       "result": "Motion\nPassed",
-      "passed": true,
-      "unanimous": true,
-      "unanimousSource": "unknown",
-      "rollCallOrdinal": 0
-    },
-    {
-      "date": "2015-09-01",
-      "meetingSlug": "months/2015-09/2015-09-01 MINUTES 24TH MEETING",
-      "meetingTitle": "MINUTES 24TH MEETING",
-      "meetingType": "Council",
-      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=86c10c00-6a01-4994-8855-cd63941af883&Agenda=PostMinutes&lang=English",
-      "itemNumber": "V",
-      "itemTitle": "COMMITTEE\n  OF THE WHOLE, IN CAMERA",
-      "motionText": "Approve that Council rise and go into the\n  Committee of the Whole, in camera, for the purpose of considering the following:",
-      "vote": "yea",
-      "result": "Motion Passed",
       "passed": true,
       "unanimous": true,
       "unanimousSource": "unknown",
@@ -149531,7 +149419,7 @@
       "result": "Motion Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 14
     },
     {
@@ -149547,7 +149435,7 @@
       "result": "Motion Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 15
     },
     {
@@ -149563,7 +149451,7 @@
       "result": "Motion Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 16
     },
     {

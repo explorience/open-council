@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T23:52:09.887Z",
+  "generatedAt": "2026-12-23T12:11:28.191Z",
   "matrix": {
     "j-morgan": {
       "h-mcalister": 95.97701149425288,
@@ -10,7 +10,7 @@
       "s-trosow": 80,
       "c-rahman": 93.69863013698631,
       "s-lehman": 95.9090909090909,
-      "a-hopkins": 90.8997955010225,
+      "a-hopkins": 90.992835209826,
       "p-van-meerbergen": 91.63934426229508,
       "s-franke": 91.59891598915989,
       "e-peloza": 92.96,
@@ -146,7 +146,7 @@
       "s-hillier": 94.85714285714286
     },
     "a-hopkins": {
-      "j-morgan": 90.8997955010225,
+      "j-morgan": 90.992835209826,
       "h-mcalister": 90.6158357771261,
       "s-lewis": 88.15461346633417,
       "p-cuddy": 84.07821229050279,
@@ -306,5 +306,5 @@
   ],
   "type": "topic",
   "topicName": "planning-development",
-  "motionCount": 2460
+  "motionCount": 2458
 }

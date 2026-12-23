@@ -804,7 +804,7 @@ Unanimous (5-0)
 **✅ Motion
   Passed**
 
-Unanimous (3-0)
+Unanimous (4-0)
 
 ### 14. STAFF REPORT -
   Execution of Contribution Amending Agreement with the Government of Canada
@@ -826,7 +826,7 @@ Unanimous (5-0)
 **✅ Motion
   Passed**
 
-Unanimous (3-0)
+Unanimous (4-0)
 
 ### 16. (ADDED) Deferred
   Matters List

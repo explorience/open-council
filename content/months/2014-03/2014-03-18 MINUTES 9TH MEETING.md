@@ -2652,7 +2652,7 @@ Unanimous (14-0)
 
 **✅ Motion Passed**
 
-Unanimous (12-0)
+Unanimous (13-0)
 
 ### 5#5. Request for Nominees for Appointment to the
   Greater London International Airport Authority Board of Directors (One
@@ -2662,7 +2662,7 @@ Unanimous (12-0)
 
 **✅ Motion Passed**
 
-Unanimous (12-0)
+Unanimous (13-0)
 
 ### 5#5. Request for Nominees for Appointment to the
   Greater London International Airport Authority Board of Directors (One
@@ -2718,7 +2718,7 @@ Unanimous (14-0)
 
 **✅ Motion Passed**
 
-Unanimous (12-0)
+Unanimous (13-0)
 
 ### 6. Property located at
   350 Oxford Street East (H-8296)
@@ -2727,7 +2727,7 @@ Unanimous (12-0)
 
 **✅ Motion Passed**
 
-Unanimous (12-0)
+Unanimous (13-0)
 
 ### 21. Medway Valley
   Heritage Forest Environmentally Significant Area, Phase One, Conservation

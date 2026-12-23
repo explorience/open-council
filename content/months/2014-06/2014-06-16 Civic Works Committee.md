@@ -427,5 +427,5 @@ The
 **✅ Motion
   Passed**
 
-Unanimous (3-0)
+Unanimous (4-0)
 

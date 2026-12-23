@@ -857,7 +857,7 @@ Unanimous (13-0)
 
 **✅ Motion Passed**
 
-Unanimous (11-0)
+Unanimous (12-0)
 
 ### 12. ADDED –Appointment to the Corporate
   Services Committee

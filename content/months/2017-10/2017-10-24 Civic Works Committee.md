@@ -1275,7 +1275,7 @@ Unanimous (6-0)
 **✅ Motion
   Passed**
 
-Unanimous (4-0)
+Unanimous (5-0)
 
 ### 8. Clean Water and
   Wastewater Fund - Large Diameter Watermain Inspection - Elgin Pipeline
@@ -1357,7 +1357,7 @@ Unanimous (6-0)
 **✅ Motion
   Passed**
 
-Unanimous (3-0)
+Unanimous (4-0)
 
 ### 15. Municipal
   Greenhouse Gas (GHG) Challenge Fund Applications

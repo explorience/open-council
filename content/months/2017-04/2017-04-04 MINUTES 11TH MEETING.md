@@ -2598,7 +2598,7 @@ Unanimous (11-0)
 
 **✅ Motion Passed**
 
-Unanimous (7-0)
+Unanimous (8-0)
 
 ### 16#2. Youth Subsidized
   Bus Passes (13 to18 years of age)
@@ -2634,7 +2634,7 @@ Unanimous (9-0)
 
 **✅ Motion Passed**
 
-Unanimous (7-0)
+Unanimous (8-0)
 
 ### 7#4. London Majors
   Baseball - Licence Agreement for use of Labatt Park (Relates to Bill No. 139)
@@ -2759,7 +2759,7 @@ Unanimous (11-0)
 
 **✅ Motion Passed**
 
-Unanimous (8-0)
+Unanimous (9-0)
 
 ### 16. Properties located
   at 100 Fullarton Street, 475-501 Talbot Street and 93-95 Dufferin Avenue -

@@ -36,23 +36,23 @@
     "trendDirection": "declining"
   },
   "voting": {
-    "totalVotes": 2489,
-    "yeas": 2317,
-    "nays": 172,
+    "totalVotes": 2515,
+    "yeas": 2301,
+    "nays": 173,
     "absent": 0,
-    "participationRate": 100,
-    "yeaRate": 93.089594214544,
-    "contestedDissentRate": 24.582701062215477,
-    "contestedVotes": 659,
-    "substantiveVotes": 2222,
-    "substantiveYeas": 2050,
-    "substantiveNays": 172,
-    "substantiveParticipationRate": 100,
-    "substantiveYeaRate": 92.25922592259226
+    "participationRate": 98.36978131212723,
+    "yeaRate": 93.00727566693614,
+    "contestedDissentRate": 24.464831804281346,
+    "contestedVotes": 654,
+    "substantiveVotes": 2248,
+    "substantiveYeas": 2040,
+    "substantiveNays": 173,
+    "substantiveParticipationRate": 98.44306049822063,
+    "substantiveYeaRate": 92.1825576140985
   },
   "budgetVoting": {
-    "totalBudgetVotes": 421,
-    "budgetYeas": 381,
+    "totalBudgetVotes": 420,
+    "budgetYeas": 377,
     "budgetNays": 40,
     "budgetAbsent": 0
   },
@@ -153,36 +153,36 @@
   "committeeActivity": [
     {
       "committee": "Council",
-      "totalVotes": 1900,
-      "yeas": 1779,
-      "nays": 121,
-      "participationRate": 100
+      "totalVotes": 1922,
+      "yeas": 1766,
+      "nays": 122,
+      "participationRate": 98.23100936524453
     },
     {
       "committee": "Strategic Priorities and Policy Committee",
-      "totalVotes": 325,
-      "yeas": 284,
+      "totalVotes": 321,
+      "yeas": 278,
       "nays": 41,
-      "participationRate": 100
+      "participationRate": 99.37694704049844
     },
     {
       "committee": "Planning and Environment Committee",
-      "totalVotes": 119,
+      "totalVotes": 124,
       "yeas": 112,
       "nays": 7,
-      "participationRate": 100
+      "participationRate": 95.96774193548387
     },
     {
       "committee": "Civic Works Committee",
-      "totalVotes": 72,
-      "yeas": 71,
+      "totalVotes": 73,
+      "yeas": 72,
       "nays": 1,
       "participationRate": 100
     },
     {
       "committee": "Community and Protective Services Committee",
-      "totalVotes": 40,
-      "yeas": 39,
+      "totalVotes": 42,
+      "yeas": 41,
       "nays": 1,
       "participationRate": 100
     },

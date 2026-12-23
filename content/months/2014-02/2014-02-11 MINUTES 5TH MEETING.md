@@ -1918,7 +1918,7 @@ Unanimous (15-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### 2#6. A Community Cultural Investment Proposal
   for a Downtown Arts and Entertainment District
@@ -1932,6 +1932,8 @@ Unanimous (13-0)
 
 **Yea (13):** [Paul Van Meerbergen](/councillors/current/p-van-meerbergen), [Matt Brown](/councillors/former/m-brown), [Bill Armstrong](/councillors/former/b-armstrong), [Paul Hubert](/councillors/former/p-hubert), [Harold Usher](/councillors/former/h-l-usher), [Joe Fontana](/councillors/former/j-f-fontana), [Joni Baechler](/councillors/former/j-l-baechler), [Nancy Branscombe](/councillors/former/n-branscombe), [Dale Henderson](/councillors/former/d-g-henderson), [Bud Polhill](/councillors/former/b-polhill), [Sandy White](/councillors/former/s-white), [Judy Bryant](/councillors/former/j-p-bryant), [Denise Brown](/councillors/former/d-brown)
 
+**Nay (1):** [Stephen Orser](/councillors/former/s-orser)
+
 </details>
 
 ### 2#6. A Community Cultural Investment Proposal
@@ -1941,7 +1943,7 @@ Unanimous (13-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### 5#4. A Community
   Cultural Investment Proposal for a Downtown Arts and Entertainment District
@@ -1950,7 +1952,7 @@ Unanimous (13-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### 6#4. Strategic Funding
   Framework: Revised Grant Agreement
@@ -1995,7 +1997,7 @@ Unanimous (15-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### 12. Disposition of
   City-Owned Lands Adjacent to 25 to 57 Stoneycreek Crescent

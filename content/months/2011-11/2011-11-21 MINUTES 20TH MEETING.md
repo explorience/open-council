@@ -4636,16 +4636,7 @@ Motion Passed
 
 ## Votes
 
-*87 substantive votes at this meeting (28 contested, 59 unanimous). Procedural motions excluded.*
-
-### 1#3. Municipal Service
-  Financing Agreements
-
-> Motion Passed
-
-**✅ Motion Passed**
-
-Unanimous (14-0)
+*86 substantive votes at this meeting (27 contested, 59 unanimous). Procedural motions excluded.*
 
 ### 1#3. Municipal Service
   Financing Agreements
@@ -4659,9 +4650,18 @@ Unanimous (14-0)
 
 **Yea (12):** [Matt Brown](/councillors/former/m-brown), [Bill Armstrong](/councillors/former/b-armstrong), [Paul Hubert](/councillors/former/p-hubert), [Harold Usher](/councillors/former/h-l-usher), [Joe Swan](/councillors/former/j-b-swan), [Stephen Orser](/councillors/former/s-orser), [Joni Baechler](/councillors/former/j-l-baechler), [Nancy Branscombe](/councillors/former/n-branscombe), [Bud Polhill](/councillors/former/b-polhill), [Sandy White](/councillors/former/s-white), [Judy Bryant](/councillors/former/j-p-bryant), [Denise Brown](/councillors/former/d-brown)
 
-**Nay (1):** [Dale Henderson](/councillors/former/d-g-henderson)
+**Nay (2):** [Paul Van Meerbergen](/councillors/current/p-van-meerbergen), [Dale Henderson](/councillors/former/d-g-henderson)
 
 </details>
+
+### 1#3. Municipal Service
+  Financing Agreements
+
+> Motion Passed
+
+**✅ Motion Passed**
+
+Unanimous (14-0)
 
 ### 1#4. Closed Circuit
   Television Surveillance Cameras Expansion
@@ -4789,14 +4789,30 @@ Unanimous (14-0)
 
 > Approve that pursuant to section 13 of the   Council Procedure By-law, the actions of the Municipal Council taken at its   meeting held on October 24, 2011, in having adopted clause 3(b) of the 17th Report   of the Community and Neighbourhoods Committee, with respect to removing part   3.1(w) of ...
 
-**❌ Motion Failed**
+**❌ Motion Failed 🔥**
 
 <details>
 <summary>View roll call</summary>
 
 **Yea (8):** [Paul Van Meerbergen](/councillors/current/p-van-meerbergen), [Matt Brown](/councillors/former/m-brown), [Bill Armstrong](/councillors/former/b-armstrong), [Harold Usher](/councillors/former/h-l-usher), [Dale Henderson](/councillors/former/d-g-henderson), [Bud Polhill](/councillors/former/b-polhill), [Sandy White](/councillors/former/s-white), [Judy Bryant](/councillors/former/j-p-bryant)
 
-**Nay (4):** [Joe Swan](/councillors/former/j-b-swan), [Stephen Orser](/councillors/former/s-orser), [Joni Baechler](/councillors/former/j-l-baechler), [Nancy Branscombe](/councillors/former/n-branscombe)
+**Nay (5):** [Paul Hubert](/councillors/former/p-hubert), [Joe Swan](/councillors/former/j-b-swan), [Stephen Orser](/councillors/former/s-orser), [Joni Baechler](/councillors/former/j-l-baechler), [Nancy Branscombe](/councillors/former/n-branscombe)
+
+</details>
+
+### 11#2. Taxi/Limousine
+  By-law
+
+> Approve that items #2 to #8, as contained in the communication dated November   10, 2011, from R. Amini, President, London Taxi Association BE REFERRED to   the Public Participation Meeting to be held on November 29, 2011 with respect   to the Taxi/Limousine By-law;   it being noted that the Comm...
+
+**✅ Motion Passed**
+
+<details>
+<summary>View roll call</summary>
+
+**Yea (12):** [Paul Van Meerbergen](/councillors/current/p-van-meerbergen), [Matt Brown](/councillors/former/m-brown), [Bill Armstrong](/councillors/former/b-armstrong), [Paul Hubert](/councillors/former/p-hubert), [Harold Usher](/councillors/former/h-l-usher), [Joe Swan](/councillors/former/j-b-swan), [Joni Baechler](/councillors/former/j-l-baechler), [Nancy Branscombe](/councillors/former/n-branscombe), [Dale Henderson](/councillors/former/d-g-henderson), [Bud Polhill](/councillors/former/b-polhill), [Sandy White](/councillors/former/s-white), [Judy Bryant](/councillors/former/j-p-bryant)
+
+**Nay (1):** [Stephen Orser](/councillors/former/s-orser)
 
 </details>
 
@@ -4850,7 +4866,7 @@ Unanimous (14-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### 13#2. Riverbend South
   Area Plan - Appendix 4
@@ -4887,21 +4903,6 @@ Unanimous (14-0)
 
 </details>
 
-### 13#4. Recorded Vote -
-  2012 Water Budget and 2012 Wastewater and Treatment Budget - Referral to
-  Investment and Economic Prosperity Committee
-
-> Receive   for Information that the Committee of the Whole held a recorded vote on the   motion to refer the 2012 Water Budget and 2012 Wastewater and Treatment   Budget to the November 18, 2011 meeting of the Investment and Economic   Prosperity Committee for consideration.  The motion LOST, the ...
-
-**❌  🔥**
-
-<details>
-<summary>View roll call</summary>
-
-**Nay (1):** [Matt Brown](/councillors/former/m-brown)
-
-</details>
-
 ### 14#2. New Environmental
   and Ecological Planning Advisory Committee Term Orientation
 
@@ -4934,23 +4935,6 @@ Unanimous (14-0)
 **Yea (12):** [Paul Van Meerbergen](/councillors/current/p-van-meerbergen), [Matt Brown](/councillors/former/m-brown), [Bill Armstrong](/councillors/former/b-armstrong), [Paul Hubert](/councillors/former/p-hubert), [Harold Usher](/councillors/former/h-l-usher), [Joe Swan](/councillors/former/j-b-swan), [Joni Baechler](/councillors/former/j-l-baechler), [Nancy Branscombe](/councillors/former/n-branscombe), [Dale Henderson](/councillors/former/d-g-henderson), [Bud Polhill](/councillors/former/b-polhill), [Judy Bryant](/councillors/former/j-p-bryant), [Denise Brown](/councillors/former/d-brown)
 
 **Nay (2):** [Stephen Orser](/councillors/former/s-orser), [Sandy White](/councillors/former/s-white)
-
-</details>
-
-### 14#4. Recorded Vote -
-  2012 Water Budget and 2012 Wastewater and Treatment Budget Recommendations -
-  As Amended
-
-> Receive   for Information that the Committee of the Whole held a recorded vote on the   motion to adopt the 2012 Water Budget and 2012 Wastewater and Treatment   Budget recommendations, as amended.  The motion CARRIED, the Members voting   as follows:
-
-**✅ motion CARRIED 🔥**
-
-<details>
-<summary>View roll call</summary>
-
-**Yea (1):** [Matt Brown](/councillors/former/m-brown)
-
-**Nay (1):** [Denise Brown](/councillors/former/d-brown)
 
 </details>
 
@@ -5436,7 +5420,7 @@ Unanimous (14-0)
 
 **✅ Motion Passed**
 
-Unanimous (12-0)
+Unanimous (13-0)
 
 ### 6. Request from London
   Machinery Inc. to Extend its Option on Parts 15 to 19, Plan 33R-17397 -
@@ -5446,7 +5430,7 @@ Unanimous (12-0)
 
 **✅ Motion Passed**
 
-Unanimous (12-0)
+Unanimous (13-0)
 
 ### 7. Declare Property
   Surplus and Sale of Part of Barton Street Road Allowance

@@ -810,7 +810,7 @@ Unanimous (5-0)
 **✅ Motion
   Passed**
 
-Unanimous (3-0)
+Unanimous (4-0)
 
 ### 4. Properties located
   at 2179 and 2201 Hyde Park Road (H-8442)

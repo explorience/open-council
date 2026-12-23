@@ -3753,7 +3753,7 @@ Passed
 
 ## Votes
 
-*32 substantive votes at this meeting (11 contested, 21 unanimous). Procedural motions excluded.*
+*33 substantive votes at this meeting (12 contested, 21 unanimous). Procedural motions excluded.*
 
 ### 1#8. Disclosures of Pecuniary Interest
 
@@ -3771,6 +3771,21 @@ Unanimous (13-0)
 **✅ Motion Passed**
 
 Unanimous (14-0)
+
+### 2#7. Orchestra London
+
+> That, on the recommendation of the Deputy   City Treasurer, the following actions be taken with respect to funding   assistance for Orchestra London:    a)         the   report dated March 31, 2014, this respect to this matter, BE RECEIVED for   information;   b)         the   cash flow funding f...
+
+**✅ Motion Passed**
+
+<details>
+<summary>View roll call</summary>
+
+**Yea (12):** [Paul Van Meerbergen](/councillors/current/p-van-meerbergen), [Matt Brown](/councillors/former/m-brown), [Paul Hubert](/councillors/former/p-hubert), [Harold Usher](/councillors/former/h-l-usher), [Joe Fontana](/councillors/former/j-f-fontana), [Joni Baechler](/councillors/former/j-l-baechler), [Nancy Branscombe](/councillors/former/n-branscombe), [Dale Henderson](/councillors/former/d-g-henderson), [Bud Polhill](/councillors/former/b-polhill), [Sandy White](/councillors/former/s-white), [Judy Bryant](/councillors/former/j-p-bryant), [Denise Brown](/councillors/former/d-brown)
+
+**Nay (1):** [Stephen Orser](/councillors/former/s-orser)
+
+</details>
 
 ### 20#2. Development Charges
   Grant Program for Downtown, Old East Village and SoHo CIP Areas
@@ -3925,7 +3940,7 @@ Unanimous (14-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### 3#4. Elected Officials
   and Appointed Citizen Members - 2014 Remuneration
@@ -4059,7 +4074,7 @@ Unanimous (15-0)
 
 **✅ Motion Passed**
 
-Unanimous (12-0)
+Unanimous (13-0)
 
 ### IV. COMMITTEE
   OF THE WHOLE, IN CAMERA
@@ -4112,7 +4127,7 @@ Unanimous (15-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### 23. Consideration for
   Appointment to the Environmental and Ecological Planning Advisory Committee

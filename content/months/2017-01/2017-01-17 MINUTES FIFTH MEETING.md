@@ -1950,7 +1950,7 @@ Unanimous (13-0)
 
 **✅ Motion Passed**
 
-Unanimous (10-0)
+Unanimous (11-0)
 
 ### IX. ADDED
   REPORTS
@@ -2052,7 +2052,7 @@ Unanimous (13-0)
 
 **✅ Motion Passed**
 
-Unanimous (11-0)
+Unanimous (12-0)
 
 ### 13. Leasehold
   Improvements Update - Citi Plaza 355 Wellington Street

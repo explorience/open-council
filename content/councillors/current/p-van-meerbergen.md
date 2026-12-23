@@ -5,17 +5,17 @@ slug: "p-van-meerbergen"
 meetingCount: 539
 yearsActive: "2010 - 2026"
 isCurrent: true
-totalVotes: 10144
-votesYea: 7889
-votesNay: 1079
+totalVotes: 10155
+votesYea: 7877
+votesNay: 1085
 votesAbsent: 642
-votesRecused: 78
+votesRecused: 95
 votesAbstained: 23
 votesOther: 433
 attendanceRate: 95.4
-participationRate: 88.4
-yeaRate: 88.0
-contestedDissentRate: 32.9
+participationRate: 88.3
+yeaRate: 87.9
+contestedDissentRate: 33.0
 contestedVotes: 2967
 prefillQuestions:
   - "What were the key decisions?"
@@ -34,11 +34,11 @@ prefillQuestions:
 
 | Statistic | Count |
 |-----------|-------|
-| Total Votes | 10,144 |
-| Voted Yea | 7,889 (77.8%) |
-| Voted Nay | 1,079 (10.6%) |
+| Total Votes | 10,155 |
+| Voted Yea | 7,877 (77.6%) |
+| Voted Nay | 1,085 (10.7%) |
 | Absent | 642 (6.3%) |
-| Recused (conflict of interest) | 78 (0.8%) |
+| Recused (conflict of interest) | 95 (0.9%) |
 | Abstained | 23 (0.2%) |
 | Other/Unrecorded | 433 (4.3%) |
 
@@ -51,16 +51,16 @@ prefillQuestions:
 
 | Statistic | Count |
 |-----------|-------|
-| Substantive Votes | 7,641 |
-| Voted Yea | 5,631 (83.9%) |
-| Voted Nay | 1,079 (16.1%) |
+| Substantive Votes | 7,646 |
+| Voted Yea | 5,622 (83.8%) |
+| Voted Nay | 1,085 (16.2%) |
 
 
 ### Dissent on Contested Votes
 
 *Only counts non-unanimous votes where the councillor participated*
 
-- **Dissent Rate**: 32.9%
+- **Dissent Rate**: 33.0%
 - **Contested Votes**: 2,967
 
 *Dissent = voting against the final outcome (e.g., voting "nay" on a motion that passed)*
@@ -72,9 +72,9 @@ prefillQuestions:
 
 | Statistic | Count |
 |-----------|-------|
-| Budget Votes | 1,281 |
-| Voted Yea | 958 (78.6%) |
-| Voted Nay | 261 (21.4%) |
+| Budget Votes | 1,282 |
+| Voted Yea | 954 (78.3%) |
+| Voted Nay | 264 (21.7%) |
 | Absent | 39 |
 
 
@@ -111,8 +111,8 @@ prefillQuestions:
 
 | Committee | Votes | Yea | Nay | Participation |
 |-----------|------:|----:|----:|--------------:|
-| Council | 6,479 | 5,260 | 704 | 92.1% |
-| Strategic Priorities and Policy Committee | 2,519 | 1,669 | 243 | 75.9% |
+| Council | 6,493 | 5,252 | 710 | 91.8% |
+| Strategic Priorities and Policy Committee | 2,516 | 1,665 | 243 | 75.8% |
 | Civic Works Committee | 533 | 463 | 35 | 93.4% |
 | Budget Committee | 189 | 118 | 68 | 98.4% |
 | Corporate Services Committee | 187 | 168 | 9 | 94.7% |

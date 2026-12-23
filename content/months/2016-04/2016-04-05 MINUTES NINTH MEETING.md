@@ -3299,7 +3299,7 @@ Unanimous (10-0)
 
 **✅ Motion Passed**
 
-Unanimous (9-0)
+Unanimous (10-0)
 
 ### 3#5. Amendments to the
   Traffic and Parking By-law
@@ -3334,7 +3334,7 @@ Unanimous (10-0)
 
 **✅ Motion Passed**
 
-Unanimous (8-0)
+Unanimous (9-0)
 
 ### 8#2. Outdoor Tethering
   of Dogs

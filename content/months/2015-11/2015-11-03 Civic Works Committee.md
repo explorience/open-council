@@ -1107,7 +1107,7 @@ Unanimous (4-0)
 **✅ Motion
   Passed**
 
-Unanimous (4-0)
+Unanimous (3-0)
 
 ### 20. Deferred Matters
   List
@@ -1117,5 +1117,5 @@ Unanimous (4-0)
 **✅ Motion
   Passed**
 
-Unanimous (2-0)
+Unanimous (4-0)
 

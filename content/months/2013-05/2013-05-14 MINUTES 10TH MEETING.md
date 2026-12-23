@@ -2567,7 +2567,7 @@ Unanimous (14-0)
 
 **✅ Motion Passed**
 
-Unanimous (12-0)
+Unanimous (13-0)
 
 ### 3#3. Heritage Conservation Districts
 

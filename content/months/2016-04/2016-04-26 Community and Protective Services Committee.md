@@ -645,7 +645,7 @@ Unanimous (4-0)
 **✅ Motion
   Passed**
 
-Unanimous (3-0)
+Unanimous (4-0)
 
 ### 9. 5th Report of the
   Animal Welfare Advisory Committee
@@ -665,7 +665,7 @@ Unanimous (4-0)
 **✅ Motion
   Passed**
 
-Unanimous (3-0)
+Unanimous (4-0)
 
 ### 11. Community Centre
   Room and Gymnasium Rentals

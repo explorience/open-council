@@ -1459,7 +1459,7 @@ Unanimous (5-0)
 **✅ Motion
   Passed**
 
-Unanimous (3-0)
+Unanimous (4-0)
 
 ### 4. Properties located
   at 15790 and 15890 Robins Hill Road, 1010 and 1030 Wilton Grove Road, 2079
