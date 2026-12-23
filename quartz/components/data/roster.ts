@@ -38,7 +38,7 @@ const committeeSnapshot: Committee[] = [
   {
     name: "Planning and Environment",
     slug: "planning-environment",
-    count: 332,
+    count: 302,
   },
   {
     name: "Strategic Priorities and Policy",

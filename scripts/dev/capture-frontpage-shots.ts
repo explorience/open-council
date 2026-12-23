@@ -30,7 +30,7 @@ import WebSocket from "ws"
 const ROOT = path.resolve(new URL(".", import.meta.url).pathname, "../..")
 const PUBLIC_DIR = path.join(ROOT, "public")
 const OUT_DIR =
-  "/Users/heenal/tej-workspace/vault/projects/open-council/reskins/site-build-v3-shots/final"
+  process.env.FRONTPAGE_SHOTS_DIR ?? path.join(ROOT, "docs/screenshots/frontpage-v3")
 const HTTP_PORT = 4173
 const CDP_PORT = 9333
 const BASE = `http://localhost:${HTTP_PORT}`

@@ -108,7 +108,8 @@ export default ((userOpts?: Partial<FrontpageWallOptions>) => {
         .map((f) => f.slug?.match(/^months\/(\d{4})-/)?.[1])
         .filter((y): y is string => !!y)
         .sort()[0] ?? cutoffYear;
-    // Meetings of bodies outside the nine listed committees, so the rows
+    // Meetings not filed under any of the nine listed committees (mostly
+    // older minutes whose title names no committee), so the rows
     // visibly add up to the Meetings total above them.
     const listedMeetings = committees.reduce(
       (sum, c) => sum + (c.count ?? 0),
@@ -222,7 +223,7 @@ export default ((userOpts?: Partial<FrontpageWallOptions>) => {
             ))}
             {otherBodies > 0 && (
               <div class="fp-stat-row fp-stat-row--n">
-                <span class="fp-stat-label">Other bodies</span>
+                <span class="fp-stat-label">Not sorted by committee</span>
                 <span class="fp-stat-value">{otherBodies}</span>
               </div>
             )}
@@ -238,7 +239,7 @@ export default ((userOpts?: Partial<FrontpageWallOptions>) => {
           oldest to newest. Each cell is one vote; the split shows yeas against
           nays. Tap any vote to see what it was.
           {heldBack > 0 &&
-            ` ${heldBack} recent split ${heldBack === 1 ? "vote is" : "votes are"} not shown yet: the names read from the minutes do not add up to the recorded tally, so ${heldBack === 1 ? "it is" : "they are"} held back until checked.`}
+            ` ${heldBack} recent split ${heldBack === 1 ? "vote is" : "votes are"} not shown yet: this site does not yet read every name in ${heldBack === 1 ? "that roll call" : "those roll calls"}, so ${heldBack === 1 ? "it is" : "they are"} held back until it does.`}
         </p>
         {/* Design-gate BLOCKER (repeat, r2+r3): the prototype ships a
             .wall-legend (reskin-A2-frontpage-v3.html:230) explaining the

@@ -1,8 +1,8 @@
 # Front Page v3 — build spec
 
-Source of truth: `/Users/heenal/tej-workspace/vault/projects/open-council/reskins/reskin-A2-frontpage-v3.html` (approved prototype, read-only — do not re-open it; this spec is self-sufficient).
+Source of truth: the approved front page v3 prototype (kept outside this repository, read-only — do not re-open it; this spec is self-sufficient).
 
-Standing rules this build must satisfy (Heenal, see task brief):
+Standing rules this build must satisfy (from the owner's task brief):
 1. **Enhance, don't replace.** Everything the real site already does on the homepage — primary nav, search, chatbot (`ChatBot.tsx`/`FullPageChat.tsx`), watchlist (`WatchlistPage.tsx`), alerts (`AlertsFeed.tsx`), browse-by-committee/councillor/month (`Explorer.tsx`, `VoteExplorer.tsx`), recent-meetings rail — stays live and reachable. The prototype's masthead nav (`Meetings / Councillors / Committees / Vote Explorer / My Watchlist / Alerts / About`) is the *minimum* link set; real hrefs must route to the existing pages, not `#`.
 2. **No generic AI-slop.** The division wall is the signature device — it is not decorative, don't simplify it away.
 3. Phone-first, both themes, accessible.
@@ -59,7 +59,7 @@ url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' he
 Wordmark: weight 850, `wdth 88`, oxblood underline drawn via `::after` — `position:absolute; left:0; bottom:0; width:58%; height:4px; background:var(--accent-fill)`. Beta pill: mono, bordered, `graphite-line` border. Nav row (`.mast-nav`): horizontally scrollable on overflow (`scrollbar-width:none`), active link gets `aria-current="page"` + oxblood 2px bottom border.
 
 ## Hero
-`.hero` — 3px solid `--ink` bottom rule (the "broadsheet" edge). Ghost numeral (`.hero .ghost`): giant outline-only numeral, `position:absolute; right:-10px; top:2px`, weight 900, `wdth 78`, `font-size:clamp(120px,24vw,290px)`, `color:transparent`, `-webkit-text-stroke:1.5px var(--ghost)`, `aria-hidden="true"`. **In the prototype this numeral is the total-meetings count (1,752, matching the "Meetings" row in the stats column below) — NOT the divided-vote count (662, which is the wall's own `#wallCount`).** Preserve this exact pairing (ghost = total meetings) unless Heenal says otherwise; it reads as "the whole record" framing the front page, distinct from the wall's own count below it. On viewports <=820px the ghost drops out of absolute position and becomes a static right-aligned block above the h1.
+`.hero` — 3px solid `--ink` bottom rule (the "broadsheet" edge). Ghost numeral (`.hero .ghost`): giant outline-only numeral, `position:absolute; right:-10px; top:2px`, weight 900, `wdth 78`, `font-size:clamp(120px,24vw,290px)`, `color:transparent`, `-webkit-text-stroke:1.5px var(--ghost)`, `aria-hidden="true"`. **In the prototype this numeral is the total-meetings count (1,752, matching the "Meetings" row in the stats column below) — NOT the divided-vote count (662, which is the wall's own `#wallCount`).** Preserve this exact pairing (ghost = total meetings) unless the owner says otherwise; it reads as "the whole record" framing the front page, distinct from the wall's own count below it. On viewports <=820px the ghost drops out of absolute position and becomes a static right-aligned block above the h1.
 
 H1: weight 900, `wdth 76`, `font-size:clamp(46px,9.5vw,104px)`, `line-height:.94`, uppercase, `max-width:12ch`. The accent word (`.ox` span) is oxblood-colored and gets an animated underline draw-in (see Load animation below).
 
