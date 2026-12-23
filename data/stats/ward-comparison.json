@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T23:52:09.892Z",
+  "generatedAt": "2026-12-23T12:14:41.617Z",
   "wards": {
     "1": {
       "councillor": "Hadleigh McAlister",
@@ -84,7 +84,7 @@
     "9": {
       "councillor": "Anna Hopkins",
       "slug": "a-hopkins",
-      "wardVotes": 6934,
+      "wardVotes": 6939,
       "cityYeaRate": 0.98,
       "wardYeaRate": 0.95,
       "difference": -0.03,
@@ -94,8 +94,8 @@
     "10": {
       "councillor": "Paul Van Meerbergen",
       "slug": "p-van-meerbergen",
-      "wardVotes": 5118,
-      "cityYeaRate": 0.98,
+      "wardVotes": 5117,
+      "cityYeaRate": 0.97,
       "wardYeaRate": 0.92,
       "difference": -0.05,
       "contestedAgreement": 93,

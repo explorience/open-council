@@ -157,7 +157,7 @@ Unanimous (13-0)
 
 **✅ Motion Passed**
 
-Unanimous (11-0)
+Unanimous (12-0)
 
 ### 5. ADDED - 2015 Budget
   - Public Input

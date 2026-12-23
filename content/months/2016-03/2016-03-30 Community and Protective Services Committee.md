@@ -1010,7 +1010,7 @@ Unanimous (6-0)
 **✅ Motion
   Passed**
 
-Unanimous (4-0)
+Unanimous (5-0)
 
 ### 9. Springbank Park
   Playground Upgrade Sponsored by Jenny Jones - London Hometown Hero Project
@@ -1081,7 +1081,7 @@ Unanimous (5-0)
 **✅ Motion
   Passed**
 
-Unanimous (4-0)
+Unanimous (5-0)
 
 ### 16. Pay and Display
   Parking Receipt Advertisement

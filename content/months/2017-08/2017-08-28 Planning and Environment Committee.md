@@ -2787,7 +2787,7 @@ Unanimous (5-0)
 **✅ Motion
   Passed**
 
-Unanimous (3-0)
+Unanimous (4-0)
 
 ### 16. PUBLIC
   PARTICIPATION MEETING - Review of Impacts from Industrial Sources (Focus on
@@ -2798,7 +2798,7 @@ Unanimous (3-0)
 **✅ Motion
   Passed**
 
-Unanimous (3-0)
+Unanimous (4-0)
 
 ### 16. PUBLIC
   PARTICIPATION MEETING - Review of Impacts from Industrial Sources (Focus on
@@ -2809,7 +2809,7 @@ Unanimous (3-0)
 **✅ Motion
   Passed**
 
-Unanimous (3-0)
+Unanimous (4-0)
 
 ### 17. PUBLIC
   PARTICIPATION MEETING - Property located at 723 Lorne Ave. (Lorne Avenue
@@ -3023,7 +3023,7 @@ Unanimous (5-0)
 **✅ Motion
   Passed**
 
-Unanimous (3-0)
+Unanimous (4-0)
 
 ### 24. 8th Report of the
   Trees and Forests Advisory Committee

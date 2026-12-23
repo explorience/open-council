@@ -1046,14 +1046,14 @@ Unanimous (13-0)
 > Recommendation:   a)         That   the resignation of Jan Lubell from the London Public Library Board of             Trustees   BE RECEIVED and that Ms. Lubell BE THANKED for her   contributions    to the work of the London Public Library Board; and   b)                     That   German Gutierr...
 
 **✅ Motion
-  Passed**
+  Passed 🔥**
 
 <details>
 <summary>View roll call</summary>
 
 **Yea (8):** [Paul Van Meerbergen](/councillors/current/p-van-meerbergen), [Bill Armstrong](/councillors/former/b-armstrong), [Harold Usher](/councillors/former/h-l-usher), [Joe Fontana](/councillors/former/j-f-fontana), [Joe Swan](/councillors/former/j-b-swan), [Dale Henderson](/councillors/former/d-g-henderson), [Bud Polhill](/councillors/former/b-polhill), [Denise Brown](/councillors/former/d-brown)
 
-**Nay (4):** [Matt Brown](/councillors/former/m-brown), [Stephen Orser](/councillors/former/s-orser), [Joni Baechler](/councillors/former/j-l-baechler), [Nancy Branscombe](/councillors/former/n-branscombe)
+**Nay (5):** [Matt Brown](/councillors/former/m-brown), [Paul Hubert](/councillors/former/p-hubert), [Stephen Orser](/councillors/former/s-orser), [Joni Baechler](/councillors/former/j-l-baechler), [Nancy Branscombe](/councillors/former/n-branscombe)
 
 </details>
 

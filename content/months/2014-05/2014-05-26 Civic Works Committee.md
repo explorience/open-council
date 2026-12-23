@@ -738,7 +738,7 @@ Unanimous (4-0)
 
 **✅ Motion Passed**
 
-Unanimous (3-0)
+Unanimous (4-0)
 
 ### 4. Parking Location
   Agreement with Community Carshare for Utilizing Municipal Parking Lot

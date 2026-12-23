@@ -655,7 +655,7 @@ Motion
 
 ## Votes
 
-*15 substantive votes at this meeting (1 contested, 14 unanimous). Procedural motions excluded.*
+*14 substantive votes at this meeting (0 contested, 14 unanimous). Procedural motions excluded.*
 
 ### 2. 3rd Report of the
   Town and Gown Committee
@@ -746,7 +746,7 @@ Unanimous (5-0)
 **✅ Motion
   Passed**
 
-Unanimous (4-0)
+Unanimous (5-0)
 
 ### 11. 9th Report of the
   London Diversity and Race Relations Advisory Committee
@@ -756,23 +756,7 @@ Unanimous (4-0)
 **✅ Motion
   Passed**
 
-Unanimous (4-0)
-
-### 12. Chained Dog By-law
-
-> Voting   Record:   Motion   to approve delegation request.   Motion   Passed
-
-**✅ Motion
-  Passed 🔥**
-
-<details>
-<summary>View roll call</summary>
-
-**Yea (4):** [Josh Morgan](/councillors/current/j-morgan), [Bill Armstrong](/councillors/former/b-armstrong), [Virginia Ridley](/councillors/former/v-ridley), [Tanya Park](/councillors/former/t-park)
-
-**Nay (2):** [Josh Morgan](/councillors/current/j-morgan), [Virginia Ridley](/councillors/former/v-ridley)
-
-</details>
+Unanimous (5-0)
 
 ### 13. Request for
   Proposal 15-03 Driver Simulator - Follow-Up Report

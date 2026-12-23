@@ -518,7 +518,7 @@ The
 **✅ Motion
   Passed**
 
-Unanimous (3-0)
+Unanimous (4-0)
 
 ### 4. Response Plan for
   Frozen Water Services

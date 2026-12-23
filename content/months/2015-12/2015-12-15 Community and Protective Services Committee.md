@@ -815,24 +815,7 @@ Motion
 
 ## Votes
 
-*20 substantive votes at this meeting (1 contested, 19 unanimous). Procedural motions excluded.*
-
-### 2. Election of Vice-Chair
-  for the term ending November 30, 2016
-
-> Motion   Passed
-
-**✅ Motion
-  Passed 🔥**
-
-<details>
-<summary>View roll call</summary>
-
-**Yea (4):** [Mo Salih](/councillors/former/m-salih), [Bill Armstrong](/councillors/former/b-armstrong), [Virginia Ridley](/councillors/former/v-ridley), [Harold Usher](/councillors/former/h-l-usher)
-
-**Nay (3):** [Mo Salih](/councillors/former/m-salih), [Virginia Ridley](/councillors/former/v-ridley), [Jared Zaifman](/councillors/former/j-zaifman)
-
-</details>
+*19 substantive votes at this meeting (0 contested, 19 unanimous). Procedural motions excluded.*
 
 ### 3. 7th Report of the
   Community Safety and Crime Prevention Advisory Committee

@@ -734,7 +734,7 @@ Unanimous (14-0)
 
 **✅ Motion Passed**
 
-Unanimous (12-0)
+Unanimous (13-0)
 
 ### 7. London Medical
   Innovation and Commercialization Network Update (Paul Paolatto and Peter
@@ -744,7 +744,7 @@ Unanimous (12-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### 8. Public
   Participation Meeting - 2016 Water and Wastewater Rates

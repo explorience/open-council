@@ -18,19 +18,19 @@
     "trendDirection": "insufficient_data"
   },
   "voting": {
-    "totalVotes": 611,
-    "yeas": 596,
-    "nays": 15,
+    "totalVotes": 618,
+    "yeas": 598,
+    "nays": 16,
     "absent": 0,
-    "participationRate": 100,
-    "yeaRate": 97.54500818330605,
-    "contestedDissentRate": 23.61111111111111,
-    "contestedVotes": 72,
-    "substantiveVotes": 551,
-    "substantiveYeas": 536,
-    "substantiveNays": 15,
-    "substantiveParticipationRate": 100,
-    "substantiveYeaRate": 97.27767695099818
+    "participationRate": 99.35275080906149,
+    "yeaRate": 97.39413680781759,
+    "contestedDissentRate": 24.65753424657534,
+    "contestedVotes": 73,
+    "substantiveVotes": 558,
+    "substantiveYeas": 538,
+    "substantiveNays": 16,
+    "substantiveParticipationRate": 99.2831541218638,
+    "substantiveYeaRate": 97.11191335740072
   },
   "budgetVoting": {
     "totalBudgetVotes": 12,
@@ -135,17 +135,17 @@
   "committeeActivity": [
     {
       "committee": "Planning and Environment Committee",
-      "totalVotes": 282,
-      "yeas": 278,
+      "totalVotes": 284,
+      "yeas": 280,
       "nays": 4,
       "participationRate": 100
     },
     {
       "committee": "Council",
-      "totalVotes": 227,
+      "totalVotes": 229,
       "yeas": 220,
       "nays": 7,
-      "participationRate": 100
+      "participationRate": 99.12663755458514
     },
     {
       "committee": "Civic Works Committee",
@@ -156,10 +156,10 @@
     },
     {
       "committee": "Strategic Priorities and Policy Committee",
-      "totalVotes": 35,
+      "totalVotes": 38,
       "yeas": 31,
-      "nays": 4,
-      "participationRate": 100
+      "nays": 5,
+      "participationRate": 94.73684210526315
     }
   ]
 }

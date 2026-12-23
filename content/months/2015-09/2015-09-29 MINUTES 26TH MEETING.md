@@ -1901,7 +1901,7 @@ Unanimous (15-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### 6. Change in Property
   Ownership Fees

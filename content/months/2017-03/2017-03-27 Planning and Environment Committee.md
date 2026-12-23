@@ -925,7 +925,7 @@ Unanimous (5-0)
 **✅ Motion
   Passed**
 
-Unanimous (5-0)
+Unanimous (4-0)
 
 ### 10. PUBLIC PARTICIPATION
   MEETING – Property located at 581 Ross Street (Z-8695)
@@ -945,7 +945,7 @@ Unanimous (5-0)
 **✅ Motion
   Passed**
 
-Unanimous (3-0)
+Unanimous (5-0)
 
 ### 11. PUBLIC
   PARTICIPATION MEETING - Property located at 34 Muir Street - Demolition

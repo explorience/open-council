@@ -823,7 +823,7 @@ The
 
 ## Votes
 
-*22 substantive votes at this meeting (2 contested, 20 unanimous). Procedural motions excluded.*
+*21 substantive votes at this meeting (2 contested, 19 unanimous). Procedural motions excluded.*
 
 ### 2. Amendments to the
   Traffic and Parking By-law PS-111 with Respect to Off Street Accessible
@@ -1043,15 +1043,6 @@ Unanimous (5-0)
   Passed**
 
 Unanimous (6-0)
-
-### 21. Deferred Matter List
-
-> Motion   Passed
-
-**✅ Motion
-  Passed**
-
-Unanimous (4-0)
 
 ### 22. Canada Post Community Mail Box Program
 

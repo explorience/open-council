@@ -36,24 +36,24 @@
     "trendDirection": "stable"
   },
   "voting": {
-    "totalVotes": 2851,
-    "yeas": 2640,
-    "nays": 211,
+    "totalVotes": 2917,
+    "yeas": 2659,
+    "nays": 219,
     "absent": 0,
-    "participationRate": 100,
-    "yeaRate": 92.59908803928447,
-    "contestedDissentRate": 25.842696629213485,
-    "contestedVotes": 712,
-    "substantiveVotes": 2551,
-    "substantiveYeas": 2340,
-    "substantiveNays": 211,
-    "substantiveParticipationRate": 100,
-    "substantiveYeaRate": 91.72873382987063
+    "participationRate": 98.66300994172094,
+    "yeaRate": 92.3905489923558,
+    "contestedDissentRate": 26.778242677824267,
+    "contestedVotes": 717,
+    "substantiveVotes": 2599,
+    "substantiveYeas": 2346,
+    "substantiveNays": 219,
+    "substantiveParticipationRate": 98.69180454020777,
+    "substantiveYeaRate": 91.46198830409357
   },
   "budgetVoting": {
-    "totalBudgetVotes": 444,
-    "budgetYeas": 399,
-    "budgetNays": 45,
+    "totalBudgetVotes": 445,
+    "budgetYeas": 396,
+    "budgetNays": 48,
     "budgetAbsent": 0
   },
   "topAlignments": [],
@@ -153,31 +153,31 @@
   "committeeActivity": [
     {
       "committee": "Council",
-      "totalVotes": 2120,
-      "yeas": 1968,
-      "nays": 152,
-      "participationRate": 100
+      "totalVotes": 2187,
+      "yeas": 1993,
+      "nays": 161,
+      "participationRate": 98.49108367626886
     },
     {
       "committee": "Strategic Priorities and Policy Committee",
-      "totalVotes": 314,
-      "yeas": 267,
-      "nays": 47,
-      "participationRate": 100
+      "totalVotes": 311,
+      "yeas": 262,
+      "nays": 46,
+      "participationRate": 99.03536977491962
     },
     {
       "committee": "Corporate Services Committee",
-      "totalVotes": 223,
+      "totalVotes": 225,
       "yeas": 216,
       "nays": 7,
-      "participationRate": 100
+      "participationRate": 99.11111111111111
     },
     {
       "committee": "Community and Protective Services Committee",
       "totalVotes": 166,
-      "yeas": 162,
+      "yeas": 161,
       "nays": 4,
-      "participationRate": 100
+      "participationRate": 99.3975903614458
     },
     {
       "committee": "Planning and Environment Committee",

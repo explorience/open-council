@@ -277,7 +277,7 @@ Unanimous (12-0)
 
 **✅ Motion Passed**
 
-Unanimous (10-0)
+Unanimous (11-0)
 
 ### 6. ADDED - PUBLIC
   SUBMISSION - Request for Continuance of the Housing Development Corporation,

@@ -2011,7 +2011,7 @@ Unanimous (14-0)
 
 **✅ Motion Passed**
 
-Unanimous (12-0)
+Unanimous (13-0)
 
 ### 3#5. London's Medical
   Innovation and Commercialization Network Update
@@ -2056,7 +2056,7 @@ Unanimous (14-0)
 **✅ Motion
 Passed**
 
-Unanimous (12-0)
+Unanimous (13-0)
 
 ### IV. COMMITTEE
   OF THE WHOLE, IN CAMERA

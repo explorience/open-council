@@ -3729,7 +3729,7 @@ Unanimous (14-0)
 **✅ Motion
 Passed**
 
-Unanimous (12-0)
+Unanimous (13-0)
 
 ### 9#5. Western Fair
   District
@@ -3816,7 +3816,7 @@ Unanimous (14-0)
 
 **Yea (11):** [Paul Van Meerbergen](/councillors/current/p-van-meerbergen), [Matt Brown](/councillors/former/m-brown), [Paul Hubert](/councillors/former/p-hubert), [Harold Usher](/councillors/former/h-l-usher), [Joe Fontana](/councillors/former/j-f-fontana), [Joe Swan](/councillors/former/j-b-swan), [Stephen Orser](/councillors/former/s-orser), [Joni Baechler](/councillors/former/j-l-baechler), [Dale Henderson](/councillors/former/d-g-henderson), [Bud Polhill](/councillors/former/b-polhill), [Denise Brown](/councillors/former/d-brown)
 
-**Nay (1):** [Judy Bryant](/councillors/former/j-p-bryant)
+**Nay (1):** [Sandy White](/councillors/former/s-white)
 
 </details>
 

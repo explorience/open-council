@@ -2079,7 +2079,7 @@ Unanimous (11-0)
 
 **✅ Motion Passed**
 
-Unanimous (9-0)
+Unanimous (10-0)
 
 ### 9#2. Queens Avenue and
   Colborne Street Cycle Tracks
@@ -2122,7 +2122,7 @@ Unanimous (11-0)
 
 **✅ Motion Passed**
 
-Unanimous (9-0)
+Unanimous (10-0)
 
 ### V. CONFIRMATION
   AND SIGNING OF THE MINUTES OF THE NINTH MEETING HELD ON MARCH 2, 2017

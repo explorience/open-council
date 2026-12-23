@@ -3090,7 +3090,7 @@ Unanimous (14-0)
 
 **✅ Motion Passed**
 
-Unanimous (12-0)
+Unanimous (13-0)
 
 ### 3#3. LAV III Monument
   Agreements (Relates to Bill Nos. 393 and 394)
@@ -3108,7 +3108,7 @@ Unanimous (14-0)
 
 **✅ Motion Passed**
 
-Unanimous (11-0)
+Unanimous (12-0)
 
 ### 8#2. Property located at
   58 Sunningdale Road West (39T-16503/OZ-8637)
@@ -3290,5 +3290,5 @@ Unanimous (14-0)
 
 **✅ Motion Passed**
 
-Unanimous (11-0)
+Unanimous (12-0)
 

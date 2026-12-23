@@ -1999,7 +1999,7 @@ Passed
 
 ## Votes
 
-*27 substantive votes at this meeting (13 contested, 14 unanimous). Procedural motions excluded.*
+*28 substantive votes at this meeting (14 contested, 14 unanimous). Procedural motions excluded.*
 
 ### 11#2. Request for
   Delegation Status - Jason Timlick, President, London Professional Fire
@@ -2143,7 +2143,7 @@ Unanimous (12-0)
 
 **✅ Motion Passed**
 
-Unanimous (10-0)
+Unanimous (11-0)
 
 ### 7#4. Request for Delegation Status – 5th Report
   of the Outstanding London Ambassador Award Committee
@@ -2212,6 +2212,8 @@ Unanimous (12-0)
 
 **Yea (8):** [Josh Morgan](/councillors/current/j-morgan), [Michael van Holst](/councillors/former/m-van-holst), [Jesse Helmer](/councillors/former/j-helmer), [Phil Squire](/councillors/former/p-squire), [Matt Brown](/councillors/former/m-brown), [Virginia Ridley](/councillors/former/v-ridley), [Harold Usher](/councillors/former/h-l-usher), [Tanya Park](/councillors/former/t-park)
 
+**Nay (1):** [Bill Armstrong](/councillors/former/b-armstrong)
+
 </details>
 
 ### IX#2. ADDED REPORTS (CONTINUED)
@@ -2231,6 +2233,21 @@ Unanimous (12-0)
 
 ### XIII. BY-LAWS
 
+> Approve Introduction and First Reading of   Added Bill No. 390.
+
+**✅ Motion Passed**
+
+<details>
+<summary>View roll call</summary>
+
+**Yea (8):** [Josh Morgan](/councillors/current/j-morgan), [Michael van Holst](/councillors/former/m-van-holst), [Jesse Helmer](/councillors/former/j-helmer), [Phil Squire](/councillors/former/p-squire), [Matt Brown](/councillors/former/m-brown), [Virginia Ridley](/councillors/former/v-ridley), [Harold Usher](/councillors/former/h-l-usher), [Tanya Park](/councillors/former/t-park)
+
+**Nay (1):** [Bill Armstrong](/councillors/former/b-armstrong)
+
+</details>
+
+### XIII. BY-LAWS
+
 > Approve Second Reading of Added Bill No.   390.
 
 **✅ Motion Passed**
@@ -2240,7 +2257,7 @@ Unanimous (12-0)
 
 **Yea (7):** [Josh Morgan](/councillors/current/j-morgan), [Jesse Helmer](/councillors/former/j-helmer), [Phil Squire](/councillors/former/p-squire), [Matt Brown](/councillors/former/m-brown), [Virginia Ridley](/councillors/former/v-ridley), [Harold Usher](/councillors/former/h-l-usher), [Tanya Park](/councillors/former/t-park)
 
-**Nay (1):** [Michael van Holst](/councillors/former/m-van-holst)
+**Nay (2):** [Michael van Holst](/councillors/former/m-van-holst), [Bill Armstrong](/councillors/former/b-armstrong)
 
 </details>
 
@@ -2255,7 +2272,7 @@ Unanimous (12-0)
 
 **Yea (7):** [Josh Morgan](/councillors/current/j-morgan), [Jesse Helmer](/councillors/former/j-helmer), [Phil Squire](/councillors/former/p-squire), [Matt Brown](/councillors/former/m-brown), [Virginia Ridley](/councillors/former/v-ridley), [Harold Usher](/councillors/former/h-l-usher), [Tanya Park](/councillors/former/t-park)
 
-**Nay (1):** [Michael van Holst](/councillors/former/m-van-holst)
+**Nay (2):** [Michael van Holst](/councillors/former/m-van-holst), [Bill Armstrong](/councillors/former/b-armstrong)
 
 </details>
 
@@ -2302,7 +2319,7 @@ Unanimous (12-0)
 
 **✅ Motion Passed**
 
-Unanimous (10-0)
+Unanimous (11-0)
 
 ### 10. City of London Cat
   Adoption Centre

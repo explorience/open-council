@@ -1817,7 +1817,7 @@ Unanimous (13-0)
 
 **✅ Motion Passed**
 
-Unanimous (11-0)
+Unanimous (12-0)
 
 ### V. COMMITTEE
   OF THE WHOLE, IN CAMERA
@@ -1907,7 +1907,7 @@ Unanimous (13-0)
 
 **✅ Motion Passed**
 
-Unanimous (11-0)
+Unanimous (12-0)
 
 ### 8. Annual Meeting
   Calendar

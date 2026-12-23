@@ -2672,7 +2672,7 @@ Unanimous (14-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### 12#2. Southern Ontario
   Water Consortium - London Wastewater Facility
@@ -2681,7 +2681,7 @@ Unanimous (13-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### 2#6. 2013 Budget -
   Public Participation Meeting
@@ -2733,7 +2733,7 @@ Unanimous (15-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### 5#3. Veterans Memorial
   Parkway Noise Study
@@ -2867,7 +2867,7 @@ Unanimous (15-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### XIII. BY-LAWS
 
@@ -2875,7 +2875,7 @@ Unanimous (13-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### XIII. BY-LAWS
 
@@ -2883,7 +2883,7 @@ Unanimous (13-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### XIII. BY-LAWS
 
@@ -2891,7 +2891,7 @@ Unanimous (13-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### XIII. BY-LAWS
 
@@ -2899,7 +2899,7 @@ Unanimous (13-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### XIII. BY-LAWS
 
@@ -2907,7 +2907,7 @@ Unanimous (13-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### XIII. BY-LAWS
 
@@ -2915,7 +2915,7 @@ Unanimous (13-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### XIII. BY-LAWS
 
@@ -2923,7 +2923,7 @@ Unanimous (13-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### XIII. BY-LAWS
 
@@ -2931,7 +2931,7 @@ Unanimous (13-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### 13. Neighbourhood Family Centre-Thames Valley
   District School Board White Oaks Public School
@@ -2958,7 +2958,7 @@ Unanimous (15-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### 13. Neighbourhood Family Centre-Thames Valley
   District School Board White Oaks Public School
@@ -2967,7 +2967,7 @@ Unanimous (13-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### 13. Neighbourhood Family Centre-Thames Valley
   District School Board White Oaks Public School

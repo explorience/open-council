@@ -773,7 +773,7 @@ Unanimous (5-0)
 **✅ Motion
   Passed**
 
-Unanimous (3-0)
+Unanimous (4-0)
 
 ### 10. Properties located
   at 1400 & 1440 North Wenige Drive (Portion of Blocks 112 and 113 in Plan

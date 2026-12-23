@@ -456,7 +456,17 @@ Unanimous (4-0)
 **✅ Motion
   Passed**
 
-Unanimous (2-0)
+Unanimous (3-0)
+
+### 3. Tax Adjustment
+  Agenda
+
+> Motion   Passed
+
+**✅ Motion
+  Passed**
+
+Unanimous (3-0)
 
 ### 3. Tax Adjustment
   Agenda
@@ -477,16 +487,6 @@ Unanimous (4-0)
   Passed**
 
 Unanimous (4-0)
-
-### 3. Tax Adjustment
-  Agenda
-
-> Motion   Passed
-
-**✅ Motion
-  Passed**
-
-Unanimous (2-0)
 
 ### 4. Tribunal -
   Development Charge Complaint - 1030 Elias Street

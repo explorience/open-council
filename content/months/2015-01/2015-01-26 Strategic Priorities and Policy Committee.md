@@ -554,7 +554,7 @@ Unanimous (13-0)
 
 **Yea (11):** [Josh Morgan](/councillors/current/j-morgan), [Anna Hopkins](/councillors/current/a-hopkins), [Michael van Holst](/councillors/former/m-van-holst), [Jesse Helmer](/councillors/former/j-helmer), [Maureen Cassidy](/councillors/former/m-cassidy), [Phil Squire](/councillors/former/p-squire), [Matt Brown](/councillors/former/m-brown), [Bill Armstrong](/councillors/former/b-armstrong), [Virginia Ridley](/councillors/former/v-ridley), [Harold Usher](/councillors/former/h-l-usher), [Tanya Park](/councillors/former/t-park)
 
-**Nay (1):** [Mo Salih](/councillors/former/m-salih)
+**Nay (2):** [Mo Salih](/councillors/former/m-salih), [Jared Zaifman](/councillors/former/j-zaifman)
 
 </details>
 

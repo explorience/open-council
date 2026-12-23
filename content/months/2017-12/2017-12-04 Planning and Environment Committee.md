@@ -2625,27 +2625,14 @@ Unanimous (6-0)
 > Motion   Passed
 
 **✅ Motion
-  Passed**
+  Passed 🔥**
 
 <details>
 <summary>View roll call</summary>
 
 **Yea (4):** [Anna Hopkins](/councillors/current/a-hopkins), [Jesse Helmer](/councillors/former/j-helmer), [Maureen Cassidy](/councillors/former/m-cassidy), [Matt Brown](/councillors/former/m-brown)
 
-</details>
-
-### 11. Planning for
-  Non-therapeutic Cannabis in Retail Stores
-
-> Motion   Passed
-
-**✅ Motion
-  Passed**
-
-<details>
-<summary>View roll call</summary>
-
-**Yea (4):** [Anna Hopkins](/councillors/current/a-hopkins), [Jesse Helmer](/councillors/former/j-helmer), [Maureen Cassidy](/councillors/former/m-cassidy), [Matt Brown](/councillors/former/m-brown)
+**Nay (1):** [Tanya Park](/councillors/former/t-park)
 
 </details>
 
@@ -2662,6 +2649,23 @@ Unanimous (6-0)
 
 **Yea (3):** [Jesse Helmer](/councillors/former/j-helmer), [Maureen Cassidy](/councillors/former/m-cassidy), [Matt Brown](/councillors/former/m-brown)
 
+**Nay (2):** [Anna Hopkins](/councillors/current/a-hopkins), [Tanya Park](/councillors/former/t-park)
+
+</details>
+
+### 11. Planning for
+  Non-therapeutic Cannabis in Retail Stores
+
+> Motion   Passed
+
+**✅ Motion
+  Passed 🔥**
+
+<details>
+<summary>View roll call</summary>
+
+**Yea (4):** [Anna Hopkins](/councillors/current/a-hopkins), [Jesse Helmer](/councillors/former/j-helmer), [Maureen Cassidy](/councillors/former/m-cassidy), [Matt Brown](/councillors/former/m-brown)
+
 **Nay (1):** [Tanya Park](/councillors/former/t-park)
 
 </details>
@@ -2674,7 +2678,7 @@ Unanimous (6-0)
 **✅ Motion
   Passed**
 
-Unanimous (4-0)
+Unanimous (5-0)
 
 ### 12. Property located at
   1880 Phillbrook Drive (H-8824)
@@ -2714,7 +2718,7 @@ Unanimous (6-0)
 **✅ Motion
   Passed**
 
-Unanimous (4-0)
+Unanimous (5-0)
 
 ### 16. Candidate Approval
   for the Urban Design Peer Review Panel

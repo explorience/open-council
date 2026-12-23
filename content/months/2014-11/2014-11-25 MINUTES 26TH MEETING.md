@@ -1853,7 +1853,7 @@ Unanimous (15-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### VI. CONFIRMATION AND SIGNING OF
   THE MINUTES OF the 25TH MEETING HELD ON dECEMBER 17, 2013

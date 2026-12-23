@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T23:52:09.882Z",
+  "generatedAt": "2026-12-23T12:14:41.602Z",
   "matrix": {
     "j-morgan": {
       "h-mcalister": 97.31958762886597,
@@ -305,6 +305,6 @@
     }
   ],
   "type": "committee",
-  "motionCount": 1509,
+  "motionCount": 1507,
   "committeeName": "Strategic Priorities and Policy Committee"
 }

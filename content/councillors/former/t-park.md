@@ -5,18 +5,18 @@ slug: "t-park"
 meetingCount: 228
 yearsActive: "2014 - 2018"
 isCurrent: false
-totalVotes: 4701
-votesYea: 4415
-votesNay: 197
+totalVotes: 4907
+votesYea: 4559
+votesNay: 205
 votesAbsent: 70
-votesRecused: 19
+votesRecused: 73
 votesAbstained: 0
 votesOther: 0
 attendanceRate: 90.3
-participationRate: 98.1
+participationRate: 97.1
 yeaRate: 95.7
-contestedDissentRate: 14.5
-contestedVotes: 983
+contestedDissentRate: 14.9
+contestedVotes: 992
 prefillQuestions:
   - "What were the key decisions?"
   - "What topics were discussed most?"
@@ -33,11 +33,11 @@ prefillQuestions:
 
 | Statistic | Count |
 |-----------|-------|
-| Total Votes | 4,701 |
-| Voted Yea | 4,415 (93.9%) |
-| Voted Nay | 197 (4.2%) |
-| Absent | 70 (1.5%) |
-| Recused (conflict of interest) | 19 (0.4%) |
+| Total Votes | 4,907 |
+| Voted Yea | 4,559 (92.9%) |
+| Voted Nay | 205 (4.2%) |
+| Absent | 70 (1.4%) |
+| Recused (conflict of interest) | 73 (1.5%) |
 | Abstained | 0 (0.0%) |
 
 *Recused = declared a pecuniary interest and stepped out of the vote, an ethical/legal requirement - not the same as being absent.*
@@ -49,17 +49,17 @@ prefillQuestions:
 
 | Statistic | Count |
 |-----------|-------|
-| Substantive Votes | 3,836 |
-| Voted Yea | 3,609 (94.8%) |
-| Voted Nay | 197 (5.2%) |
+| Substantive Votes | 3,937 |
+| Voted Yea | 3,679 (94.7%) |
+| Voted Nay | 205 (5.3%) |
 
 
 ### Dissent on Contested Votes
 
 *Only counts non-unanimous votes where the councillor participated*
 
-- **Dissent Rate**: 14.5%
-- **Contested Votes**: 983
+- **Dissent Rate**: 14.9%
+- **Contested Votes**: 992
 
 *Dissent = voting against the final outcome (e.g., voting "nay" on a motion that passed)*
 
@@ -70,9 +70,9 @@ prefillQuestions:
 
 | Statistic | Count |
 |-----------|-------|
-| Budget Votes | 364 |
-| Voted Yea | 341 (94.5%) |
-| Voted Nay | 20 (5.5%) |
+| Budget Votes | 382 |
+| Voted Yea | 351 (94.4%) |
+| Voted Nay | 21 (5.6%) |
 | Absent | 2 |
 
 
@@ -94,12 +94,12 @@ prefillQuestions:
 
 | Committee | Votes | Yea | Nay | Participation |
 |-----------|------:|----:|----:|--------------:|
-| Council | 2,057 | 1,930 | 106 | 99.0% |
-| Planning and Environment Committee | 1,211 | 1,134 | 24 | 95.6% |
-| Strategic Priorities and Policy Committee | 735 | 684 | 51 | 100.0% |
-| Civic Works Committee | 300 | 283 | 2 | 95.0% |
-| Corporate Services Committee | 272 | 260 | 12 | 100.0% |
-| Community and Protective Services Committee | 126 | 124 | 2 | 100.0% |
+| Council | 2,235 | 2,060 | 111 | 97.1% |
+| Planning and Environment Committee | 1,221 | 1,138 | 26 | 95.3% |
+| Strategic Priorities and Policy Committee | 752 | 696 | 52 | 99.5% |
+| Civic Works Committee | 301 | 283 | 2 | 94.7% |
+| Corporate Services Committee | 274 | 260 | 12 | 99.3% |
+| Community and Protective Services Committee | 124 | 122 | 2 | 100.0% |
 
 
 ## Notable Dissenting Votes

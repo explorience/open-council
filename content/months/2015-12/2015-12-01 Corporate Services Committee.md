@@ -285,7 +285,7 @@ Unanimous (5-0)
 **✅ Motion
   Passed**
 
-Unanimous (3-0)
+Unanimous (4-0)
 
 ### 6. 2015 Operating
   Budget Status - Third Quarter Report

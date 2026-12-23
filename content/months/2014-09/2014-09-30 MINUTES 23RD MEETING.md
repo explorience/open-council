@@ -2322,7 +2322,7 @@ Unanimous (14-0)
 
 **✅ Motion Passed**
 
-Unanimous (12-0)
+Unanimous (13-0)
 
 ### 6#5. Review of Noise
   Exemption Permits
@@ -2540,7 +2540,7 @@ Unanimous (14-0)
 
 **✅ Motion Passed**
 
-Unanimous (11-0)
+Unanimous (12-0)
 
 ### 16. Property located at
   2118 Richmond Street (OZ-7890)

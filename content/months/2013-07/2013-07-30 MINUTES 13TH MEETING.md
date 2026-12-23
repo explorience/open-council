@@ -5497,7 +5497,7 @@ Unanimous (12-0)
 
 **✅ Motion Passed**
 
-Unanimous (10-0)
+Unanimous (11-0)
 
 ### 20#2. London Psychiatric
   Hospital Secondary Plan (O-7668)
@@ -5506,7 +5506,7 @@ Unanimous (10-0)
 
 **✅ Motion Passed**
 
-Unanimous (10-0)
+Unanimous (11-0)
 
 ### 21#3. Public Notification
   System and Communication Plan for Emergencies
@@ -5524,7 +5524,7 @@ Unanimous (12-0)
 
 **✅ Motion Passed**
 
-Unanimous (10-0)
+Unanimous (11-0)
 
 ### 22#3. Ten Year Review -
   Monitored Surveillance Camera Program
@@ -5581,7 +5581,7 @@ Unanimous (10-0)
 
 **✅ Motion Passed**
 
-Unanimous (10-0)
+Unanimous (11-0)
 
 ### 3#5. Local Improvement
   Charges - Sherwood Forest Public School
@@ -5590,7 +5590,7 @@ Unanimous (10-0)
 
 **✅ Motion Passed**
 
-Unanimous (10-0)
+Unanimous (11-0)
 
 ### 3#5. Local Improvement
   Charges - Sherwood Forest Public School
@@ -5599,7 +5599,7 @@ Unanimous (10-0)
 
 **✅ Motion Passed**
 
-Unanimous (10-0)
+Unanimous (11-0)
 
 ### 4#7. London's Medical
   Innovation and Commercialization Network Vision
@@ -5608,7 +5608,7 @@ Unanimous (10-0)
 
 **✅ Motion Passed**
 
-Unanimous (10-0)
+Unanimous (11-0)
 
 ### 4#8. Special Strategic Priorities and Policy
   Committee Meeting – Council Member Training and Education Session
@@ -5689,7 +5689,7 @@ Unanimous (12-0)
 
 **✅ Motion Passed**
 
-Unanimous (10-0)
+Unanimous (11-0)
 
 ### IV. COMMITTEE
   OF THE WHOLE, IN CAMERA
@@ -5734,7 +5734,7 @@ Unanimous (12-0)
 
 **✅ Motion Passed**
 
-Unanimous (10-0)
+Unanimous (11-0)
 
 ### 17. Municipal Class
   Environmental Assessment Schedule 'B' Study for Pottersburg Creek Slope

@@ -2071,7 +2071,7 @@ Passed
 
 ## Votes
 
-*24 substantive votes at this meeting (6 contested, 18 unanimous). Procedural motions excluded.*
+*23 substantive votes at this meeting (6 contested, 17 unanimous). Procedural motions excluded.*
 
 ### 10#2. Extension of
   Enhanced Financial Incentive Programs for Downtown and Old East Village
@@ -2145,7 +2145,7 @@ Unanimous (15-0)
 
 **Yea (11):** [Paul Van Meerbergen](/councillors/current/p-van-meerbergen), [Matt Brown](/councillors/former/m-brown), [Paul Hubert](/councillors/former/p-hubert), [Harold Usher](/councillors/former/h-l-usher), [Joe Fontana](/councillors/former/j-f-fontana), [Joni Baechler](/councillors/former/j-l-baechler), [Nancy Branscombe](/councillors/former/n-branscombe), [Dale Henderson](/councillors/former/d-g-henderson), [Bud Polhill](/councillors/former/b-polhill), [Judy Bryant](/councillors/former/j-p-bryant), [Denise Brown](/councillors/former/d-brown)
 
-**Nay (2):** [Bill Armstrong](/councillors/former/b-armstrong), [Stephen Orser](/councillors/former/s-orser)
+**Nay (3):** [Bill Armstrong](/councillors/former/b-armstrong), [Stephen Orser](/councillors/former/s-orser), [Sandy White](/councillors/former/s-white)
 
 </details>
 
@@ -2156,7 +2156,7 @@ Unanimous (15-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### 2#4. Mixed-Use Development Including a
   Performing Arts Centre – Review of Proposals and Public Input
@@ -2272,19 +2272,19 @@ Unanimous (15-0)
 
 ### XIII. BY-LAWS
 
+> Motion Passed
+
+**✅ Motion Passed**
+
+Unanimous (13-0)
+
+### XIII. BY-LAWS
+
 > Approve Introduction and First   Reading of Bill No.s 438 to 441 and Bill No.s 443 to 449.
 
 **✅ Motion Passed**
 
 Unanimous (14-0)
-
-### XIII. BY-LAWS
-
-> Motion Passed
-
-**✅ Motion Passed**
-
-Unanimous (12-0)
 
 ### 6. Woodhull
   Subdivision (39T-03511)
@@ -2317,15 +2317,6 @@ Unanimous (15-0)
   Funding Agreement
 
 > That, on the recommendation of the Managing   Director of Neighbourhood, Children and Fire Services, the proposed by-Law,   as appended to the staff report dated October 28, 2013, BE INTRODUCED at the   Municipal Council Meeting of November 5, 2013 to:   a)         approve   the standard form for...
-
-**✅ Motion Passed**
-
-Unanimous (13-0)
-
-### 17. S. Cordes,
-  Executive Director, Youth Opportunities Unlimited - Update on the Cornerstone
-
-> That the request for delegation status,   from S. Cordes, Youth Opportunities Unlimited to provide an update on the   Cornerstone, BE APPROVED. (2013-S12)
 
 **✅ Motion Passed**
 

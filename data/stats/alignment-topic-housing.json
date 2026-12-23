@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T23:52:09.884Z",
+  "generatedAt": "2026-12-23T12:11:28.188Z",
   "matrix": {
     "j-morgan": {
       "h-mcalister": 94.6524064171123,
@@ -10,7 +10,7 @@
       "s-trosow": 84.32432432432432,
       "c-rahman": 96.8586387434555,
       "s-lehman": 96.26865671641791,
-      "a-hopkins": 92.99719887955182,
+      "a-hopkins": 93.01675977653632,
       "p-van-meerbergen": 93.7759336099585,
       "s-franke": 91.44385026737967,
       "e-peloza": 90.58823529411765,
@@ -146,7 +146,7 @@
       "s-hillier": 94.48529411764706
     },
     "a-hopkins": {
-      "j-morgan": 92.99719887955182,
+      "j-morgan": 93.01675977653632,
       "h-mcalister": 93.47826086956522,
       "s-lewis": 92.96296296296296,
       "p-cuddy": 87.56756756756758,
@@ -306,5 +306,5 @@
   ],
   "type": "topic",
   "topicName": "housing",
-  "motionCount": 701
+  "motionCount": 702
 }

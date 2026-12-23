@@ -1040,7 +1040,7 @@ Unanimous (14-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### 19. Review of Policies and Practices for Major
   City Projects
@@ -1098,7 +1098,7 @@ Unanimous (15-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### 24. London Gateway – 401 Corridor
 

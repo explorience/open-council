@@ -1381,7 +1381,7 @@ Unanimous (12-0)
 
 **✅ Motion Passed**
 
-Unanimous (11-0)
+Unanimous (12-0)
 
 ### VI. CONFIRMATION
   AND SIGNING OF THE MINUTES OF THE FIFTH MEETING HELD ON JANUARY 27, 2015

@@ -1,15 +1,15 @@
 {
   "councillor": "J.F. Fontana",
   "slug": "j-f-fontana",
-  "generatedAt": "2026-12-22T14:31:17.319Z",
+  "generatedAt": "2026-12-23T12:14:07.087Z",
   "sourceHash": "422ef2a91e4a3692",
   "summary": {
     "totalMeetings": 123,
-    "totalVotes": 2778,
-    "yeas": 2640,
+    "totalVotes": 2766,
+    "yeas": 2626,
     "nays": 138,
     "absent": 0,
-    "recuse": 0,
+    "recuse": 2,
     "abstain": 0,
     "other": 0
   },
@@ -1227,7 +1227,7 @@
       "result": "Motion Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 0
     },
     {
@@ -4283,7 +4283,7 @@
       "result": "Motion Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 0
     },
     {
@@ -6860,22 +6860,6 @@
       "passed": true,
       "unanimous": true,
       "unanimousSource": "unknown",
-      "rollCallOrdinal": 1
-    },
-    {
-      "date": "2014-02-18",
-      "meetingSlug": "months/2014-02/2014-02-18 Planning and Environment Committee",
-      "meetingTitle": "Planning and Environment Committee",
-      "meetingType": "Planning and Environment Committee",
-      "meetingUrl": "https://pub-london.escribemeetings.com/Meeting.aspx?Id=655ccc07-2de7-43b9-84e3-64dbfaaca8c5&Agenda=PostMinutes&lang=English",
-      "itemNumber": "4",
-      "itemTitle": "Properties located\n  at 100 Fullarton Street and 475 Talbot Street (Z-8285)",
-      "motionText": "Motion\n  Passed",
-      "vote": "yea",
-      "result": "Motion\n  Passed",
-      "passed": true,
-      "unanimous": true,
-      "unanimousSource": "unknown",
       "rollCallOrdinal": 2
     },
     {
@@ -7195,7 +7179,7 @@
       "result": "Motion Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 0
     },
     {
@@ -8363,7 +8347,7 @@
       "result": "Motion\n  Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 23
     },
     {
@@ -8379,7 +8363,7 @@
       "result": "Motion\n  Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 24
     },
     {
@@ -9036,22 +9020,6 @@
       "passed": true,
       "unanimous": true,
       "unanimousSource": "unknown",
-      "rollCallOrdinal": 65
-    },
-    {
-      "date": "2014-01-30",
-      "meetingSlug": "months/2014-01/2014-01-30 Strategic Priorities and Policy Committee",
-      "meetingTitle": "Strategic Priorities and Policy Committee",
-      "meetingType": "Strategic Priorities and Policy Committee",
-      "meetingUrl": "https://pub-london.escribemeetings.com/Meeting.aspx?Id=20742436-9887-4d5a-aeda-ecd20d458684&Agenda=PostMinutes&lang=English",
-      "itemNumber": "2",
-      "itemTitle": "CORPORATE OPERATING\n  BUDGET",
-      "motionText": "Motion\n  Passed",
-      "vote": "yea",
-      "result": "Motion\n  Passed",
-      "passed": true,
-      "unanimous": true,
-      "unanimousSource": "unknown",
       "rollCallOrdinal": 66
     },
     {
@@ -9149,6 +9117,22 @@
       "unanimous": true,
       "unanimousSource": "unknown",
       "rollCallOrdinal": 72
+    },
+    {
+      "date": "2014-01-30",
+      "meetingSlug": "months/2014-01/2014-01-30 Strategic Priorities and Policy Committee",
+      "meetingTitle": "Strategic Priorities and Policy Committee",
+      "meetingType": "Strategic Priorities and Policy Committee",
+      "meetingUrl": "https://pub-london.escribemeetings.com/Meeting.aspx?Id=20742436-9887-4d5a-aeda-ecd20d458684&Agenda=PostMinutes&lang=English",
+      "itemNumber": "3",
+      "itemTitle": "CORPORATE CAPITAL\n  BUDGET\nThursday,\n  February 6, 2014 at 9:00 AM and Friday, February 7, 2014 at 9:00 AM (if\n  required)",
+      "motionText": "Motion\n  Passed",
+      "vote": "nay",
+      "result": "Motion\n  Passed",
+      "passed": true,
+      "unanimous": false,
+      "unanimousSource": "votes",
+      "rollCallOrdinal": 0
     },
     {
       "date": "2014-01-30",
@@ -9485,22 +9469,6 @@
       "unanimous": false,
       "unanimousSource": "votes",
       "rollCallOrdinal": 21
-    },
-    {
-      "date": "2014-01-30",
-      "meetingSlug": "months/2014-01/2014-01-30 Strategic Priorities and Policy Committee",
-      "meetingTitle": "Strategic Priorities and Policy Committee",
-      "meetingType": "Strategic Priorities and Policy Committee",
-      "meetingUrl": "https://pub-london.escribemeetings.com/Meeting.aspx?Id=20742436-9887-4d5a-aeda-ecd20d458684&Agenda=PostMinutes&lang=English",
-      "itemNumber": "3",
-      "itemTitle": "CORPORATE CAPITAL\n  BUDGET\nThursday,\n  February 6, 2014 at 9:00 AM and Friday, February 7, 2014 at 9:00 AM (if\n  required)",
-      "motionText": "Motion\n  Passed",
-      "vote": "yea",
-      "result": "Motion\n  Passed",
-      "passed": true,
-      "unanimous": false,
-      "unanimousSource": "votes",
-      "rollCallOrdinal": 22
     },
     {
       "date": "2014-01-30",
@@ -11284,22 +11252,6 @@
       "meetingTitle": "MINUTES 2ND MEETING",
       "meetingType": "Council",
       "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=d8155042-f2d7-40c6-86a1-cccde766798c&Agenda=PostMinutes&lang=English",
-      "itemNumber": "1#6",
-      "itemTitle": "Disclosures of Pecuniary Interest",
-      "motionText": "Motion Passed",
-      "vote": "yea",
-      "result": "Motion Passed",
-      "passed": true,
-      "unanimous": true,
-      "unanimousSource": "unknown",
-      "rollCallOrdinal": 0
-    },
-    {
-      "date": "2013-12-17",
-      "meetingSlug": "months/2013-12/2013-12-17 MINUTES 2ND MEETING",
-      "meetingTitle": "MINUTES 2ND MEETING",
-      "meetingType": "Council",
-      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=d8155042-f2d7-40c6-86a1-cccde766798c&Agenda=PostMinutes&lang=English",
       "itemNumber": "3#5",
       "itemTitle": "Donation of the\n  \"Sentinel\" Public Art from the Blackburn Foundation",
       "motionText": "Approve that, on the recommendation of the Director of Corporate Investments\n  and Partnerships, the following actions be taken with respect to the\n  acquisition of the “Sentinel” public art:\n \na)         the\n  proposed by-law, as appended to the staff report dated December 2, 2013, BE\n  INTRODUCED at the Municipal Council meeting to be held on December 17, 2013\n  to:\n \ni)          approve\n  the Donation Agreement between The Corporation of the City of London and the\n  Walter J. Blackburn Foundation to transfer the ownership of the “Sentinel”\n  public art to the City of London;\n \nii)         authorize\n  the Mayor and the City Clerk to sign the above-noted transfer and issue a tax\n  receipt to the Blackburn Foundation for their donation; and,\n \nb)         the\n  “Sentinel” public art BE LOCATED on City of London property in Mitch Baran\n  Park in close proximity to the Walter J. Blackburn Memorial Fountain at the\n  Forks of the Thames.",
@@ -11323,7 +11275,7 @@
       "result": "Motion Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 0
     },
     {
@@ -14260,22 +14212,6 @@
       "meetingTitle": "Strategic Priorities and Policy Committee",
       "meetingType": "Strategic Priorities and Policy Committee",
       "meetingUrl": "https://pub-london.escribemeetings.com/Meeting.aspx?Id=3c59faf0-8c70-4c06-a369-54e4f8c6c6f6&Agenda=PostMinutes&lang=English",
-      "itemNumber": "2",
-      "itemTitle": "2014 Water and\n  Wastewater and Treatment Budgets and Forecasts",
-      "motionText": "Motion Passed",
-      "vote": "yea",
-      "result": "Motion Passed",
-      "passed": true,
-      "unanimous": true,
-      "unanimousSource": "unknown",
-      "rollCallOrdinal": 2
-    },
-    {
-      "date": "2013-11-18",
-      "meetingSlug": "months/2013-11/2013-11-18 Strategic Priorities and Policy Committee",
-      "meetingTitle": "Strategic Priorities and Policy Committee",
-      "meetingType": "Strategic Priorities and Policy Committee",
-      "meetingUrl": "https://pub-london.escribemeetings.com/Meeting.aspx?Id=3c59faf0-8c70-4c06-a369-54e4f8c6c6f6&Agenda=PostMinutes&lang=English",
       "itemNumber": "3",
       "itemTitle": "Managing Director,\n  Planning and City Planner - Industrial Land Development Strategy 2013 - 2023",
       "motionText": "Motion\n  Passed",
@@ -15143,22 +15079,6 @@
       "itemNumber": "16",
       "itemTitle": "Children's Services\n  Funding Agreement",
       "motionText": "That, on the recommendation of the Managing\n  Director of Neighbourhood, Children and Fire Services, the proposed by-Law,\n  as appended to the staff report dated October 28, 2013, BE INTRODUCED at the\n  Municipal Council Meeting of November 5, 2013 to:\n \na)         approve\n  the standard form for the Children’s Services Funding Agreement (attached\n  as Schedule 1 to the By-Law);\n \nb)         delegate\n  to the Managing Director of Neighbourhood, Children and Fire Services as\n  Administrator, Day Nurseries Act or her/his respective written designate, the\n  authority to insert the details into the respective Agreements in the form\n  approved in (a) above; and\n \nc)         delegate\n  to the Managing Director of Neighbourhood, Children and Fire Services as\n  Administrator, Day Nurseries Act the authority to execute the Agreements. \n  (2013-L04)",
-      "vote": "yea",
-      "result": "Motion Passed",
-      "passed": true,
-      "unanimous": true,
-      "unanimousSource": "unknown",
-      "rollCallOrdinal": 0
-    },
-    {
-      "date": "2013-11-05",
-      "meetingSlug": "months/2013-11/2013-11-05 MINUTES 18TH MEETING",
-      "meetingTitle": "MINUTES 18TH MEETING",
-      "meetingType": "Council",
-      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=867b2eb6-15cd-4587-9b4f-baeff7c8265e&Agenda=PostMinutes&lang=English",
-      "itemNumber": "17",
-      "itemTitle": "S. Cordes,\n  Executive Director, Youth Opportunities Unlimited - Update on the Cornerstone",
-      "motionText": "That the request for delegation status,\n  from S. Cordes, Youth Opportunities Unlimited to provide an update on the\n  Cornerstone, BE APPROVED. (2013-S12)",
       "vote": "yea",
       "result": "Motion Passed",
       "passed": true,
@@ -16854,22 +16774,6 @@
       "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=8a9aaf69-f31b-4935-9e2e-dcdc327d97e5&Agenda=PostMinutes&lang=English",
       "itemNumber": "XII",
       "itemTitle": "EMERGENT\n  MOTIONS",
-      "motionText": "Approve that Council rise and go into\n  Committee of the Whole, in camera, for the purpose of considering a matter\n  pertaining to the purpose of instructions and directions to officers and\n  employees of the Corporation pertaining to a proposed acquisition and/or\n  disposition of land; advice that is subject to solicitor-client privilege,\n  including communications necessary for that purpose; reports or advice or\n  recommendations of officers and employees of the Corporation pertaining to a\n  proposed acquisition and/or disposition of land; commercial and financial\n  information supplied in confidence pertaining to the proposed acquisition\n  and/or disposition the disclosure of which  could reasonably be expected to,\n  prejudice significantly the competitive position or interfere significantly with\n  the contractual or other negotiations of the Corporation, result in similar\n  information no longer being supplied to the Corporation where it is in the\n  public interest that similar information continue to be so supplied, and\n  result in undue loss or gain to any person, group, committee or financial\n  institution or agency; commercial, information relating to the proposed\n  acquisition and/or disposition that belongs to the Corporation that has\n  monetary value or potential monetary value; information concerning the\n  proposed acquisition and/or disposition whose disclosure could reasonably be\n  expected to prejudice the economic interests of the  Corporation or its\n  competitive position; information concerning the proposed acquisition and/or\n  disposition whose disclosure could reasonably be expected to be injurious to\n  the financial interests of the Corporation; and instructions to be applied to\n  any negotiations carried on or to be carried on by or on behalf of the\n  Corporation concerning the proposed acquisition and/or disposition.",
-      "vote": "yea",
-      "result": "Motion Passed",
-      "passed": true,
-      "unanimous": true,
-      "unanimousSource": "unknown",
-      "rollCallOrdinal": 4
-    },
-    {
-      "date": "2013-10-22",
-      "meetingSlug": "months/2013-10/2013-10-22 MINUTES 17TH MEETING",
-      "meetingTitle": "MINUTES 17TH MEETING",
-      "meetingType": "Council",
-      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=8a9aaf69-f31b-4935-9e2e-dcdc327d97e5&Agenda=PostMinutes&lang=English",
-      "itemNumber": "XII",
-      "itemTitle": "EMERGENT\n  MOTIONS",
       "motionText": "Approve:\n \n1.         That\n  the Committee of the Whole met, in camera, for the purpose of considering the\n  following:\n \na)         a\n  matter pertaining to advice that is subject to solicitor-client privilege,\n  including communications necessary for that purpose with respect to the\n  provincial minimum maintenance standards, as amended. (C1/18/CWC)\n \nb)         a\n  matter pertaining to the security of the property of the Corporation as it\n  contains commercial and financial information supplied in confidence to the\n  Corporation, the disclosure of which could be reasonably expected to\n  prejudice significantly the competitive position or interfere significantly\n  with the contractual or other negotiations of a person, group of persons or\n  organization, result in similar information no longer being supplied to the\n  Corporation where it in the public interest that similar information continue\n  to be so supplied and result in undue loss or gain to any person, group,\n  committee or financial institution or agency and matters related to the\n  personal information about identifiable individuals, including municipal or\n  local board employees related to the potential provision of internal audit\n  services for the City of London, by an external organization.  (C2/6/AC)\n \nc)         matter\n  pertaining to personal information about identifiable individuals, including\n  municipal employees, with respect to employment related matters, including\n  employee negotiations, advice or recommendations of officers and employees of\n  the Corporation, including communications necessary for that purpose\n  regarding succession planning. (C1/6/AC)\n \nd)         matter\n  pertaining to employee negotiations; personal matters, including information\n  regarding identifiable individuals, including municipal employees, with respect\n  to employment related matters, including advice or recommendations of\n  officers and employees of the Corporation, including communications necessary\n  for tha […motion text truncated]",
       "vote": "yea",
       "result": "Motion Passed",
@@ -17245,22 +17149,6 @@
       "unanimous": false,
       "unanimousSource": "votes",
       "rollCallOrdinal": 10
-    },
-    {
-      "date": "2013-10-21",
-      "meetingSlug": "months/2013-10/2013-10-21 Strategic Priorities and Policy Committee",
-      "meetingTitle": "Strategic Priorities and Policy Committee",
-      "meetingType": "Strategic Priorities and Policy Committee",
-      "meetingUrl": "https://pub-london.escribemeetings.com/Meeting.aspx?Id=c7d8e9fd-1297-46de-a33b-03232f430252&Agenda=PostMinutes&lang=English",
-      "itemNumber": "3",
-      "itemTitle": "2013 Council\n  Compensation Review Task Force",
-      "motionText": "Motion\n  Failed",
-      "vote": "nay",
-      "result": "Motion\n  Failed",
-      "passed": false,
-      "unanimous": false,
-      "unanimousSource": "votes",
-      "rollCallOrdinal": 11
     },
     {
       "date": "2013-10-21",
@@ -19115,22 +19003,6 @@
       "result": "Motion Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
-      "rollCallOrdinal": 2
-    },
-    {
-      "date": "2013-09-17",
-      "meetingSlug": "months/2013-09/2013-09-17 Council",
-      "meetingTitle": "Council",
-      "meetingType": "Council",
-      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=24028623-a6eb-43f3-9f7f-28fa114e633a&Agenda=PostMinutes&lang=English",
-      "itemNumber": "9",
-      "itemTitle": "Request for\n  Exemption from the City's Noise By-law PW-12",
-      "motionText": "Motion Passed",
-      "vote": "yea",
-      "result": "Motion Passed",
-      "passed": true,
-      "unanimous": false,
       "unanimousSource": "votes",
       "rollCallOrdinal": 3
     },
@@ -19229,22 +19101,6 @@
       "unanimous": true,
       "unanimousSource": "unknown",
       "rollCallOrdinal": 1
-    },
-    {
-      "date": "2013-09-17",
-      "meetingSlug": "months/2013-09/2013-09-17 Council",
-      "meetingTitle": "Council",
-      "meetingType": "Council",
-      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=24028623-a6eb-43f3-9f7f-28fa114e633a&Agenda=PostMinutes&lang=English",
-      "itemNumber": "IV",
-      "itemTitle": "COMMITTEE\n  OF THE WHOLE, IN CAMERA",
-      "motionText": "Approve that Council rise and go into\n  Committee of the Whole in camera, for the purpose of considering the\n  following:",
-      "vote": "yea",
-      "result": "Motion Passed",
-      "passed": true,
-      "unanimous": true,
-      "unanimousSource": "unknown",
-      "rollCallOrdinal": 0
     },
     {
       "date": "2013-09-17",
@@ -22427,7 +22283,7 @@
       "result": "Motion Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 0
     },
     {
@@ -24763,7 +24619,7 @@
       "result": "Motion Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 0
     },
     {
@@ -26555,7 +26411,7 @@
       "result": "Motion Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 0
     },
     {
@@ -26699,7 +26555,7 @@
       "result": "Motion Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 1
     },
     {
@@ -27723,7 +27579,7 @@
       "result": "Motion Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 1
     },
     {
@@ -27739,7 +27595,7 @@
       "result": "Motion Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 2
     },
     {
@@ -29851,7 +29707,7 @@
       "result": "Motion Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 0
     },
     {
@@ -30212,6 +30068,22 @@
       "meetingTitle": "MINUTES 1ST MEETING",
       "meetingType": "Council",
       "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=cd58f101-0ec8-43eb-ae69-4111f09d04e0&Agenda=PostMinutes&lang=English",
+      "itemNumber": "3",
+      "itemTitle": "A.J.R. Gedies,\n  26-300 Westminster Avenue - Motion - Mayor - Leave of Absence (Refer to the\n  Finance and Administrative Services Committee Stage for Consideration with\n  Clause 15 of the 32nd Report of the Finance and Administrative Services\n  Committee.)",
+      "motionText": "Motion Passed",
+      "vote": "recuse",
+      "result": "Motion Passed",
+      "passed": true,
+      "unanimous": true,
+      "unanimousSource": "unknown",
+      "rollCallOrdinal": 0
+    },
+    {
+      "date": "2012-12-11",
+      "meetingSlug": "months/2012-12/2012-12-11 MINUTES 1ST MEETING",
+      "meetingTitle": "MINUTES 1ST MEETING",
+      "meetingType": "Council",
+      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=cd58f101-0ec8-43eb-ae69-4111f09d04e0&Agenda=PostMinutes&lang=English",
       "itemNumber": "4",
       "itemTitle": "J. Lean, Lupine\n  Properties Limited - Properties located at 510, 518 and 526 Southdale Road\n  East (Z-8092) (Refer to the Planning and Environment Committee Stage for\n  Consideration with Clause 25 of the 30th Report of the Planning and\n  Environment Committee.)",
       "motionText": "Motion Passed",
@@ -30459,7 +30331,7 @@
       "result": "Motion Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 1
     },
     {
@@ -30557,6 +30429,22 @@
       "unanimous": true,
       "unanimousSource": "unknown",
       "rollCallOrdinal": 1
+    },
+    {
+      "date": "2012-12-11",
+      "meetingSlug": "months/2012-12/2012-12-11 MINUTES 1ST MEETING",
+      "meetingTitle": "MINUTES 1ST MEETING",
+      "meetingType": "Council",
+      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=cd58f101-0ec8-43eb-ae69-4111f09d04e0&Agenda=PostMinutes&lang=English",
+      "itemNumber": "III",
+      "itemTitle": "ADDED\n  REPORTS",
+      "motionText": "Approve the following additional reason\n  to the in camera session:   “A matter pertaining to litigation or potential\n  litigation affecting the municipality; advice subject to solicitor-client\n  privilege, including communications necessary for that purpose, as it relates\n  to leave of absence for a Member of Council.”",
+      "vote": "recuse",
+      "result": "Motion Passed",
+      "passed": true,
+      "unanimous": true,
+      "unanimousSource": "unknown",
+      "rollCallOrdinal": 0
     },
     {
       "date": "2012-12-11",
@@ -30749,22 +30637,6 @@
       "unanimous": true,
       "unanimousSource": "unknown",
       "rollCallOrdinal": 0
-    },
-    {
-      "date": "2012-12-11",
-      "meetingSlug": "months/2012-12/2012-12-11 MINUTES 1ST MEETING",
-      "meetingTitle": "MINUTES 1ST MEETING",
-      "meetingType": "Council",
-      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=cd58f101-0ec8-43eb-ae69-4111f09d04e0&Agenda=PostMinutes&lang=English",
-      "itemNumber": "11#4",
-      "itemTitle": "Licensing Issues\n  and By-law Enforcement",
-      "motionText": "Motion Passed",
-      "vote": "yea",
-      "result": "Motion Passed",
-      "passed": true,
-      "unanimous": true,
-      "unanimousSource": "unknown",
-      "rollCallOrdinal": 1
     },
     {
       "date": "2012-12-11",
@@ -32459,7 +32331,7 @@
       "result": "Motion Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 1
     },
     {
@@ -32701,22 +32573,6 @@
       "unanimous": true,
       "unanimousSource": "unknown",
       "rollCallOrdinal": 1
-    },
-    {
-      "date": "2012-10-30",
-      "meetingSlug": "months/2012-10/2012-10-30 MINUTES 18TH MEETING",
-      "meetingTitle": "MINUTES 18TH MEETING",
-      "meetingType": "Council",
-      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=46aad7e3-15f0-4b55-8646-11743b6060a0&Agenda=PostMinutes&lang=English",
-      "itemNumber": "11#5",
-      "itemTitle": "Banner Signs",
-      "motionText": "The\n  motion to Approve clauses 10 and 11 is put.",
-      "vote": "yea",
-      "result": "Motion\nPassed",
-      "passed": true,
-      "unanimous": true,
-      "unanimousSource": "unknown",
-      "rollCallOrdinal": 2
     },
     {
       "date": "2012-10-30",
@@ -33627,7 +33483,7 @@
       "result": "Motion Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 4
     },
     {
@@ -33643,7 +33499,7 @@
       "result": "Motion Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 5
     },
     {
@@ -35828,22 +35684,6 @@
       "meetingTitle": "Council",
       "meetingType": "Council",
       "meetingUrl": "https://pub-london.escribemeetings.com/Meeting.aspx?Id=651054ac-15da-4c79-99e5-5c4b594139f8&Agenda=PostMinutes&lang=English",
-      "itemNumber": "26",
-      "itemTitle": "Properties located\n  at 255 South Carriage Road and 1331 Hyde Park Road (39T-08502/OZ-7510)",
-      "motionText": "The motion to adopt part a) of clause 26 is\n  put. \n \nMotion Passed",
-      "vote": "yea",
-      "result": "Motion Passed",
-      "passed": true,
-      "unanimous": false,
-      "unanimousSource": "votes",
-      "rollCallOrdinal": 1
-    },
-    {
-      "date": "2012-06-12",
-      "meetingSlug": "months/2012-06/2012-06-12 Council",
-      "meetingTitle": "Council",
-      "meetingType": "Council",
-      "meetingUrl": "https://pub-london.escribemeetings.com/Meeting.aspx?Id=651054ac-15da-4c79-99e5-5c4b594139f8&Agenda=PostMinutes&lang=English",
       "itemNumber": "27",
       "itemTitle": "5th Report of the\n  Advisory Committee on the Environment",
       "motionText": "Motion Passed",
@@ -37418,8 +37258,8 @@
       "vote": "yea",
       "result": "Motion Passed",
       "passed": true,
-      "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimous": true,
+      "unanimousSource": "unknown",
       "rollCallOrdinal": 0
     },
     {
@@ -37450,8 +37290,8 @@
       "vote": "yea",
       "result": "Motion Passed",
       "passed": true,
-      "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimous": true,
+      "unanimousSource": "unknown",
       "rollCallOrdinal": 0
     },
     {
@@ -40442,22 +40282,6 @@
       "vote": "yea",
       "result": "Motion Passed",
       "passed": true,
-      "unanimous": false,
-      "unanimousSource": "votes",
-      "rollCallOrdinal": 1
-    },
-    {
-      "date": "2012-01-26",
-      "meetingSlug": "months/2012-01/2012-01-26 Strategic Priorities and Policy Committee",
-      "meetingTitle": "Strategic Priorities and Policy Committee",
-      "meetingType": "Strategic Priorities and Policy Committee",
-      "meetingUrl": "https://pub-london.escribemeetings.com/Meeting.aspx?Id=66d32fbc-a3a5-498b-88d4-a9c80e2c51d2&Agenda=PostMinutes&lang=English",
-      "itemNumber": "3",
-      "itemTitle": "CORPORATE CAPITAL\n  BUDGET",
-      "motionText": "Motion Passed",
-      "vote": "yea",
-      "result": "Motion Passed",
-      "passed": true,
       "unanimous": true,
       "unanimousSource": "unknown",
       "rollCallOrdinal": 3
@@ -42634,8 +42458,8 @@
       "vote": "yea",
       "result": "",
       "passed": false,
-      "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimous": true,
+      "unanimousSource": "unknown",
       "rollCallOrdinal": 0
     },
     {
@@ -43108,22 +42932,6 @@
       "meetingTitle": "MINUTES SIXTEENTH MEETING",
       "meetingType": "Council",
       "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=869fcd38-9c3d-4b34-b7f6-861d404180c5&Agenda=PostMinutes&lang=English",
-      "itemNumber": "27",
-      "itemTitle": "KAP Holdings Inc. –\n  186-188 Huron Street and 2 Audrey Avenue (OZ-7912)",
-      "motionText": "Motion Passed on a recorded vote, the\n  Members voting as follows:",
-      "vote": "yea",
-      "result": "Motion Passed",
-      "passed": true,
-      "unanimous": false,
-      "unanimousSource": "votes",
-      "rollCallOrdinal": 3
-    },
-    {
-      "date": "2011-10-03",
-      "meetingSlug": "months/2011-10/2011-10-03 MINUTES SIXTEENTH MEETING",
-      "meetingTitle": "MINUTES SIXTEENTH MEETING",
-      "meetingType": "Council",
-      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=869fcd38-9c3d-4b34-b7f6-861d404180c5&Agenda=PostMinutes&lang=English",
       "itemNumber": "5#3",
       "itemTitle": "Summit Professional\n  Baseball LLC (Frontier League Professional Baseball) Licence Agreement for\n  use of Labatt Park",
       "motionText": "Refer clause 5 back to staff for a more\n  fulsome report on the potential impacts to the community and to London\n  baseball, in general. \n \n \nMotion Failed on a recorded vote, the\n  Members voting as follows:",
@@ -43179,7 +42987,7 @@
       "result": "Motion Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 0
     },
     {
@@ -43627,7 +43435,7 @@
       "result": "Motion Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 0
     },
     {

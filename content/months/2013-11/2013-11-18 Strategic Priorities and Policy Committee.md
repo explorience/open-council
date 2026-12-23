@@ -654,7 +654,7 @@ Motion Passed
 
 ## Votes
 
-*18 substantive votes at this meeting (10 contested, 8 unanimous). Procedural motions excluded.*
+*17 substantive votes at this meeting (10 contested, 7 unanimous). Procedural motions excluded.*
 
 ### 2. 2014 Water and
   Wastewater and Treatment Budgets and Forecasts
@@ -680,15 +680,6 @@ Unanimous (14-0)
 **Nay (1):** [Stephen Orser](/councillors/former/s-orser)
 
 </details>
-
-### 2. 2014 Water and
-  Wastewater and Treatment Budgets and Forecasts
-
-> Motion Passed
-
-**✅ Motion Passed**
-
-Unanimous (13-0)
 
 ### 3. Managing Director,
   Planning and City Planner - Industrial Land Development Strategy 2013 - 2023
@@ -764,7 +755,7 @@ Unanimous (15-0)
 
 **Yea (8):** [Paul Van Meerbergen](/councillors/current/p-van-meerbergen), [Joe Fontana](/councillors/former/j-f-fontana), [Stephen Orser](/councillors/former/s-orser), [Joni Baechler](/councillors/former/j-l-baechler), [Dale Henderson](/councillors/former/d-g-henderson), [Bud Polhill](/councillors/former/b-polhill), [Sandy White](/councillors/former/s-white), [Denise Brown](/councillors/former/d-brown)
 
-**Nay (5):** [Matt Brown](/councillors/former/m-brown), [Paul Hubert](/councillors/former/p-hubert), [Harold Usher](/councillors/former/h-l-usher), [Joe Swan](/councillors/former/j-b-swan), [Nancy Branscombe](/councillors/former/n-branscombe)
+**Nay (6):** [Matt Brown](/councillors/former/m-brown), [Bill Armstrong](/councillors/former/b-armstrong), [Paul Hubert](/councillors/former/p-hubert), [Harold Usher](/councillors/former/h-l-usher), [Joe Swan](/councillors/former/j-b-swan), [Nancy Branscombe](/councillors/former/n-branscombe)
 
 </details>
 

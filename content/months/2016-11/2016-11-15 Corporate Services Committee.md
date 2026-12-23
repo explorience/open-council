@@ -483,7 +483,7 @@ Unanimous (6-0)
 **✅ Motion
   Passed**
 
-Unanimous (4-0)
+Unanimous (5-0)
 
 ### 6. STAFF REPORT - Expropriation
   of Land - Western Road Widening and Improvement Project TS 1489-1
@@ -493,7 +493,7 @@ Unanimous (4-0)
 **✅ Motion
   Passed**
 
-Unanimous (4-0)
+Unanimous (5-0)
 
 ### 7. PUBLIC
   PARTICIPATION MEETING - Proposed Amendments to Council Procedure By-law -

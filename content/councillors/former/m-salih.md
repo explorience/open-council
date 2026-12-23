@@ -5,18 +5,18 @@ slug: "m-salih"
 meetingCount: 350
 yearsActive: "2014 - 2022"
 isCurrent: false
-totalVotes: 7039
-votesYea: 5891
-votesNay: 387
+totalVotes: 7043
+votesYea: 5886
+votesNay: 385
 votesAbsent: 473
-votesRecused: 29
+votesRecused: 40
 votesAbstained: 0
 votesOther: 259
 attendanceRate: 93.7
-participationRate: 89.2
-yeaRate: 93.8
-contestedDissentRate: 19.7
-contestedVotes: 1562
+participationRate: 89.0
+yeaRate: 93.9
+contestedDissentRate: 19.6
+contestedVotes: 1559
 prefillQuestions:
   - "What were the key decisions?"
   - "What topics were discussed most?"
@@ -33,11 +33,11 @@ prefillQuestions:
 
 | Statistic | Count |
 |-----------|-------|
-| Total Votes | 7,039 |
-| Voted Yea | 5,891 (83.7%) |
-| Voted Nay | 387 (5.5%) |
+| Total Votes | 7,043 |
+| Voted Yea | 5,886 (83.6%) |
+| Voted Nay | 385 (5.5%) |
 | Absent | 473 (6.7%) |
-| Recused (conflict of interest) | 29 (0.4%) |
+| Recused (conflict of interest) | 40 (0.6%) |
 | Abstained | 0 (0.0%) |
 | Other/Unrecorded | 259 (3.7%) |
 
@@ -50,17 +50,17 @@ prefillQuestions:
 
 | Statistic | Count |
 |-----------|-------|
-| Substantive Votes | 5,140 |
-| Voted Yea | 4,183 (91.5%) |
-| Voted Nay | 387 (8.5%) |
+| Substantive Votes | 5,147 |
+| Voted Yea | 4,184 (91.6%) |
+| Voted Nay | 385 (8.4%) |
 
 
 ### Dissent on Contested Votes
 
 *Only counts non-unanimous votes where the councillor participated*
 
-- **Dissent Rate**: 19.7%
-- **Contested Votes**: 1,562
+- **Dissent Rate**: 19.6%
+- **Contested Votes**: 1,559
 
 *Dissent = voting against the final outcome (e.g., voting "nay" on a motion that passed)*
 
@@ -95,9 +95,9 @@ prefillQuestions:
 
 | Committee | Votes | Yea | Nay | Participation |
 |-----------|------:|----:|----:|--------------:|
-| Council | 4,135 | 3,505 | 238 | 90.5% |
-| Strategic Priorities and Policy Committee | 1,854 | 1,411 | 116 | 82.4% |
-| Community and Protective Services Committee | 1,050 | 975 | 33 | 96.0% |
+| Council | 4,139 | 3,501 | 237 | 90.3% |
+| Strategic Priorities and Policy Committee | 1,856 | 1,411 | 117 | 82.3% |
+| Community and Protective Services Committee | 1,048 | 974 | 31 | 95.9% |
 
 
 ## Notable Dissenting Votes

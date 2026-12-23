@@ -2368,7 +2368,7 @@ Unanimous (15-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### 7#4. Amendment to
   Purchase of Service Agreement - Ontario Works Employment Assistance Services
@@ -2402,7 +2402,7 @@ Unanimous (15-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### IV. COMMITTEE
   OF THE WHOLE, IN CAMERA
@@ -2420,7 +2420,7 @@ Unanimous (13-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### VI. CONFIRMATION
   AND SIGNING OF THE MINUTES OF THE NINETEENTH MEETING HELD ON NOVEMBER 19,
@@ -2446,7 +2446,7 @@ Unanimous (14-0)
 
 **✅ Motion Passed**
 
-Unanimous (11-0)
+Unanimous (12-0)
 
 ### 3. 1st Report of the
   Strategic Priorities and Policy Committee
@@ -2455,7 +2455,7 @@ Unanimous (11-0)
 
 **✅ Motion Passed**
 
-Unanimous (12-0)
+Unanimous (13-0)
 
 ### 4. (ADDED) Director,
   Water and Wastewater - 2013 External Audit of London's Drinking Water Quality
@@ -2517,7 +2517,7 @@ Unanimous (15-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### 11. Property located at
   3804 South Winds Drive (39T-09503/OZ-7698)
@@ -2542,7 +2542,7 @@ Unanimous (13-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### 14. Secondary Dwelling
   Units (OZ-8053)

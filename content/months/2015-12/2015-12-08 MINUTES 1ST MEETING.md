@@ -2568,7 +2568,7 @@ Passed
 
 ## Votes
 
-*31 substantive votes at this meeting (11 contested, 20 unanimous). Procedural motions excluded.*
+*30 substantive votes at this meeting (10 contested, 20 unanimous). Procedural motions excluded.*
 
 ### 10#2. Syrian Refugee
   Resettlement
@@ -2684,24 +2684,7 @@ Unanimous (15-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
-
-### 6#2. Properties located
-  at 1155-1236 Gough Road and 1974-2119 Gough Avenue (Z-8509) (Relates to Bill No.
-  18)
-
-> That, on the recommendation of the Managing   Director, Planning and City Planner, with respect to the application of   Sifton Properties Limited, relating to the properties located at 1155-1236   Gough Road and 1974-2119 Gough Avenue, the proposed by-law appended to the   staff report dated Nove...
-
-**✅ Motion Passed**
-
-<details>
-<summary>View roll call</summary>
-
-**Yea (11):** [Josh Morgan](/councillors/current/j-morgan), [Mo Salih](/councillors/former/m-salih), [Jesse Helmer](/councillors/former/j-helmer), [Maureen Cassidy](/councillors/former/m-cassidy), [Phil Squire](/councillors/former/p-squire), [Matt Brown](/councillors/former/m-brown), [Bill Armstrong](/councillors/former/b-armstrong), [Paul Hubert](/councillors/former/p-hubert), [Harold Usher](/councillors/former/h-l-usher), [Tanya Park](/councillors/former/t-park), [Jared Zaifman](/councillors/former/j-zaifman)
-
-**Nay (3):** [Anna Hopkins](/councillors/current/a-hopkins), [Michael van Holst](/councillors/former/m-van-holst), [Virginia Ridley](/councillors/former/v-ridley)
-
-</details>
+Unanimous (14-0)
 
 ### 7#2. Property located at
   1080 Westdel Bourne - Application for Approval of Draft Plan of Subdivision,
@@ -2739,7 +2722,7 @@ Unanimous (15-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### 8#2. Property located at
   2300 Richmond Street (OZ-8501)
@@ -2757,7 +2740,7 @@ Unanimous (15-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### V. COMMITTEE
   OF THE WHOLE, IN CAMERA
@@ -2919,7 +2902,7 @@ Unanimous (15-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### 13. Bradley Avenue West
   Extension - Wharncliffe Road South to Wonderland Road South - Detailed Design

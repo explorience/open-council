@@ -434,7 +434,7 @@ Unanimous (6-0)
 **✅ Motion
   Passed**
 
-Unanimous (4-0)
+Unanimous (5-0)
 
 ### 8. STAFF REPORT -
   Memorandum of Understanding with the University of Western Ontario (Institute

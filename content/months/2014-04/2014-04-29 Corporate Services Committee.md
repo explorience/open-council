@@ -583,7 +583,7 @@ Unanimous (5-0)
 **✅ Motion
   Passed**
 
-Unanimous (3-0)
+Unanimous (4-0)
 
 ### 7. London Hosting of
   Federation of Canadian Municipalities (FCM) 2015 Sustainable Communities

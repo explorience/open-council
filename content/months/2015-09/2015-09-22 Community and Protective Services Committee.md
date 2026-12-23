@@ -562,7 +562,7 @@ Motion
 
 ## Votes
 
-*12 substantive votes at this meeting (1 contested, 11 unanimous). Procedural motions excluded.*
+*11 substantive votes at this meeting (0 contested, 11 unanimous). Procedural motions excluded.*
 
 ### 2. 5th Report of the
   Animal Welfare Advisory Committee
@@ -635,22 +635,7 @@ Unanimous (5-0)
 **✅ Motion
   Passed**
 
-Unanimous (4-0)
-
-### 9. Vehicles for Hire -
-  New Technologies
-
-> Voting   Record:   Motion   Passed
-
-**✅ Motion
-  Passed**
-
-<details>
-<summary>View roll call</summary>
-
-**Yea (4):** [Josh Morgan](/councillors/current/j-morgan), [Bill Armstrong](/councillors/former/b-armstrong), [Virginia Ridley](/councillors/former/v-ridley), [Tanya Park](/councillors/former/t-park)
-
-</details>
+Unanimous (5-0)
 
 ### 10. Status Report -
   Category 7 Refreshment Vehicles - Food Trucks

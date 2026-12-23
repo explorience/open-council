@@ -5,18 +5,18 @@ slug: "j-morgan"
 meetingCount: 696
 yearsActive: "2014 - 2026"
 isCurrent: true
-totalVotes: 12848
-votesYea: 10590
-votesNay: 679
+totalVotes: 12909
+votesYea: 10582
+votesNay: 675
 votesAbsent: 1019
-votesRecused: 57
+votesRecused: 130
 votesAbstained: 24
 votesOther: 479
 attendanceRate: 92.5
-participationRate: 87.7
+participationRate: 87.2
 yeaRate: 94.0
-contestedDissentRate: 10.6
-contestedVotes: 3383
+contestedDissentRate: 10.5
+contestedVotes: 3381
 prefillQuestions:
   - "What were the key decisions?"
   - "What topics were discussed most?"
@@ -34,11 +34,11 @@ prefillQuestions:
 
 | Statistic | Count |
 |-----------|-------|
-| Total Votes | 12,848 |
-| Voted Yea | 10,590 (82.4%) |
-| Voted Nay | 679 (5.3%) |
+| Total Votes | 12,909 |
+| Voted Yea | 10,582 (82.0%) |
+| Voted Nay | 675 (5.2%) |
 | Absent | 1,019 (7.9%) |
-| Recused (conflict of interest) | 57 (0.4%) |
+| Recused (conflict of interest) | 130 (1.0%) |
 | Abstained | 24 (0.2%) |
 | Other/Unrecorded | 479 (3.7%) |
 
@@ -51,17 +51,17 @@ prefillQuestions:
 
 | Statistic | Count |
 |-----------|-------|
-| Substantive Votes | 9,266 |
+| Substantive Votes | 9,311 |
 | Voted Yea | 7,582 (91.8%) |
-| Voted Nay | 679 (8.2%) |
+| Voted Nay | 675 (8.2%) |
 
 
 ### Dissent on Contested Votes
 
 *Only counts non-unanimous votes where the councillor participated*
 
-- **Dissent Rate**: 10.6%
-- **Contested Votes**: 3,383
+- **Dissent Rate**: 10.5%
+- **Contested Votes**: 3,381
 
 *Dissent = voting against the final outcome (e.g., voting "nay" on a motion that passed)*
 
@@ -72,8 +72,8 @@ prefillQuestions:
 
 | Statistic | Count |
 |-----------|-------|
-| Budget Votes | 1,416 |
-| Voted Yea | 1,207 (86.6%) |
+| Budget Votes | 1,422 |
+| Voted Yea | 1,206 (86.6%) |
 | Voted Nay | 186 (13.4%) |
 | Absent | 21 |
 
@@ -111,12 +111,12 @@ prefillQuestions:
 
 | Committee | Votes | Yea | Nay | Participation |
 |-----------|------:|----:|----:|--------------:|
-| Council | 6,818 | 6,247 | 381 | 97.2% |
-| Strategic Priorities and Policy Committee | 3,013 | 2,318 | 176 | 82.8% |
-| Corporate Services Committee | 1,320 | 1,177 | 23 | 90.9% |
+| Council | 6,861 | 6,240 | 378 | 96.5% |
+| Strategic Priorities and Policy Committee | 3,028 | 2,317 | 176 | 82.3% |
+| Corporate Services Committee | 1,324 | 1,177 | 23 | 90.6% |
 | Planning and Environment Committee | 728 | 191 | 5 | 26.9% |
-| Civic Works Committee | 365 | 285 | 2 | 78.6% |
-| Community and Protective Services Committee | 327 | 199 | 14 | 65.1% |
+| Civic Works Committee | 367 | 287 | 2 | 78.7% |
+| Community and Protective Services Committee | 324 | 197 | 13 | 64.8% |
 | Budget Committee | 189 | 115 | 74 | 100.0% |
 | Infrastructure and Corporate Services Committee | 88 | 58 | 4 | 70.5% |
 

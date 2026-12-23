@@ -386,7 +386,7 @@ Motion
 **✅ Motion
   Passed**
 
-Unanimous (4-0)
+Unanimous (5-0)
 
 ### 7. A. Wilson, Licious
   Festivals Inc. – Request for Delegation Status - LondonLicious
@@ -452,5 +452,5 @@ Unanimous (6-0)
 **✅ Motion
   Passed**
 
-Unanimous (3-0)
+Unanimous (4-0)
 

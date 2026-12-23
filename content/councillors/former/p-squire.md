@@ -5,18 +5,18 @@ slug: "p-squire"
 meetingCount: 372
 yearsActive: "2014 - 2021"
 isCurrent: false
-totalVotes: 7830
-votesYea: 7161
-votesNay: 519
+totalVotes: 7858
+votesYea: 7162
+votesNay: 531
 votesAbsent: 118
-votesRecused: 5
+votesRecused: 20
 votesAbstained: 2
 votesOther: 25
 attendanceRate: 94.8
-participationRate: 98.1
-yeaRate: 93.2
-contestedDissentRate: 24.3
-contestedVotes: 1739
+participationRate: 97.9
+yeaRate: 93.1
+contestedDissentRate: 24.7
+contestedVotes: 1755
 prefillQuestions:
   - "What were the key decisions?"
   - "What topics were discussed most?"
@@ -33,11 +33,11 @@ prefillQuestions:
 
 | Statistic | Count |
 |-----------|-------|
-| Total Votes | 7,830 |
-| Voted Yea | 7,161 (91.5%) |
-| Voted Nay | 519 (6.6%) |
+| Total Votes | 7,858 |
+| Voted Yea | 7,162 (91.1%) |
+| Voted Nay | 531 (6.8%) |
 | Absent | 118 (1.5%) |
-| Recused (conflict of interest) | 5 (0.1%) |
+| Recused (conflict of interest) | 20 (0.3%) |
 | Abstained | 2 (0.0%) |
 | Other/Unrecorded | 25 (0.3%) |
 
@@ -50,17 +50,17 @@ prefillQuestions:
 
 | Statistic | Count |
 |-----------|-------|
-| Substantive Votes | 5,646 |
-| Voted Yea | 5,047 (90.7%) |
-| Voted Nay | 519 (9.3%) |
+| Substantive Votes | 5,675 |
+| Voted Yea | 5,055 (90.5%) |
+| Voted Nay | 531 (9.5%) |
 
 
 ### Dissent on Contested Votes
 
 *Only counts non-unanimous votes where the councillor participated*
 
-- **Dissent Rate**: 24.3%
-- **Contested Votes**: 1,739
+- **Dissent Rate**: 24.7%
+- **Contested Votes**: 1,755
 
 *Dissent = voting against the final outcome (e.g., voting "nay" on a motion that passed)*
 
@@ -71,9 +71,9 @@ prefillQuestions:
 
 | Statistic | Count |
 |-----------|-------|
-| Budget Votes | 700 |
-| Voted Yea | 586 (84.8%) |
-| Voted Nay | 105 (15.2%) |
+| Budget Votes | 701 |
+| Voted Yea | 586 (84.7%) |
+| Voted Nay | 106 (15.3%) |
 | Absent | 9 |
 
 
@@ -95,10 +95,10 @@ prefillQuestions:
 
 | Committee | Votes | Yea | Nay | Participation |
 |-----------|------:|----:|----:|--------------:|
-| Council | 3,928 | 3,604 | 314 | 99.7% |
-| Planning and Environment Committee | 1,581 | 1,475 | 32 | 95.3% |
-| Strategic Priorities and Policy Committee | 1,443 | 1,239 | 144 | 95.8% |
-| Civic Works Committee | 477 | 461 | 10 | 98.7% |
+| Council | 3,941 | 3,600 | 322 | 99.5% |
+| Planning and Environment Committee | 1,586 | 1,476 | 32 | 95.1% |
+| Strategic Priorities and Policy Committee | 1,448 | 1,239 | 148 | 95.8% |
+| Civic Works Committee | 482 | 465 | 10 | 98.5% |
 | Community and Protective Services Committee | 401 | 382 | 19 | 100.0% |
 
 

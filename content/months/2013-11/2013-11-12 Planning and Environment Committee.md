@@ -937,7 +937,7 @@ Unanimous (6-0)
 
 **✅ Motion Passed**
 
-Unanimous (4-0)
+Unanimous (5-0)
 
 ### 9. Building Division
   Monthly Report for September 2013

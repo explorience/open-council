@@ -187,7 +187,7 @@ Motion
 **✅ Motion
   Passed**
 
-Unanimous (3-0)
+Unanimous (4-0)
 
 ### 5. 2nd Report of the
   London Housing Advisory Committee
@@ -197,7 +197,7 @@ Unanimous (3-0)
 **✅ Motion
   Passed**
 
-Unanimous (3-0)
+Unanimous (4-0)
 
 ### 6. Strategic Funding
   Framework: Revised Grant Agreement

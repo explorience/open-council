@@ -5,18 +5,18 @@ slug: "s-orser"
 meetingCount: 112
 yearsActive: "2010 - 2014"
 isCurrent: false
-totalVotes: 2571
-votesYea: 2348
-votesNay: 223
+totalVotes: 2568
+votesYea: 2337
+votesNay: 231
 votesAbsent: 0
 votesRecused: 0
 votesAbstained: 0
 votesOther: 0
 attendanceRate: 91.0
 participationRate: 100.0
-yeaRate: 91.3
-contestedDissentRate: 31.3
-contestedVotes: 683
+yeaRate: 91.0
+contestedDissentRate: 32.5
+contestedVotes: 684
 prefillQuestions:
   - "What were the key decisions?"
   - "What topics were discussed most?"
@@ -33,9 +33,9 @@ prefillQuestions:
 
 | Statistic | Count |
 |-----------|-------|
-| Total Votes | 2,571 |
-| Voted Yea | 2,348 (91.3%) |
-| Voted Nay | 223 (8.7%) |
+| Total Votes | 2,568 |
+| Voted Yea | 2,337 (91.0%) |
+| Voted Nay | 231 (9.0%) |
 | Absent | 0 (0.0%) |
 | Recused (conflict of interest) | 0 (0.0%) |
 | Abstained | 0 (0.0%) |
@@ -49,17 +49,17 @@ prefillQuestions:
 
 | Statistic | Count |
 |-----------|-------|
-| Substantive Votes | 2,268 |
-| Voted Yea | 2,045 (90.2%) |
-| Voted Nay | 223 (9.8%) |
+| Substantive Votes | 2,265 |
+| Voted Yea | 2,034 (89.8%) |
+| Voted Nay | 231 (10.2%) |
 
 
 ### Dissent on Contested Votes
 
 *Only counts non-unanimous votes where the councillor participated*
 
-- **Dissent Rate**: 31.3%
-- **Contested Votes**: 683
+- **Dissent Rate**: 32.5%
+- **Contested Votes**: 684
 
 *Dissent = voting against the final outcome (e.g., voting "nay" on a motion that passed)*
 
@@ -70,9 +70,9 @@ prefillQuestions:
 
 | Statistic | Count |
 |-----------|-------|
-| Budget Votes | 394 |
-| Voted Yea | 322 (81.7%) |
-| Voted Nay | 72 (18.3%) |
+| Budget Votes | 395 |
+| Voted Yea | 317 (80.3%) |
+| Voted Nay | 78 (19.7%) |
 | Absent | 0 |
 
 
@@ -94,8 +94,8 @@ prefillQuestions:
 
 | Committee | Votes | Yea | Nay | Participation |
 |-----------|------:|----:|----:|--------------:|
-| Council | 2,061 | 1,912 | 149 | 100.0% |
-| Strategic Priorities and Policy Committee | 311 | 242 | 69 | 100.0% |
+| Council | 2,061 | 1,905 | 156 | 100.0% |
+| Strategic Priorities and Policy Committee | 308 | 238 | 70 | 100.0% |
 | Civic Works Committee | 199 | 194 | 5 | 100.0% |
 
 

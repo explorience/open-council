@@ -1700,7 +1700,7 @@ Unanimous (15-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### 6#4. Lorne Avenue Public
   School
@@ -1709,7 +1709,7 @@ Unanimous (13-0)
 
 **✅ Motion Passed**
 
-Unanimous (12-0)
+Unanimous (13-0)
 
 ### 8#2. Properties located
   at 1057, 1059 and 1061 Richmond Street (Z-8106)

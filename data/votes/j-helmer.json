@@ -1,15 +1,15 @@
 {
   "councillor": "J. Helmer",
   "slug": "j-helmer",
-  "generatedAt": "2026-12-22T14:31:16.766Z",
+  "generatedAt": "2026-12-23T12:14:06.519Z",
   "sourceHash": "422ef2a91e4a3692",
   "summary": {
     "totalMeetings": 604,
-    "totalVotes": 10525,
-    "yeas": 9460,
-    "nays": 594,
+    "totalVotes": 10539,
+    "yeas": 9457,
+    "nays": 600,
     "absent": 134,
-    "recuse": 74,
+    "recuse": 85,
     "abstain": 3,
     "other": 260
   },
@@ -89348,22 +89348,6 @@
       "meetingTitle": "MINUTES FIRST MEETING",
       "meetingType": "Council",
       "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=54c7bed2-4c64-423b-9ebc-e0e573e394ab&Agenda=PostMinutes&lang=English",
-      "itemNumber": "9#4",
-      "itemTitle": "Community Mental\n  Health and Addiction Strategy for London: Moving Forward Together",
-      "motionText": "The motion to Approve part b) is put.",
-      "vote": "yea",
-      "result": "Motion Passed",
-      "passed": true,
-      "unanimous": false,
-      "unanimousSource": "votes",
-      "rollCallOrdinal": 2
-    },
-    {
-      "date": "2017-12-12",
-      "meetingSlug": "months/2017-12/2017-12-12 MINUTES FIRST MEETING",
-      "meetingTitle": "MINUTES FIRST MEETING",
-      "meetingType": "Council",
-      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=54c7bed2-4c64-423b-9ebc-e0e573e394ab&Agenda=PostMinutes&lang=English",
       "itemNumber": "12#4",
       "itemTitle": "Business Licensing\n  By-law Review - New and Revised Regulations (Relates to Bill No. 17)",
       "motionText": "Approve the addition of a new part b), as\n  follows:\n \nb)         the\n  City Clerk BE DIRECTED to update the web page that appeared on the City’s\n  previous website, for inclusion on the current website, that sets out the\n  process for members of the public to seek delegation status at a Standing\n  Committee meeting, including information as to what to expect at the meeting.",
@@ -90619,7 +90603,7 @@
       "result": "Motion\n  Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 0
     },
     {
@@ -90651,7 +90635,7 @@
       "result": "Motion\n  Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 2
     },
     {
@@ -93019,7 +93003,7 @@
       "result": "Motion Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 0
     },
     {
@@ -99611,7 +99595,7 @@
       "result": "Motion Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 1
     },
     {
@@ -99931,7 +99915,7 @@
       "result": "Motion Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 2
     },
     {
@@ -100171,7 +100155,7 @@
       "result": "Motion Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 2
     },
     {
@@ -100763,7 +100747,7 @@
       "result": "Motion\n  Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 0
     },
     {
@@ -101565,6 +101549,54 @@
       "unanimous": true,
       "unanimousSource": "unknown",
       "rollCallOrdinal": 11
+    },
+    {
+      "date": "2017-06-26",
+      "meetingSlug": "months/2017-06/2017-06-26 MINUTES NINETEENTH MEETING",
+      "meetingTitle": "MINUTES NINETEENTH MEETING",
+      "meetingType": "Council",
+      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=af43d52b-a5d0-4b0d-898b-fdd71a7d673f&Agenda=PostMinutes&lang=English",
+      "itemNumber": "XIII",
+      "itemTitle": "BY-LAWS",
+      "motionText": "Approve Introduction and First Reading\n  of Bill No.’s 322 and 323.",
+      "vote": "recuse",
+      "result": "Motion Passed",
+      "passed": true,
+      "unanimous": true,
+      "unanimousSource": "unknown",
+      "rollCallOrdinal": 12
+    },
+    {
+      "date": "2017-06-26",
+      "meetingSlug": "months/2017-06/2017-06-26 MINUTES NINETEENTH MEETING",
+      "meetingTitle": "MINUTES NINETEENTH MEETING",
+      "meetingType": "Council",
+      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=af43d52b-a5d0-4b0d-898b-fdd71a7d673f&Agenda=PostMinutes&lang=English",
+      "itemNumber": "XIII",
+      "itemTitle": "BY-LAWS",
+      "motionText": "Approve Second Reading of Bill No.’s\n  322 and 323.",
+      "vote": "recuse",
+      "result": "Motion Passed",
+      "passed": true,
+      "unanimous": true,
+      "unanimousSource": "unknown",
+      "rollCallOrdinal": 13
+    },
+    {
+      "date": "2017-06-26",
+      "meetingSlug": "months/2017-06/2017-06-26 MINUTES NINETEENTH MEETING",
+      "meetingTitle": "MINUTES NINETEENTH MEETING",
+      "meetingType": "Council",
+      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=af43d52b-a5d0-4b0d-898b-fdd71a7d673f&Agenda=PostMinutes&lang=English",
+      "itemNumber": "XIII",
+      "itemTitle": "BY-LAWS",
+      "motionText": "Approve Third Reading and Enactment of\n  Bill No.’s 322 and 323.",
+      "vote": "recuse",
+      "result": "Motion Passed",
+      "passed": true,
+      "unanimous": true,
+      "unanimousSource": "unknown",
+      "rollCallOrdinal": 14
     },
     {
       "date": "2017-06-26",
@@ -104263,22 +104295,6 @@
       "itemNumber": "8",
       "itemTitle": "PUBLIC\n  PARTICIPATION MEETING - Property located at 8076 Longwoods Road (Z-8735)",
       "motionText": "Motion\n  Passed",
-      "vote": "nay",
-      "result": "Motion\n  Passed",
-      "passed": true,
-      "unanimous": false,
-      "unanimousSource": "votes",
-      "rollCallOrdinal": 0
-    },
-    {
-      "date": "2017-05-23",
-      "meetingSlug": "months/2017-05/2017-05-23 Planning and Environment Committee",
-      "meetingTitle": "Planning and Environment Committee",
-      "meetingType": "Planning and Environment Committee",
-      "meetingUrl": "https://pub-london.escribemeetings.com/Meeting.aspx?Id=14c7c95c-8de5-4cb9-97f4-2bf3e6cc47e5&Agenda=PostMinutes&lang=English",
-      "itemNumber": "8",
-      "itemTitle": "PUBLIC\n  PARTICIPATION MEETING - Property located at 8076 Longwoods Road (Z-8735)",
-      "motionText": "Motion\n  Passed",
       "vote": "yea",
       "result": "Motion\n  Passed",
       "passed": true,
@@ -104701,6 +104717,22 @@
       "unanimous": false,
       "unanimousSource": "votes",
       "rollCallOrdinal": 9
+    },
+    {
+      "date": "2017-05-16",
+      "meetingSlug": "months/2017-05/2017-05-16 MINUTES SIXTEENTH MEETING",
+      "meetingTitle": "MINUTES SIXTEENTH MEETING",
+      "meetingType": "Council",
+      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=6b0416c1-00e2-46c2-8be3-eff6c4169048&Agenda=PostMinutes&lang=English",
+      "itemNumber": "10",
+      "itemTitle": "Rapid Transit\n  Corridors",
+      "motionText": "Approve part g) of clause 10:\n \ng)         subject\n  to the approval of c), the implementation of the Adelaide Street / CP railway\n  grade separation BE CONSIDERED a necessary element of the rapid transit\n  system and a request for funding under the Public Transit Infrastructure Fund\n  Phase II program BE ADVANCED;",
+      "vote": "nay",
+      "result": "Motion Passed",
+      "passed": true,
+      "unanimous": false,
+      "unanimousSource": "votes",
+      "rollCallOrdinal": 10
     },
     {
       "date": "2017-05-16",
@@ -105675,7 +105707,7 @@
       "result": "Motion Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 3
     },
     {
@@ -113051,7 +113083,7 @@
       "result": "Motion Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 2
     },
     {
@@ -119044,6 +119076,38 @@
       "meetingTitle": "Corporate Services Committee",
       "meetingType": "Corporate Services Committee",
       "meetingUrl": "https://pub-london.escribemeetings.com/Meeting.aspx?Id=422a3d34-1b92-4f67-9df4-1bbf4becc8a6&Agenda=PostMinutes&lang=English",
+      "itemNumber": "5",
+      "itemTitle": "STAFF REPORT - City\n  of London 2017 Federal Budget Submission – City Building is Nation Building",
+      "motionText": "Motion\n  Passed",
+      "vote": "yea",
+      "result": "Motion\n  Passed",
+      "passed": true,
+      "unanimous": true,
+      "unanimousSource": "unknown",
+      "rollCallOrdinal": 0
+    },
+    {
+      "date": "2016-11-15",
+      "meetingSlug": "months/2016-11/2016-11-15 Corporate Services Committee",
+      "meetingTitle": "Corporate Services Committee",
+      "meetingType": "Corporate Services Committee",
+      "meetingUrl": "https://pub-london.escribemeetings.com/Meeting.aspx?Id=422a3d34-1b92-4f67-9df4-1bbf4becc8a6&Agenda=PostMinutes&lang=English",
+      "itemNumber": "6",
+      "itemTitle": "STAFF REPORT - Expropriation\n  of Land - Western Road Widening and Improvement Project TS 1489-1",
+      "motionText": "Motion\n  Passed",
+      "vote": "yea",
+      "result": "Motion\n  Passed",
+      "passed": true,
+      "unanimous": true,
+      "unanimousSource": "unknown",
+      "rollCallOrdinal": 0
+    },
+    {
+      "date": "2016-11-15",
+      "meetingSlug": "months/2016-11/2016-11-15 Corporate Services Committee",
+      "meetingTitle": "Corporate Services Committee",
+      "meetingType": "Corporate Services Committee",
+      "meetingUrl": "https://pub-london.escribemeetings.com/Meeting.aspx?Id=422a3d34-1b92-4f67-9df4-1bbf4becc8a6&Agenda=PostMinutes&lang=English",
       "itemNumber": "7",
       "itemTitle": "PUBLIC\n  PARTICIPATION MEETING - Proposed Amendments to Council Procedure By-law -\n  Acting Mayor and Council Policy 5(1) Appointment of Deputy Mayors",
       "motionText": "Motion\n  Passed",
@@ -119686,22 +119750,6 @@
       "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=86eb409f-a82e-494a-bf30-6a71de75d075&Agenda=PostMinutes&lang=English",
       "itemNumber": "IV",
       "itemTitle": "COUNCIL, IN\n  CLOSED SESSION",
-      "motionText": "Approve that Council rise and go into\n  Council, In closed session, with respect to the following matters:",
-      "vote": "yea",
-      "result": "Motion Passed",
-      "passed": true,
-      "unanimous": true,
-      "unanimousSource": "unknown",
-      "rollCallOrdinal": 0
-    },
-    {
-      "date": "2016-11-08",
-      "meetingSlug": "months/2016-11/2016-11-08 MINUTES TWENTY-SECOND MEETING",
-      "meetingTitle": "MINUTES TWENTY-SECOND MEETING",
-      "meetingType": "Council",
-      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=86eb409f-a82e-494a-bf30-6a71de75d075&Agenda=PostMinutes&lang=English",
-      "itemNumber": "IV",
-      "itemTitle": "COUNCIL, IN\n  CLOSED SESSION",
       "motionText": "Approve that pursuant to section 7.4 of\n  the Council Procedure By-law, the order of business be changed to permit\n  consideration of Stage IX Added Reports – 9th Public Report of Council, In\n  Closed Session, to be considered at this time.",
       "vote": "yea",
       "result": "Motion Passed",
@@ -119895,22 +119943,6 @@
       "itemNumber": "6#4",
       "itemTitle": "Standing Committee Appointments",
       "motionText": "Motion Passed",
-      "vote": "yea",
-      "result": "Motion Passed",
-      "passed": true,
-      "unanimous": true,
-      "unanimousSource": "unknown",
-      "rollCallOrdinal": 0
-    },
-    {
-      "date": "2016-11-08",
-      "meetingSlug": "months/2016-11/2016-11-08 MINUTES TWENTY-SECOND MEETING",
-      "meetingTitle": "MINUTES TWENTY-SECOND MEETING",
-      "meetingType": "Council",
-      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=86eb409f-a82e-494a-bf30-6a71de75d075&Agenda=PostMinutes&lang=English",
-      "itemNumber": "IV#2",
-      "itemTitle": "COUNCIL, IN CLOSED SESSION\n  (CONTINUED)",
-      "motionText": "Approve that Council rise and go into\n  Council, In closed session, with respect to the following matters:",
       "vote": "yea",
       "result": "Motion Passed",
       "passed": true,
@@ -121531,7 +121563,7 @@
       "result": "Motion Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 0
     },
     {
@@ -121659,7 +121691,7 @@
       "result": "Motion Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 6
     },
     {
@@ -137152,22 +137184,6 @@
     },
     {
       "date": "2016-03-29",
-      "meetingSlug": "months/2016-03/2016-03-29 Civic Works Committee",
-      "meetingTitle": "Civic Works Committee",
-      "meetingType": "Civic Works Committee",
-      "meetingUrl": "https://pub-london.escribemeetings.com/Meeting.aspx?Id=cfa7ce97-8687-48b0-9bd1-0b784a240ee8&Agenda=PostMinutes&lang=English",
-      "itemNumber": "21",
-      "itemTitle": "Deferred Matter List",
-      "motionText": "Motion\n  Passed",
-      "vote": "yea",
-      "result": "Motion\n  Passed",
-      "passed": true,
-      "unanimous": true,
-      "unanimousSource": "unknown",
-      "rollCallOrdinal": 0
-    },
-    {
-      "date": "2016-03-29",
       "meetingSlug": "months/2016-03/2016-03-29 Planning and Environment Committee",
       "meetingTitle": "Planning and Environment Committee",
       "meetingType": "Planning and Environment Committee",
@@ -138006,6 +138022,22 @@
       "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=c6d5c4ee-b138-45c5-a8fc-6ad729886b01&Agenda=PostMinutes&lang=English",
       "itemNumber": "VIII",
       "itemTitle": "REPORTS",
+      "motionText": "8th Report of the\n  Strategic Priorities and Policy Committee",
+      "vote": "nay",
+      "result": "Motion Passed",
+      "passed": true,
+      "unanimous": false,
+      "unanimousSource": "votes",
+      "rollCallOrdinal": 0
+    },
+    {
+      "date": "2016-03-10",
+      "meetingSlug": "months/2016-03/2016-03-10 MINUTES SEVENTH MEETING",
+      "meetingTitle": "MINUTES SEVENTH MEETING",
+      "meetingType": "Council",
+      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=c6d5c4ee-b138-45c5-a8fc-6ad729886b01&Agenda=PostMinutes&lang=English",
+      "itemNumber": "VIII",
+      "itemTitle": "REPORTS",
       "motionText": "Motion Passed",
       "vote": "yea",
       "result": "Motion Passed",
@@ -138027,7 +138059,7 @@
       "result": "Motion Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 3
     },
     {
@@ -139547,7 +139579,7 @@
       "result": "Motion Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 9
     },
     {
@@ -139563,7 +139595,7 @@
       "result": "Motion Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 10
     },
     {
@@ -139579,7 +139611,7 @@
       "result": "Motion Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 11
     },
     {
@@ -139899,7 +139931,7 @@
       "result": "Motion Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 14
     },
     {
@@ -141430,6 +141462,22 @@
       "meetingUrl": "https://pub-london.escribemeetings.com/Meeting.aspx?Id=2724ee3a-f6ac-4704-9674-cb592f50b7d9&Agenda=PostMinutes&lang=English",
       "itemNumber": "2",
       "itemTitle": "CORPORATE OPERATING\n  BUDGET\n(all amounts\n  rounded to the nearest $1,000s)",
+      "motionText": "Motion to Approve that part\n  2d)v) BE ADOPTED.\n \nMotion Passed",
+      "vote": "nay",
+      "result": "Motion Passed",
+      "passed": true,
+      "unanimous": false,
+      "unanimousSource": "votes",
+      "rollCallOrdinal": 14
+    },
+    {
+      "date": "2016-01-29",
+      "meetingSlug": "months/2016-01/2016-01-29 Strategic Priorities and Policy Committee",
+      "meetingTitle": "Strategic Priorities and Policy Committee",
+      "meetingType": "Strategic Priorities and Policy Committee",
+      "meetingUrl": "https://pub-london.escribemeetings.com/Meeting.aspx?Id=2724ee3a-f6ac-4704-9674-cb592f50b7d9&Agenda=PostMinutes&lang=English",
+      "itemNumber": "2",
+      "itemTitle": "CORPORATE OPERATING\n  BUDGET\n(all amounts\n  rounded to the nearest $1,000s)",
       "motionText": "Motion Passed",
       "vote": "yea",
       "result": "Motion Passed",
@@ -142340,6 +142388,22 @@
       "meetingTitle": "MINUTES FOURTH MEETING",
       "meetingType": "Council",
       "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=1e07fb02-2315-4e55-9406-1f40a4a329cf&Agenda=PostMinutes&lang=English",
+      "itemNumber": "VII",
+      "itemTitle": "COMMUNICATIONS\n  AND PETITIONS",
+      "motionText": "Approve that  on the recommendation of\n  the City Clerk, the appointment of following individuals to the 2016 Council\n  Compensation Review Task Force BE RATIFIED:\n \na)         Martin Horak\nb)         Dan Ross\nc)         Phyllis Retty; and\nd)         Mike Moffatt.",
+      "vote": "recuse",
+      "result": "Motion Passed",
+      "passed": true,
+      "unanimous": true,
+      "unanimousSource": "unknown",
+      "rollCallOrdinal": 1
+    },
+    {
+      "date": "2016-01-26",
+      "meetingSlug": "months/2016-01/2016-01-26 MINUTES FOURTH MEETING",
+      "meetingTitle": "MINUTES FOURTH MEETING",
+      "meetingType": "Council",
+      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=1e07fb02-2315-4e55-9406-1f40a4a329cf&Agenda=PostMinutes&lang=English",
       "itemNumber": "6#2",
       "itemTitle": "Property located at\n  3493 Colonel Talbot Road (39T-14504/OZ-8417) (Relates to Bill No. 65 and Bill\n  No. 73)",
       "motionText": "Approve that clause 6 of the 2nd Report\n  of the Planning and Environment Committee (PEC) be amended as follows:\n \na)         by adding the word “further”\n  after the word “attached” in part c); and,\n \nb)         by adding the following new part\n  f): \n \n“f)       pursuant\n  to Section 34(17) of the Planning Act, as determined by the Municipal\n  Council, no further notice BE GIVEN as the amendments are minor in nature and\n  are in accordance with the public notice;”",
@@ -142742,6 +142806,22 @@
       "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=1e07fb02-2315-4e55-9406-1f40a4a329cf&Agenda=PostMinutes&lang=English",
       "itemNumber": "XIII",
       "itemTitle": "BY-LAWS",
+      "motionText": "Approve that pursuant to section 13.2 of\n  the Council Procedure By-law reconsideration on the Introduction and First\n  Reading of Bill No.s 59 to 62, 64 to 74, and the Added Bill No. 75, in order\n  to separate a Bill for which there is a pecuniary interest.",
+      "vote": "recuse",
+      "result": "Motion Passed",
+      "passed": true,
+      "unanimous": true,
+      "unanimousSource": "unknown",
+      "rollCallOrdinal": 1
+    },
+    {
+      "date": "2016-01-26",
+      "meetingSlug": "months/2016-01/2016-01-26 MINUTES FOURTH MEETING",
+      "meetingTitle": "MINUTES FOURTH MEETING",
+      "meetingType": "Council",
+      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=1e07fb02-2315-4e55-9406-1f40a4a329cf&Agenda=PostMinutes&lang=English",
+      "itemNumber": "XIII",
+      "itemTitle": "BY-LAWS",
       "motionText": "Approve Introduction and First Reading\n  of Bill No.s 59 to 61, 63 to 72, revised Bill No. 73, Bill No. 74, and the\n  Added Bill No. 75.",
       "vote": "yea",
       "result": "Motion Passed",
@@ -142781,6 +142861,54 @@
       "unanimous": true,
       "unanimousSource": "unknown",
       "rollCallOrdinal": 4
+    },
+    {
+      "date": "2016-01-26",
+      "meetingSlug": "months/2016-01/2016-01-26 MINUTES FOURTH MEETING",
+      "meetingTitle": "MINUTES FOURTH MEETING",
+      "meetingType": "Council",
+      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=1e07fb02-2315-4e55-9406-1f40a4a329cf&Agenda=PostMinutes&lang=English",
+      "itemNumber": "XIII",
+      "itemTitle": "BY-LAWS",
+      "motionText": "Approve Introduction and First Reading\n  of Bill No. 62.",
+      "vote": "recuse",
+      "result": "Motion Passed",
+      "passed": true,
+      "unanimous": true,
+      "unanimousSource": "unknown",
+      "rollCallOrdinal": 5
+    },
+    {
+      "date": "2016-01-26",
+      "meetingSlug": "months/2016-01/2016-01-26 MINUTES FOURTH MEETING",
+      "meetingTitle": "MINUTES FOURTH MEETING",
+      "meetingType": "Council",
+      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=1e07fb02-2315-4e55-9406-1f40a4a329cf&Agenda=PostMinutes&lang=English",
+      "itemNumber": "XIII",
+      "itemTitle": "BY-LAWS",
+      "motionText": "Approve Second Reading of Bill No. 62.",
+      "vote": "recuse",
+      "result": "Motion Passed",
+      "passed": true,
+      "unanimous": true,
+      "unanimousSource": "unknown",
+      "rollCallOrdinal": 6
+    },
+    {
+      "date": "2016-01-26",
+      "meetingSlug": "months/2016-01/2016-01-26 MINUTES FOURTH MEETING",
+      "meetingTitle": "MINUTES FOURTH MEETING",
+      "meetingType": "Council",
+      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=1e07fb02-2315-4e55-9406-1f40a4a329cf&Agenda=PostMinutes&lang=English",
+      "itemNumber": "XIII",
+      "itemTitle": "BY-LAWS",
+      "motionText": "Approve Third Reading and Enactment of\n  Bill No. 62.",
+      "vote": "recuse",
+      "result": "Motion Passed",
+      "passed": true,
+      "unanimous": true,
+      "unanimousSource": "unknown",
+      "rollCallOrdinal": 7
     },
     {
       "date": "2016-01-18",
@@ -144460,22 +144588,6 @@
       "passed": true,
       "unanimous": true,
       "unanimousSource": "unknown",
-      "rollCallOrdinal": 0
-    },
-    {
-      "date": "2015-12-08",
-      "meetingSlug": "months/2015-12/2015-12-08 MINUTES 1ST MEETING",
-      "meetingTitle": "MINUTES 1ST MEETING",
-      "meetingType": "Council",
-      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=a5d561e5-c2a7-44af-b5fe-bba917d59e6c&Agenda=PostMinutes&lang=English",
-      "itemNumber": "6#2",
-      "itemTitle": "Properties located\n  at 1155-1236 Gough Road and 1974-2119 Gough Avenue (Z-8509) (Relates to Bill No.\n  18)",
-      "motionText": "That, on the recommendation of the Managing\n  Director, Planning and City Planner, with respect to the application of\n  Sifton Properties Limited, relating to the properties located at 1155-1236\n  Gough Road and 1974-2119 Gough Avenue, the proposed by-law appended to the\n  staff report dated November 30, 2015, BE INTRODUCED at the Municipal Council\n  meeting to be held on December 8, 2015 to amend Zoning By-law No. Z.-1, (in\n  conformity with the Official Plan), to change the zoning of the subject lands\n  FROM a Residential R1 Special Provision (R1-3(7)) Zone TO a Residential R1\n  Special Provision (R1-3(_)) Zone;\n \nit being pointed out that at the public\n  participation meeting associated with this matter, the individual indicated\n  on the attached public participation meeting record made an\n  oral submission in connection therewith.   (2015-D09)",
-      "vote": "yea",
-      "result": "Motion Passed",
-      "passed": true,
-      "unanimous": false,
-      "unanimousSource": "votes",
       "rollCallOrdinal": 0
     },
     {
@@ -146667,7 +146779,7 @@
       "result": "Motion Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 0
     },
     {
@@ -146909,6 +147021,22 @@
       "unanimous": true,
       "unanimousSource": "unknown",
       "rollCallOrdinal": 6
+    },
+    {
+      "date": "2015-11-10",
+      "meetingSlug": "months/2015-11/2015-11-10 MINUTES 29TH MEETING",
+      "meetingTitle": "MINUTES 29TH MEETING",
+      "meetingType": "Council",
+      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=18773233-f5a8-48ce-82df-ad099e337dfa&Agenda=PostMinutes&lang=English",
+      "itemNumber": "5#3",
+      "itemTitle": "Properties located\n  at 2095 Coronation Drive and 955 Gainsborough Road (39T-15502/Z-8477)\n  (Related to Bill No. 386)",
+      "motionText": "That, on the recommendation of the Planner\n  II, Development Services, the following actions be taken with respect to the\n  application of Banman Developments (West) Inc., relating to the properties\n  located at 2065 Coronation Drive and 955 Gainsborough Road:\n \na)           \n  the\n  Site Plan Approval Authority BE ADVISED that there were no issues raised at\n  the public participation meeting of the Planning and Environment Committee\n  with respect to the application for draft plan of subdivision for the\n  properties located at 2065 Coronation Drive and 955 Gainsborough Road;\n \nb)         the\n  Approval Authority BE ADVISED that the Municipal Council supports the draft\n  approval of the proposed plan of residential subdivision, as submitted by\n  Banman Developments (West) Inc. (File No. 39T-15502, prepared by Whitney\n  Engineering Inc., certified by David Bianchi, OLS, Holstead and Redmond Ltd.,\n  as redline revised) which shows 60 single detached lots and one (1) park\n  block served by two (2) new local streets, and Coronation Drive (secondary\n  collector), SUBJECT TO the conditions appended to the staff report dated\n  November 2, 2015 as Appendix \"C\";\n \nc)         the\n  proposed by-law appended to the staff report dated November 2, 2015 as\n  Appendix “D” BE INTRODUCED at the Municipal Council meeting to be held on\n  November 10, 2015 to amend Zoning By-law No. Z.-1, (in conformity with the Official\n  Plan), to change the zoning of the subject property FROM a Community Facility\n  (CF1/CF3) Zone, which permits uses such as places of worship and schools and\n  from a Residential R5 Special Provision (R5-5(2)) Zone, which permits cluster\n  townhouse dwellings and cluster stacked townhouse dwellings TO a Residential\n  R1 Special Provision (R1-3(4)) Zone, to permit single detached dwellings with\n  a minimum lot frontage of 10.0m, a minimum lot area of 300m², with special\n  provisions to permit interior side yard depths of 1.2m, front yard and\n  exterior side yard setback […motion text truncated]",
+      "vote": "nay",
+      "result": "Motion Passed",
+      "passed": true,
+      "unanimous": false,
+      "unanimousSource": "votes",
+      "rollCallOrdinal": 0
     },
     {
       "date": "2015-11-10",
@@ -147181,6 +147309,54 @@
       "unanimous": true,
       "unanimousSource": "unknown",
       "rollCallOrdinal": 5
+    },
+    {
+      "date": "2015-11-10",
+      "meetingSlug": "months/2015-11/2015-11-10 MINUTES 29TH MEETING",
+      "meetingTitle": "MINUTES 29TH MEETING",
+      "meetingType": "Council",
+      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=18773233-f5a8-48ce-82df-ad099e337dfa&Agenda=PostMinutes&lang=English",
+      "itemNumber": "XIII",
+      "itemTitle": "BY-LAWS",
+      "motionText": "Approve Introduction and First Reading\n  of Bill No. 386.",
+      "vote": "nay",
+      "result": "Motion Passed",
+      "passed": true,
+      "unanimous": false,
+      "unanimousSource": "votes",
+      "rollCallOrdinal": 6
+    },
+    {
+      "date": "2015-11-10",
+      "meetingSlug": "months/2015-11/2015-11-10 MINUTES 29TH MEETING",
+      "meetingTitle": "MINUTES 29TH MEETING",
+      "meetingType": "Council",
+      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=18773233-f5a8-48ce-82df-ad099e337dfa&Agenda=PostMinutes&lang=English",
+      "itemNumber": "XIII",
+      "itemTitle": "BY-LAWS",
+      "motionText": "Approve Second Reading of Bill No.\n  386.",
+      "vote": "nay",
+      "result": "Motion Passed",
+      "passed": true,
+      "unanimous": false,
+      "unanimousSource": "votes",
+      "rollCallOrdinal": 7
+    },
+    {
+      "date": "2015-11-10",
+      "meetingSlug": "months/2015-11/2015-11-10 MINUTES 29TH MEETING",
+      "meetingTitle": "MINUTES 29TH MEETING",
+      "meetingType": "Council",
+      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=18773233-f5a8-48ce-82df-ad099e337dfa&Agenda=PostMinutes&lang=English",
+      "itemNumber": "XIII",
+      "itemTitle": "BY-LAWS",
+      "motionText": "Approve Third Reading and Enactment of\n  Bill No. 386.",
+      "vote": "nay",
+      "result": "Motion Passed",
+      "passed": true,
+      "unanimous": false,
+      "unanimousSource": "votes",
+      "rollCallOrdinal": 8
     },
     {
       "date": "2015-11-10",
@@ -161478,6 +161654,22 @@
       "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=6cb29df0-abec-42cf-a5b4-1d63dab91ee6&Agenda=PostMinutes&lang=English",
       "itemNumber": "2",
       "itemTitle": "Corporate Operating\n  Budget",
+      "motionText": "Approve clause 2e)ii).",
+      "vote": "recuse",
+      "result": "Motion Passed",
+      "passed": true,
+      "unanimous": true,
+      "unanimousSource": "unknown",
+      "rollCallOrdinal": 3
+    },
+    {
+      "date": "2015-02-26",
+      "meetingSlug": "months/2015-02/2015-02-26 Council",
+      "meetingTitle": "Council",
+      "meetingType": "Council",
+      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=6cb29df0-abec-42cf-a5b4-1d63dab91ee6&Agenda=PostMinutes&lang=English",
+      "itemNumber": "2",
+      "itemTitle": "Corporate Operating\n  Budget",
       "motionText": "Approve clause 2h)vi).",
       "vote": "yea",
       "result": "Motion Passed",
@@ -161533,6 +161725,22 @@
       "unanimous": true,
       "unanimousSource": "unknown",
       "rollCallOrdinal": 0
+    },
+    {
+      "date": "2015-02-26",
+      "meetingSlug": "months/2015-02/2015-02-26 Council",
+      "meetingTitle": "Council",
+      "meetingType": "Council",
+      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=6cb29df0-abec-42cf-a5b4-1d63dab91ee6&Agenda=PostMinutes&lang=English",
+      "itemNumber": "3",
+      "itemTitle": "Corporate Capital\n  Budget",
+      "motionText": "Approve part 3b)vi).",
+      "vote": "recuse",
+      "result": "Motion Passed",
+      "passed": true,
+      "unanimous": true,
+      "unanimousSource": "unknown",
+      "rollCallOrdinal": 1
     },
     {
       "date": "2015-02-26",
@@ -162569,6 +162777,22 @@
       "motionText": "Motion\nPassed",
       "vote": "yea",
       "result": "Motion\nPassed",
+      "passed": true,
+      "unanimous": true,
+      "unanimousSource": "unknown",
+      "rollCallOrdinal": 0
+    },
+    {
+      "date": "2015-02-09",
+      "meetingSlug": "months/2015-02/2015-02-09 MINUTES 6TH MEETING",
+      "meetingTitle": "MINUTES 6TH MEETING",
+      "meetingType": "Council",
+      "meetingUrl": "https://pub-london.escribemeetings.com//Meeting.aspx?Id=940e8038-f039-4a7d-a685-c61eb0d5d341&Agenda=PostMinutes&lang=English",
+      "itemNumber": "V",
+      "itemTitle": "COMMITTEE\n  OF THE WHOLE, IN CAMERA",
+      "motionText": "Approve that Council rise and go into\n  Committee of the Whole, in camera, for the purpose of considering the\n  following:  \n \na)           \n  A\n  matter pertaining to advice that is subject to solicitor-client privilege,\n  including communications necessary for that purpose, with respect to North\n  London Housing Concerns. (C1/4/PEC)\n \nb)           \n  (ADDED)\n  A matter pertaining to labour relations, employee negotiations, personal\n  matters about identifiable individuals, including current and former\n  municipal employees, outstanding litigation affecting the municipality and\n  advice that is subject to solicitor-client privilege, including\n  communications necessary for that purpose and for the purpose of providing\n  directions to officers and employees of the Corporation. (C-1/6/CSC)\n \nc)           \n  (ADDED)\n  A matter pertaining to advice that is subject to solicitor-client privilege\n  including communications necessary for that purpose, and for the purpose of\n  giving instructions and directions to the solicitors of the municipality in\n  connection with such advice relating to appointments to the Western Fair\n  Association. (C-2/6/CSC)\n \nd)           \n  (ADDED)\n  A matter pertaining to advice that is subject to solicitor-client privilege,\n  including communications necessary for that purpose with respect to Canada\n  Post.  \n \ne)           \n  (ADDED)\n  A matter pertaining to advice that is subject to solicitor-client privilege,\n  including communications necessary for that purpose with respect to a\n  guideline document entitled “Our Move Forward” London’s Downtown Plan”.",
+      "vote": "recuse",
+      "result": "Motion Passed",
       "passed": true,
       "unanimous": true,
       "unanimousSource": "unknown",
@@ -163675,7 +163899,7 @@
       "result": "Motion Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 14
     },
     {
@@ -163691,7 +163915,7 @@
       "result": "Motion Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 15
     },
     {
@@ -163707,7 +163931,7 @@
       "result": "Motion Passed",
       "passed": true,
       "unanimous": false,
-      "unanimousSource": "unresolved",
+      "unanimousSource": "votes",
       "rollCallOrdinal": 16
     },
     {

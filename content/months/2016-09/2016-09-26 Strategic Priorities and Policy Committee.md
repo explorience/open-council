@@ -335,7 +335,7 @@ The Strategic Priorities and Policy
 
 **✅ Motion Passed**
 
-Unanimous (11-0)
+Unanimous (12-0)
 
 ### 3. STAFF REPORT - 2017
   Budget Update Process and Format
@@ -389,7 +389,7 @@ Unanimous (13-0)
 
 **✅ Motion Passed**
 
-Unanimous (11-0)
+Unanimous (12-0)
 
 ### 9. ADDED - Temporary
   Appointment to Standing Committees

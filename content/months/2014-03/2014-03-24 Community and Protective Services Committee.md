@@ -427,7 +427,7 @@ Unanimous (4-0)
 **✅ Motion
   Passed**
 
-Unanimous (2-0)
+Unanimous (3-0)
 
 ### 10. Extension of Hours
   for Amplified Sound at the Memorial Cup

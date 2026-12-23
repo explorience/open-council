@@ -2886,7 +2886,7 @@ Unanimous (14-0)
 
 **✅ Motion Passed**
 
-Unanimous (12-0)
+Unanimous (13-0)
 
 ### 10#2. African Canadian
   Federation of London and Area - Level of Unemployment of Local African
@@ -2896,7 +2896,7 @@ Unanimous (12-0)
 
 **✅ Motion Passed**
 
-Unanimous (12-0)
+Unanimous (13-0)
 
 ### 12#2. Business Licensing
   By-law L-6 Fees

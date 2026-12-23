@@ -2355,7 +2355,7 @@ Unanimous (15-0)
 
 **✅ Motion Passed**
 
-Unanimous (12-0)
+Unanimous (13-0)
 
 ### 5#2. Properties located
   at 776-802 Killarney Road (Relates to Bill No. 189)
@@ -2364,7 +2364,7 @@ Unanimous (12-0)
 
 **✅ Motion Passed**
 
-Unanimous (12-0)
+Unanimous (13-0)
 
 ### 7#2. Property located at
   3300 Castle Rock Place (H-8559) (Relates to Bill No. 194)

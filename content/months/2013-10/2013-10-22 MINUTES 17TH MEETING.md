@@ -2991,7 +2991,7 @@ Motion Passed
 
 ## Votes
 
-*38 substantive votes at this meeting (14 contested, 24 unanimous). Procedural motions excluded.*
+*37 substantive votes at this meeting (14 contested, 23 unanimous). Procedural motions excluded.*
 
 ### 11#2. Properties located
   at 1057, 1059 and 1061 Richmond Street (Z-8106)
@@ -3057,22 +3057,6 @@ Unanimous (15-0)
 ### 2#2. Traffic Calming
   Program - 10 Year Annual Plan
 
-> Approve clause 2, as amended.
-
-**✅ Motion Passed**
-
-<details>
-<summary>View roll call</summary>
-
-**Yea (13):** [Paul Van Meerbergen](/councillors/current/p-van-meerbergen), [Bill Armstrong](/councillors/former/b-armstrong), [Paul Hubert](/councillors/former/p-hubert), [Harold Usher](/councillors/former/h-l-usher), [Joe Fontana](/councillors/former/j-f-fontana), [Joe Swan](/councillors/former/j-b-swan), [Stephen Orser](/councillors/former/s-orser), [Joni Baechler](/councillors/former/j-l-baechler), [Nancy Branscombe](/councillors/former/n-branscombe), [Bud Polhill](/councillors/former/b-polhill), [Sandy White](/councillors/former/s-white), [Judy Bryant](/councillors/former/j-p-bryant), [Denise Brown](/councillors/former/d-brown)
-
-**Nay (1):** [Matt Brown](/councillors/former/m-brown)
-
-</details>
-
-### 2#2. Traffic Calming
-  Program - 10 Year Annual Plan
-
 > Amend clause 2 by adding a new part c)   as follows:   “c)       the Director, Roads and Transportation   BE DIRECTED to review and report back at a future meeting of the Civic Works   Committee on the potential for a two-tier Traffic Calming Program which would   provide an opportunity for addre...
 
 **✅ Motion Passed**
@@ -3082,7 +3066,23 @@ Unanimous (15-0)
 
 **Yea (12):** [Matt Brown](/councillors/former/m-brown), [Paul Hubert](/councillors/former/p-hubert), [Harold Usher](/councillors/former/h-l-usher), [Joe Fontana](/councillors/former/j-f-fontana), [Joe Swan](/councillors/former/j-b-swan), [Stephen Orser](/councillors/former/s-orser), [Joni Baechler](/councillors/former/j-l-baechler), [Nancy Branscombe](/councillors/former/n-branscombe), [Bud Polhill](/councillors/former/b-polhill), [Sandy White](/councillors/former/s-white), [Judy Bryant](/councillors/former/j-p-bryant), [Denise Brown](/councillors/former/d-brown)
 
-**Nay (1):** [Dale Henderson](/councillors/former/d-g-henderson)
+**Nay (2):** [Paul Van Meerbergen](/councillors/current/p-van-meerbergen), [Dale Henderson](/councillors/former/d-g-henderson)
+
+</details>
+
+### 2#2. Traffic Calming
+  Program - 10 Year Annual Plan
+
+> Approve clause 2, as amended.
+
+**✅ Motion Passed**
+
+<details>
+<summary>View roll call</summary>
+
+**Yea (13):** [Paul Van Meerbergen](/councillors/current/p-van-meerbergen), [Bill Armstrong](/councillors/former/b-armstrong), [Paul Hubert](/councillors/former/p-hubert), [Harold Usher](/councillors/former/h-l-usher), [Joe Fontana](/councillors/former/j-f-fontana), [Joe Swan](/councillors/former/j-b-swan), [Stephen Orser](/councillors/former/s-orser), [Joni Baechler](/councillors/former/j-l-baechler), [Nancy Branscombe](/councillors/former/n-branscombe), [Bud Polhill](/councillors/former/b-polhill), [Sandy White](/councillors/former/s-white), [Judy Bryant](/councillors/former/j-p-bryant), [Denise Brown](/councillors/former/d-brown)
+
+**Nay (2):** [Matt Brown](/councillors/former/m-brown), [Dale Henderson](/councillors/former/d-g-henderson)
 
 </details>
 
@@ -3157,7 +3157,7 @@ Unanimous (15-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### 4#5. Helping Social
   Enterprises Grow and Create Jobs
@@ -3267,7 +3267,7 @@ Unanimous (15-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### 8#3. Amethyst Award
   Nomination Letter of Support
@@ -3373,16 +3373,7 @@ Unanimous (11-0)
 
 **✅ Motion Passed**
 
-Unanimous (9-0)
-
-### XII. EMERGENT
-  MOTIONS
-
-> Approve that Council rise and go into   Committee of the Whole, in camera, for the purpose of considering a matter   pertaining to the purpose of instructions and directions to officers and   employees of the Corporation pertaining to a proposed acquisition and/or   disposition of land; advice th...
-
-**✅ Motion Passed**
-
-Unanimous (8-0)
+Unanimous (10-0)
 
 ### XII. EMERGENT
   MOTIONS
@@ -3391,7 +3382,7 @@ Unanimous (8-0)
 
 **✅ Motion Passed**
 
-Unanimous (8-0)
+Unanimous (9-0)
 
 ### 3. Sidewalk
   Maintenance Program

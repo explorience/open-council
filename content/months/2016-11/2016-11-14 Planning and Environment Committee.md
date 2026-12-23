@@ -1582,7 +1582,7 @@ Unanimous (4-0)
 **✅ Motion
   Passed**
 
-Unanimous (2-0)
+Unanimous (3-0)
 
 ### 13. Property located at
   806 Victoria Avenue
@@ -1592,7 +1592,7 @@ Unanimous (2-0)
 **✅ Motion
   Passed**
 
-Unanimous (2-0)
+Unanimous (3-0)
 
 ### 13. Property located at
   806 Victoria Avenue
@@ -1602,7 +1602,7 @@ Unanimous (2-0)
 **✅ Motion
   Passed**
 
-Unanimous (2-0)
+Unanimous (3-0)
 
 ### 14. Property located at
   58 Sunningdale Road West (39T-16503/OZ-8637)

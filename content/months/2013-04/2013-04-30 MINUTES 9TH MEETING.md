@@ -3800,7 +3800,7 @@ Unanimous (15-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### 12#3. Property located at
   655 Tennent Avenue (39T-13501/Z-8139)
@@ -3809,7 +3809,7 @@ Unanimous (13-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### 12#3. Property located at
   655 Tennent Avenue (39T-13501/Z-8139)
@@ -3818,7 +3818,7 @@ Unanimous (13-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### 13#2. Properties located
   at 275, 277 and 281 Thames Street
@@ -3827,7 +3827,7 @@ Unanimous (13-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### 13#2. Properties located
   at 275, 277 and 281 Thames Street
@@ -3836,7 +3836,7 @@ Unanimous (13-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### 15#2. Blackfriars
   Community Infill Projects
@@ -3872,7 +3872,7 @@ Unanimous (15-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### 2#5. Property located at
   77 Tecumseh Avenue West (Z-8136)
@@ -3881,7 +3881,7 @@ Unanimous (13-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### 2#6. Introduction of
   By-law to Appoint Ms. Sandra Datars Bere to the Statutory Position of Ontario
@@ -3891,7 +3891,7 @@ Unanimous (13-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### 4#3. Property located at
   1103 Adelaide Street North (OZ-7972)
@@ -3978,15 +3978,6 @@ Unanimous (15-0)
 ### 6#3. 5th Report of the London Advisory Committee
   on Heritage
 
-> Approve clause 6, as amended.
-
-**✅ Motion Passed**
-
-Unanimous (13-0)
-
-### 6#3. 5th Report of the London Advisory Committee
-  on Heritage
-
 > That the following actions be taken with   respect to the 5th Report of the London Advisory Committee on Heritage from   its meeting held on April 10, 2013:   a)         the   following actions be taken with respect to the Heritage Alteration   Application for 534 English Street:   i)            ...
 
 **✅ Motion Passed**
@@ -3996,7 +3987,18 @@ Unanimous (13-0)
 
 **Yea (13):** [Matt Brown](/councillors/former/m-brown), [Bill Armstrong](/councillors/former/b-armstrong), [Paul Hubert](/councillors/former/p-hubert), [Harold Usher](/councillors/former/h-l-usher), [Joe Fontana](/councillors/former/j-f-fontana), [Joe Swan](/councillors/former/j-b-swan), [Stephen Orser](/councillors/former/s-orser), [Joni Baechler](/councillors/former/j-l-baechler), [Nancy Branscombe](/councillors/former/n-branscombe), [Dale Henderson](/councillors/former/d-g-henderson), [Bud Polhill](/councillors/former/b-polhill), [Sandy White](/councillors/former/s-white), [Judy Bryant](/councillors/former/j-p-bryant)
 
+**Nay (1):** [Paul Van Meerbergen](/councillors/current/p-van-meerbergen)
+
 </details>
+
+### 6#3. 5th Report of the London Advisory Committee
+  on Heritage
+
+> Approve clause 6, as amended.
+
+**✅ Motion Passed**
+
+Unanimous (14-0)
 
 ### 9#2. Veterans Memorial Parkway Noise Study
 
@@ -4070,7 +4072,7 @@ Unanimous (12-0)
 
 **✅ Motion Passed**
 
-Unanimous (10-0)
+Unanimous (11-0)
 
 ### XIII. BY-LAWS
 
@@ -4078,7 +4080,7 @@ Unanimous (10-0)
 
 **✅ Motion Passed**
 
-Unanimous (10-0)
+Unanimous (11-0)
 
 ### XIII. BY-LAWS
 
@@ -4086,7 +4088,7 @@ Unanimous (10-0)
 
 **✅ Motion Passed**
 
-Unanimous (10-0)
+Unanimous (11-0)
 
 ### 5. Early Childhood
   Educators (ECE) Labour Market Partnership (LMP) Research Project
@@ -4095,7 +4097,7 @@ Unanimous (10-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### 16. Abandoned Shopping Cart
   By-law

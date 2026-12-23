@@ -66,24 +66,24 @@
     "trendDirection": "stable"
   },
   "voting": {
-    "totalVotes": 8736,
-    "yeas": 7362,
-    "nays": 602,
+    "totalVotes": 8851,
+    "yeas": 7366,
+    "nays": 617,
     "absent": 335,
-    "participationRate": 91.16300366300366,
-    "yeaRate": 92.4409844299347,
-    "contestedDissentRate": 30.822311673375502,
-    "contestedVotes": 1739,
-    "substantiveVotes": 5995,
-    "substantiveYeas": 4867,
-    "substantiveNays": 602,
-    "substantiveParticipationRate": 91.22602168473728,
-    "substantiveYeaRate": 88.99250319985373
+    "participationRate": 90.19319850864309,
+    "yeaRate": 92.27107603657772,
+    "contestedDissentRate": 31.37478608100399,
+    "contestedVotes": 1753,
+    "substantiveVotes": 6073,
+    "substantiveYeas": 4872,
+    "substantiveNays": 617,
+    "substantiveParticipationRate": 90.38366540424832,
+    "substantiveYeaRate": 88.75933685552924
   },
   "budgetVoting": {
-    "totalBudgetVotes": 778,
-    "budgetYeas": 635,
-    "budgetNays": 92,
+    "totalBudgetVotes": 785,
+    "budgetYeas": 631,
+    "budgetNays": 94,
     "budgetAbsent": 23
   },
   "topAlignments": [],
@@ -183,24 +183,24 @@
   "committeeActivity": [
     {
       "committee": "Council",
-      "totalVotes": 4161,
-      "yeas": 3507,
-      "nays": 383,
-      "participationRate": 93.48714251381878
+      "totalVotes": 4243,
+      "yeas": 3504,
+      "nays": 396,
+      "participationRate": 91.91609710110771
     },
     {
       "committee": "Planning and Environment Committee",
-      "totalVotes": 2658,
-      "yeas": 2447,
-      "nays": 69,
-      "participationRate": 94.6576373212942
+      "totalVotes": 2684,
+      "yeas": 2455,
+      "nays": 70,
+      "participationRate": 94.07600596125187
     },
     {
       "committee": "Strategic Priorities and Policy Committee",
-      "totalVotes": 1824,
-      "yeas": 1337,
-      "nays": 147,
-      "participationRate": 81.35964912280701
+      "totalVotes": 1831,
+      "yeas": 1336,
+      "nays": 148,
+      "participationRate": 81.04860731840525
     },
     {
       "committee": "Civic Works Committee",

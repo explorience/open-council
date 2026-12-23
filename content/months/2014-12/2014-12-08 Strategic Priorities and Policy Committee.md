@@ -2601,7 +2601,7 @@ Unanimous (15-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### 2. Deputy Mayor Policy
 
@@ -2750,7 +2750,7 @@ Unanimous (15-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### 10. Argyle Business
   Improvement Association
@@ -2759,7 +2759,7 @@ Unanimous (13-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### 11. Consideration of
   Appointment to the Audit Committee
@@ -2788,7 +2788,7 @@ Unanimous (15-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### 13. Consideration of
   Appointment to the City of London and Thames Valley District School Board
@@ -2799,7 +2799,7 @@ Unanimous (13-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### 14. Consideration of
   Appointment to the Covent Garden Market Corporation Board of Directors
@@ -3232,7 +3232,7 @@ Unanimous (15-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### 37. 1st Report of the
   Striking Committee
@@ -3297,7 +3297,7 @@ Unanimous (15-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### 43. ADDED -
   Consideration of Appointment to the Lower Thames Valley Conservation

@@ -5,18 +5,18 @@ slug: "w-r-monteith"
 meetingCount: 21
 yearsActive: "2014 - 2014"
 isCurrent: false
-totalVotes: 611
-votesYea: 596
-votesNay: 15
+totalVotes: 618
+votesYea: 598
+votesNay: 16
 votesAbsent: 0
-votesRecused: 0
+votesRecused: 4
 votesAbstained: 0
 votesOther: 0
 attendanceRate: 100.0
-participationRate: 100.0
-yeaRate: 97.5
-contestedDissentRate: 23.6
-contestedVotes: 72
+participationRate: 99.4
+yeaRate: 97.4
+contestedDissentRate: 24.7
+contestedVotes: 73
 prefillQuestions:
   - "What were the key decisions?"
   - "What topics were discussed most?"
@@ -33,11 +33,11 @@ prefillQuestions:
 
 | Statistic | Count |
 |-----------|-------|
-| Total Votes | 611 |
-| Voted Yea | 596 (97.5%) |
-| Voted Nay | 15 (2.5%) |
+| Total Votes | 618 |
+| Voted Yea | 598 (96.8%) |
+| Voted Nay | 16 (2.6%) |
 | Absent | 0 (0.0%) |
-| Recused (conflict of interest) | 0 (0.0%) |
+| Recused (conflict of interest) | 4 (0.6%) |
 | Abstained | 0 (0.0%) |
 
 *Recused = declared a pecuniary interest and stepped out of the vote, an ethical/legal requirement - not the same as being absent.*
@@ -49,17 +49,17 @@ prefillQuestions:
 
 | Statistic | Count |
 |-----------|-------|
-| Substantive Votes | 551 |
-| Voted Yea | 536 (97.3%) |
-| Voted Nay | 15 (2.7%) |
+| Substantive Votes | 558 |
+| Voted Yea | 538 (97.1%) |
+| Voted Nay | 16 (2.9%) |
 
 
 ### Dissent on Contested Votes
 
 *Only counts non-unanimous votes where the councillor participated*
 
-- **Dissent Rate**: 23.6%
-- **Contested Votes**: 72
+- **Dissent Rate**: 24.7%
+- **Contested Votes**: 73
 
 *Dissent = voting against the final outcome (e.g., voting "nay" on a motion that passed)*
 
@@ -90,10 +90,10 @@ prefillQuestions:
 
 | Committee | Votes | Yea | Nay | Participation |
 |-----------|------:|----:|----:|--------------:|
-| Planning and Environment Committee | 282 | 278 | 4 | 100.0% |
-| Council | 227 | 220 | 7 | 100.0% |
+| Planning and Environment Committee | 284 | 280 | 4 | 100.0% |
+| Council | 229 | 220 | 7 | 99.1% |
 | Civic Works Committee | 67 | 67 | 0 | 100.0% |
-| Strategic Priorities and Policy Committee | 35 | 31 | 4 | 100.0% |
+| Strategic Priorities and Policy Committee | 38 | 31 | 5 | 94.7% |
 
 
 ## Notable Dissenting Votes

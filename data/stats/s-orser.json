@@ -36,24 +36,24 @@
     "trendDirection": "stable"
   },
   "voting": {
-    "totalVotes": 2571,
-    "yeas": 2348,
-    "nays": 223,
+    "totalVotes": 2568,
+    "yeas": 2337,
+    "nays": 231,
     "absent": 0,
     "participationRate": 100,
-    "yeaRate": 91.32633216647218,
-    "contestedDissentRate": 31.332357247437777,
-    "contestedVotes": 683,
-    "substantiveVotes": 2268,
-    "substantiveYeas": 2045,
-    "substantiveNays": 223,
+    "yeaRate": 91.00467289719626,
+    "contestedDissentRate": 32.45614035087719,
+    "contestedVotes": 684,
+    "substantiveVotes": 2265,
+    "substantiveYeas": 2034,
+    "substantiveNays": 231,
     "substantiveParticipationRate": 100,
-    "substantiveYeaRate": 90.16754850088184
+    "substantiveYeaRate": 89.80132450331125
   },
   "budgetVoting": {
-    "totalBudgetVotes": 394,
-    "budgetYeas": 322,
-    "budgetNays": 72,
+    "totalBudgetVotes": 395,
+    "budgetYeas": 317,
+    "budgetNays": 78,
     "budgetAbsent": 0
   },
   "topAlignments": [],
@@ -154,15 +154,15 @@
     {
       "committee": "Council",
       "totalVotes": 2061,
-      "yeas": 1912,
-      "nays": 149,
+      "yeas": 1905,
+      "nays": 156,
       "participationRate": 100
     },
     {
       "committee": "Strategic Priorities and Policy Committee",
-      "totalVotes": 311,
-      "yeas": 242,
-      "nays": 69,
+      "totalVotes": 308,
+      "yeas": 238,
+      "nays": 70,
       "participationRate": 100
     },
     {

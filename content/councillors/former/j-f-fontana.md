@@ -5,18 +5,18 @@ slug: "j-f-fontana"
 meetingCount: 139
 yearsActive: "2010 - 2014"
 isCurrent: false
-totalVotes: 2778
-votesYea: 2640
+totalVotes: 2766
+votesYea: 2626
 votesNay: 138
 votesAbsent: 0
-votesRecused: 0
+votesRecused: 2
 votesAbstained: 0
 votesOther: 0
 attendanceRate: 95.6
-participationRate: 100.0
+participationRate: 99.9
 yeaRate: 95.0
-contestedDissentRate: 14.8
-contestedVotes: 675
+contestedDissentRate: 14.9
+contestedVotes: 669
 prefillQuestions:
   - "What were the key decisions?"
   - "What topics were discussed most?"
@@ -33,11 +33,11 @@ prefillQuestions:
 
 | Statistic | Count |
 |-----------|-------|
-| Total Votes | 2,778 |
-| Voted Yea | 2,640 (95.0%) |
+| Total Votes | 2,766 |
+| Voted Yea | 2,626 (94.9%) |
 | Voted Nay | 138 (5.0%) |
 | Absent | 0 (0.0%) |
-| Recused (conflict of interest) | 0 (0.0%) |
+| Recused (conflict of interest) | 2 (0.1%) |
 | Abstained | 0 (0.0%) |
 
 *Recused = declared a pecuniary interest and stepped out of the vote, an ethical/legal requirement - not the same as being absent.*
@@ -49,8 +49,8 @@ prefillQuestions:
 
 | Statistic | Count |
 |-----------|-------|
-| Substantive Votes | 2,513 |
-| Voted Yea | 2,375 (94.5%) |
+| Substantive Votes | 2,503 |
+| Voted Yea | 2,363 (94.5%) |
 | Voted Nay | 138 (5.5%) |
 
 
@@ -58,8 +58,8 @@ prefillQuestions:
 
 *Only counts non-unanimous votes where the councillor participated*
 
-- **Dissent Rate**: 14.8%
-- **Contested Votes**: 675
+- **Dissent Rate**: 14.9%
+- **Contested Votes**: 669
 
 *Dissent = voting against the final outcome (e.g., voting "nay" on a motion that passed)*
 
@@ -70,9 +70,9 @@ prefillQuestions:
 
 | Statistic | Count |
 |-----------|-------|
-| Budget Votes | 428 |
-| Voted Yea | 380 (88.8%) |
-| Voted Nay | 48 (11.2%) |
+| Budget Votes | 425 |
+| Voted Yea | 376 (88.5%) |
+| Voted Nay | 49 (11.5%) |
 | Absent | 0 |
 
 
@@ -94,9 +94,9 @@ prefillQuestions:
 
 | Committee | Votes | Yea | Nay | Participation |
 |-----------|------:|----:|----:|--------------:|
-| Council | 1,888 | 1,806 | 82 | 100.0% |
-| Strategic Priorities and Policy Committee | 329 | 285 | 44 | 100.0% |
-| Planning and Environment Committee | 299 | 296 | 3 | 100.0% |
+| Council | 1,881 | 1,797 | 82 | 99.9% |
+| Strategic Priorities and Policy Committee | 325 | 281 | 44 | 100.0% |
+| Planning and Environment Committee | 298 | 295 | 3 | 100.0% |
 | Corporate Services Committee | 142 | 137 | 5 | 100.0% |
 | Civic Works Committee | 78 | 76 | 2 | 100.0% |
 | Community and Protective Services Committee | 42 | 40 | 2 | 100.0% |

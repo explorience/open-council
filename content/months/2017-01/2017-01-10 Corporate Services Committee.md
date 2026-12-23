@@ -623,7 +623,7 @@ Unanimous (6-0)
 **✅ Motion
   Passed**
 
-Unanimous (4-0)
+Unanimous (5-0)
 
 ### 12. PUBLIC SUBMISSION -
   Forest City Beer Fest Winter Pop Up - Request for Designation as a

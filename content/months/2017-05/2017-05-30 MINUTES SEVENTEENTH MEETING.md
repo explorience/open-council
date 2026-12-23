@@ -3313,7 +3313,7 @@ Unanimous (13-0)
 
 **✅ Motion Passed**
 
-Unanimous (11-0)
+Unanimous (12-0)
 
 ### 2#6. Strategic Plan: Semi-Annual Progress Report
 
@@ -3389,7 +3389,7 @@ Unanimous (11-0)
 
 **Yea (10):** [Josh Morgan](/councillors/current/j-morgan), [Anna Hopkins](/councillors/current/a-hopkins), [Jesse Helmer](/councillors/former/j-helmer), [Maureen Cassidy](/councillors/former/m-cassidy), [Stephen Turner](/councillors/former/s-turner), [Matt Brown](/councillors/former/m-brown), [Bill Armstrong](/councillors/former/b-armstrong), [Paul Hubert](/councillors/former/p-hubert), [Virginia Ridley](/councillors/former/v-ridley), [Tanya Park](/councillors/former/t-park)
 
-**Nay (2):** [Michael van Holst](/councillors/former/m-van-holst), [Phil Squire](/councillors/former/p-squire)
+**Nay (3):** [Michael van Holst](/councillors/former/m-van-holst), [Phil Squire](/councillors/former/p-squire), [Harold Usher](/councillors/former/h-l-usher)
 
 </details>
 
@@ -3400,7 +3400,16 @@ Unanimous (11-0)
 
 **✅ Motion Passed**
 
-Unanimous (10-0)
+Unanimous (11-0)
+
+### 6#5. Consultations
+  Regarding Arrangements for the City of London to Become a Sanctuary City
+
+> Approve clause 1.
+
+**✅ Motion Passed**
+
+Unanimous (11-0)
 
 ### 6#5. Consultations
   Regarding Arrangements for the City of London to Become a Sanctuary City
@@ -3410,15 +3419,6 @@ Unanimous (10-0)
 **✅ Motion Passed**
 
 Unanimous (12-0)
-
-### 6#5. Consultations
-  Regarding Arrangements for the City of London to Become a Sanctuary City
-
-> Approve clause 1.
-
-**✅ Motion Passed**
-
-Unanimous (10-0)
 
 ### 8#2. Property located at
   8076 Longwoods Road (Z-8735)
@@ -3481,7 +3481,7 @@ Unanimous (13-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### VIII. REPORTS
 
@@ -3633,7 +3633,7 @@ Unanimous (15-0)
 
 **✅ Motion Passed**
 
-Unanimous (11-0)
+Unanimous (12-0)
 
 ### 11. Parking Enforcement
   - Privately-Owned Parking Lots

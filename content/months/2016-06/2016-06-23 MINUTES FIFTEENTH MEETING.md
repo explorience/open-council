@@ -3591,7 +3591,7 @@ Unanimous (13-0)
 
 **✅ Motion Passed**
 
-Unanimous (11-0)
+Unanimous (12-0)
 
 ### V. CONFIRMATION
   AND SIGNING OF THE MINUTES OF THE FOURTEENTH MEETING HELD ON JUNE 14, 2016
@@ -3673,7 +3673,7 @@ Unanimous (12-0)
 
 **✅ Motion Passed**
 
-Unanimous (11-0)
+Unanimous (12-0)
 
 ### 4. (ADDED) C.
   Margolis, By E-mail - Extension of Hours for Amplified Sound at Country Music
@@ -3709,7 +3709,7 @@ Unanimous (13-0)
 
 **✅ Motion Passed**
 
-Unanimous (11-0)
+Unanimous (12-0)
 
 ### 8. Annual Meeting
   Calendar
@@ -3727,7 +3727,7 @@ Unanimous (13-0)
 
 **✅ Motion Passed**
 
-Unanimous (11-0)
+Unanimous (12-0)
 
 ### 21. Blackfriars/Petersville
   Area (Z-8602) (Relates to Bill No. 250)

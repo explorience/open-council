@@ -5,18 +5,18 @@ slug: "a-hopkins"
 meetingCount: 677
 yearsActive: "2014 - 2026"
 isCurrent: true
-totalVotes: 13445
-votesYea: 11797
-votesNay: 985
+totalVotes: 13484
+votesYea: 11803
+votesNay: 986
 votesAbsent: 180
-votesRecused: 16
+votesRecused: 48
 votesAbstained: 16
 votesOther: 451
 attendanceRate: 96.8
-participationRate: 95.1
+participationRate: 94.8
 yeaRate: 92.3
 contestedDissentRate: 26.4
-contestedVotes: 3496
+contestedVotes: 3503
 prefillQuestions:
   - "What were the key decisions?"
   - "What topics were discussed most?"
@@ -33,13 +33,13 @@ prefillQuestions:
 
 | Statistic | Count |
 |-----------|-------|
-| Total Votes | 13,445 |
-| Voted Yea | 11,797 (87.7%) |
-| Voted Nay | 985 (7.3%) |
+| Total Votes | 13,484 |
+| Voted Yea | 11,803 (87.5%) |
+| Voted Nay | 986 (7.3%) |
 | Absent | 180 (1.3%) |
-| Recused (conflict of interest) | 16 (0.1%) |
+| Recused (conflict of interest) | 48 (0.4%) |
 | Abstained | 16 (0.1%) |
-| Other/Unrecorded | 451 (3.4%) |
+| Other/Unrecorded | 451 (3.3%) |
 
 *Recused = declared a pecuniary interest and stepped out of the vote, an ethical/legal requirement - not the same as being absent.*
 
@@ -50,9 +50,9 @@ prefillQuestions:
 
 | Statistic | Count |
 |-----------|-------|
-| Substantive Votes | 9,024 |
-| Voted Yea | 7,476 (88.4%) |
-| Voted Nay | 985 (11.6%) |
+| Substantive Votes | 9,062 |
+| Voted Yea | 7,488 (88.4%) |
+| Voted Nay | 986 (11.6%) |
 
 
 ### Dissent on Contested Votes
@@ -60,7 +60,7 @@ prefillQuestions:
 *Only counts non-unanimous votes where the councillor participated*
 
 - **Dissent Rate**: 26.4%
-- **Contested Votes**: 3,496
+- **Contested Votes**: 3,503
 
 *Dissent = voting against the final outcome (e.g., voting "nay" on a motion that passed)*
 
@@ -71,9 +71,9 @@ prefillQuestions:
 
 | Statistic | Count |
 |-----------|-------|
-| Budget Votes | 1,250 |
-| Voted Yea | 1,076 (86.4%) |
-| Voted Nay | 170 (13.6%) |
+| Budget Votes | 1,257 |
+| Voted Yea | 1,076 (86.3%) |
+| Voted Nay | 171 (13.7%) |
 | Absent | 4 |
 
 
@@ -96,7 +96,7 @@ prefillQuestions:
 **Most aligned with:**
 - Skylar Franke (95.0%)
 - David Ferreira (94.5%)
-- Josh Morgan (93.7%)
+- Josh Morgan (93.8%)
 
 **Least aligned with:**
 - Susan Stevenson (80.1%)
@@ -110,11 +110,11 @@ prefillQuestions:
 
 | Committee | Votes | Yea | Nay | Participation |
 |-----------|------:|----:|----:|--------------:|
-| Council | 6,797 | 6,071 | 628 | 98.6% |
-| Strategic Priorities and Policy Committee | 2,979 | 2,265 | 219 | 83.4% |
-| Planning and Environment Committee | 2,687 | 2,571 | 67 | 98.2% |
-| Civic Works Committee | 318 | 313 | 5 | 100.0% |
-| Corporate Services Committee | 271 | 260 | 3 | 97.0% |
+| Council | 6,812 | 6,066 | 627 | 98.3% |
+| Strategic Priorities and Policy Committee | 2,984 | 2,265 | 220 | 83.3% |
+| Planning and Environment Committee | 2,705 | 2,583 | 68 | 98.0% |
+| Civic Works Committee | 318 | 312 | 5 | 99.7% |
+| Corporate Services Committee | 272 | 260 | 3 | 96.7% |
 | Budget Committee | 189 | 138 | 49 | 98.9% |
 | Community and Protective Services Committee | 121 | 103 | 9 | 92.6% |
 | Infrastructure and Corporate Services Committee | 83 | 76 | 5 | 97.6% |

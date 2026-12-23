@@ -1487,6 +1487,14 @@ Unanimous (14-0)
 
 **❌ **
 
+Unanimous (13-0)
+
+### 3. Corporate Operating Budget
+
+> 
+
+**❌ **
+
 Unanimous (14-0)
 
 ### 3. Corporate Operating Budget
@@ -1511,7 +1519,7 @@ Unanimous (14-0)
 
 **❌ **
 
-Unanimous (12-0)
+Unanimous (13-0)
 
 ### 3. Corporate Operating Budget
 
@@ -1519,7 +1527,7 @@ Unanimous (12-0)
 
 **❌ **
 
-Unanimous (12-0)
+Unanimous (13-0)
 
 ### 3. Corporate Operating Budget
 
@@ -1658,14 +1666,6 @@ Unanimous (15-0)
 
 </details>
 
-### 3. Corporate Operating Budget
-
-> 
-
-**❌ **
-
-Unanimous (12-0)
-
 ### 4. CORPORATE CAPITAL
   BUDGET
 
@@ -1698,7 +1698,7 @@ Unanimous (15-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### 4. CORPORATE CAPITAL
   BUDGET

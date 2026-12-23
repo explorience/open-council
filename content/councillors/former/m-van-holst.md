@@ -5,18 +5,18 @@ slug: "m-van-holst"
 meetingCount: 461
 yearsActive: "2014 - 2022"
 isCurrent: false
-totalVotes: 7956
-votesYea: 7093
+totalVotes: 7969
+votesYea: 7092
 votesNay: 399
 votesAbsent: 176
-votesRecused: 1
+votesRecused: 15
 votesAbstained: 5
 votesOther: 282
 attendanceRate: 96.4
-participationRate: 94.2
+participationRate: 94.0
 yeaRate: 94.7
 contestedDissentRate: 20.9
-contestedVotes: 1791
+contestedVotes: 1795
 prefillQuestions:
   - "What were the key decisions?"
   - "What topics were discussed most?"
@@ -33,11 +33,11 @@ prefillQuestions:
 
 | Statistic | Count |
 |-----------|-------|
-| Total Votes | 7,956 |
-| Voted Yea | 7,093 (89.2%) |
+| Total Votes | 7,969 |
+| Voted Yea | 7,092 (89.0%) |
 | Voted Nay | 399 (5.0%) |
 | Absent | 176 (2.2%) |
-| Recused (conflict of interest) | 1 (0.0%) |
+| Recused (conflict of interest) | 15 (0.2%) |
 | Abstained | 5 (0.1%) |
 | Other/Unrecorded | 282 (3.5%) |
 
@@ -50,8 +50,8 @@ prefillQuestions:
 
 | Statistic | Count |
 |-----------|-------|
-| Substantive Votes | 5,830 |
-| Voted Yea | 5,048 (92.7%) |
+| Substantive Votes | 5,844 |
+| Voted Yea | 5,054 (92.7%) |
 | Voted Nay | 399 (7.3%) |
 
 
@@ -60,7 +60,7 @@ prefillQuestions:
 *Only counts non-unanimous votes where the councillor participated*
 
 - **Dissent Rate**: 20.9%
-- **Contested Votes**: 1,791
+- **Contested Votes**: 1,795
 
 *Dissent = voting against the final outcome (e.g., voting "nay" on a motion that passed)*
 
@@ -95,9 +95,9 @@ prefillQuestions:
 
 | Committee | Votes | Yea | Nay | Participation |
 |-----------|------:|----:|----:|--------------:|
-| Council | 4,674 | 4,306 | 242 | 97.3% |
-| Strategic Priorities and Policy Committee | 1,903 | 1,496 | 122 | 85.0% |
-| Civic Works Committee | 912 | 872 | 21 | 97.9% |
+| Council | 4,679 | 4,302 | 241 | 97.1% |
+| Strategic Priorities and Policy Committee | 1,906 | 1,496 | 123 | 84.9% |
+| Civic Works Committee | 917 | 875 | 21 | 97.7% |
 | Corporate Services Committee | 358 | 312 | 12 | 90.5% |
 | Community and Protective Services Committee | 91 | 89 | 2 | 100.0% |
 | Planning and Environment Committee | 18 | 18 | 0 | 100.0% |

@@ -263,7 +263,7 @@ Unanimous (12-0)
 **✅ Motion
   Passed**
 
-Unanimous (10-0)
+Unanimous (11-0)
 
 ### 4. City of London and
   London District Catholic School Board Liaison Committee

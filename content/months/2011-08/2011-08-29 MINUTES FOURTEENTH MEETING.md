@@ -5502,7 +5502,7 @@ Pursuant to Part 13 of the Council
 
 ## Votes
 
-*80 substantive votes at this meeting (31 contested, 49 unanimous). Procedural motions excluded.*
+*79 substantive votes at this meeting (31 contested, 48 unanimous). Procedural motions excluded.*
 
 ### 1#4. The 1,000 Acts of
   Kindness Challenge London Urban Services Organization
@@ -5737,7 +5737,7 @@ Unanimous (14-0)
 
 **✅ Motion Passed**
 
-Unanimous (12-0)
+Unanimous (13-0)
 
 ### 19#3. Special Provisions
   – Westbury International (1991) Corporation – Westbury Subdivision –
@@ -6098,7 +6098,7 @@ Unanimous (14-0)
 
 **✅ Motion Passed**
 
-Unanimous (12-0)
+Unanimous (13-0)
 
 ### 5#5. Strategic
   Priorities
@@ -6204,7 +6204,7 @@ Unanimous (14-0)
 
 **✅ Motion Passed**
 
-Unanimous (12-0)
+Unanimous (13-0)
 
 ### 12. Amendments to the
   Traffic and Parking By-law for the Western Fair Association
@@ -6424,17 +6424,9 @@ Unanimous (14-0)
 
 ### 49. Confidential Matters
 
-> Councillor Hubert calls the question.   Motion Passed
-
-**✅ Motion Passed**
-
-Unanimous (12-0)
-
-### 49. Confidential Matters
-
 > Motion made to Approve made by J.B. Swan   that the   Civic Administration BE ASKED to undertake the following actions with respect   to the soil remediation in the Wellington Street road allowance adjacent to   Piccadilly Park:   (a)            explore   options to enhance the existing parking l...
 
 **✅ Motion Passed**
 
-Unanimous (12-0)
+Unanimous (13-0)
 

@@ -5,18 +5,18 @@ slug: "s-turner"
 meetingCount: 417
 yearsActive: "2014 - 2022"
 isCurrent: false
-totalVotes: 8736
-votesYea: 7362
-votesNay: 602
+totalVotes: 8851
+votesYea: 7366
+votesNay: 617
 votesAbsent: 335
-votesRecused: 201
+votesRecused: 297
 votesAbstained: 13
 votesOther: 223
 attendanceRate: 90.2
-participationRate: 91.2
-yeaRate: 92.4
-contestedDissentRate: 30.8
-contestedVotes: 1739
+participationRate: 90.2
+yeaRate: 92.3
+contestedDissentRate: 31.4
+contestedVotes: 1753
 prefillQuestions:
   - "What were the key decisions?"
   - "What topics were discussed most?"
@@ -33,13 +33,13 @@ prefillQuestions:
 
 | Statistic | Count |
 |-----------|-------|
-| Total Votes | 8,736 |
-| Voted Yea | 7,362 (84.3%) |
-| Voted Nay | 602 (6.9%) |
+| Total Votes | 8,851 |
+| Voted Yea | 7,366 (83.2%) |
+| Voted Nay | 617 (7.0%) |
 | Absent | 335 (3.8%) |
-| Recused (conflict of interest) | 201 (2.3%) |
+| Recused (conflict of interest) | 297 (3.4%) |
 | Abstained | 13 (0.1%) |
-| Other/Unrecorded | 223 (2.6%) |
+| Other/Unrecorded | 223 (2.5%) |
 
 *Recused = declared a pecuniary interest and stepped out of the vote, an ethical/legal requirement - not the same as being absent.*
 
@@ -50,17 +50,17 @@ prefillQuestions:
 
 | Statistic | Count |
 |-----------|-------|
-| Substantive Votes | 5,995 |
-| Voted Yea | 4,867 (89.0%) |
-| Voted Nay | 602 (11.0%) |
+| Substantive Votes | 6,073 |
+| Voted Yea | 4,872 (88.8%) |
+| Voted Nay | 617 (11.2%) |
 
 
 ### Dissent on Contested Votes
 
 *Only counts non-unanimous votes where the councillor participated*
 
-- **Dissent Rate**: 30.8%
-- **Contested Votes**: 1,739
+- **Dissent Rate**: 31.4%
+- **Contested Votes**: 1,753
 
 *Dissent = voting against the final outcome (e.g., voting "nay" on a motion that passed)*
 
@@ -71,9 +71,9 @@ prefillQuestions:
 
 | Statistic | Count |
 |-----------|-------|
-| Budget Votes | 778 |
-| Voted Yea | 635 (87.3%) |
-| Voted Nay | 92 (12.7%) |
+| Budget Votes | 785 |
+| Voted Yea | 631 (87.0%) |
+| Voted Nay | 94 (13.0%) |
 | Absent | 23 |
 
 
@@ -95,9 +95,9 @@ prefillQuestions:
 
 | Committee | Votes | Yea | Nay | Participation |
 |-----------|------:|----:|----:|--------------:|
-| Council | 4,161 | 3,507 | 383 | 93.5% |
-| Planning and Environment Committee | 2,658 | 2,447 | 69 | 94.7% |
-| Strategic Priorities and Policy Committee | 1,824 | 1,337 | 147 | 81.4% |
+| Council | 4,243 | 3,504 | 396 | 91.9% |
+| Planning and Environment Committee | 2,684 | 2,455 | 70 | 94.1% |
+| Strategic Priorities and Policy Committee | 1,831 | 1,336 | 148 | 81.0% |
 | Civic Works Committee | 93 | 71 | 3 | 79.6% |
 
 

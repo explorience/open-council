@@ -2001,7 +2001,7 @@ Unanimous (15-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### 6#2. Wickerson
   Stormwater Management Facility: Owner Reimbursement
@@ -2010,7 +2010,7 @@ Unanimous (13-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### 8#5. Meeting Time
 
@@ -2027,7 +2027,7 @@ Unanimous (15-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### V. COMMITTEE
   OF THE WHOLE, IN CAMERA
@@ -2124,5 +2124,5 @@ Unanimous (15-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 

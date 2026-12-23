@@ -1365,7 +1365,7 @@ Unanimous (6-0)
 **✅ Motion
   Passed**
 
-Unanimous (4-0)
+Unanimous (5-0)
 
 ### 9. Properties located
   at 595 and 607 Industrial Road (Z-8272)
@@ -1375,7 +1375,7 @@ Unanimous (4-0)
 **✅ Motion
   Passed**
 
-Unanimous (4-0)
+Unanimous (5-0)
 
 ### 9. Properties located
   at 595 and 607 Industrial Road (Z-8272)
@@ -1385,7 +1385,7 @@ Unanimous (4-0)
 **✅ Motion
   Passed**
 
-Unanimous (4-0)
+Unanimous (5-0)
 
 ### 10. Property located at
   1193 Sunningdale Road East (Z-8231)

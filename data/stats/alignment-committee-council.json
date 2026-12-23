@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T23:52:09.876Z",
+  "generatedAt": "2026-12-23T12:14:41.585Z",
   "matrix": {
     "j-morgan": {
       "h-mcalister": 95.38615847542627,
@@ -10,7 +10,7 @@
       "s-trosow": 84.68468468468468,
       "c-rahman": 94.92822966507177,
       "s-lehman": 96.38051044083527,
-      "a-hopkins": 93.28336696454309,
+      "a-hopkins": 93.3891454965358,
       "p-van-meerbergen": 89.83300589390963,
       "s-franke": 93.65994236311239,
       "e-peloza": 94.03910348116356,
@@ -146,7 +146,7 @@
       "s-hillier": 95.81570286788904
     },
     "a-hopkins": {
-      "j-morgan": 93.28336696454309,
+      "j-morgan": 93.3891454965358,
       "h-mcalister": 93.05283757338552,
       "s-lewis": 90.28906955736224,
       "p-cuddy": 88.51224105461394,
@@ -305,6 +305,6 @@
     }
   ],
   "type": "committee",
-  "motionCount": 5032,
+  "motionCount": 5022,
   "committeeName": "Council"
 }

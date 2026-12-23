@@ -3659,15 +3659,7 @@ Motion Passed
 
 ## Votes
 
-*29 substantive votes at this meeting (11 contested, 18 unanimous). Procedural motions excluded.*
-
-### 1#6. Disclosures of Pecuniary Interest
-
-> Motion Passed
-
-**✅ Motion Passed**
-
-Unanimous (14-0)
+*29 substantive votes at this meeting (12 contested, 17 unanimous). Procedural motions excluded.*
 
 ### 11#3. 2013 Operating
   Budget Status - Third Quarter Report
@@ -3699,7 +3691,7 @@ Unanimous (15-0)
 
 **Yea (12):** [Paul Van Meerbergen](/councillors/current/p-van-meerbergen), [Matt Brown](/councillors/former/m-brown), [Bill Armstrong](/councillors/former/b-armstrong), [Paul Hubert](/councillors/former/p-hubert), [Harold Usher](/councillors/former/h-l-usher), [Joe Fontana](/councillors/former/j-f-fontana), [Stephen Orser](/councillors/former/s-orser), [Joni Baechler](/councillors/former/j-l-baechler), [Nancy Branscombe](/councillors/former/n-branscombe), [Dale Henderson](/councillors/former/d-g-henderson), [Bud Polhill](/councillors/former/b-polhill), [Sandy White](/councillors/former/s-white)
 
-**Nay (1):** [Denise Brown](/councillors/former/d-brown)
+**Nay (2):** [Judy Bryant](/councillors/former/j-p-bryant), [Denise Brown](/councillors/former/d-brown)
 
 </details>
 
@@ -3725,6 +3717,22 @@ Unanimous (15-0)
 **Yea (14):** [Paul Van Meerbergen](/councillors/current/p-van-meerbergen), [Matt Brown](/councillors/former/m-brown), [Bill Armstrong](/councillors/former/b-armstrong), [Paul Hubert](/councillors/former/p-hubert), [Harold Usher](/councillors/former/h-l-usher), [Joe Fontana](/councillors/former/j-f-fontana), [Joe Swan](/councillors/former/j-b-swan), [Stephen Orser](/councillors/former/s-orser), [Joni Baechler](/councillors/former/j-l-baechler), [Nancy Branscombe](/councillors/former/n-branscombe), [Bud Polhill](/councillors/former/b-polhill), [Sandy White](/councillors/former/s-white), [Judy Bryant](/councillors/former/j-p-bryant), [Denise Brown](/councillors/former/d-brown)
 
 **Nay (1):** [Dale Henderson](/councillors/former/d-g-henderson)
+
+</details>
+
+### 5#5. Mixed-Use
+  Development Including a Performing Arts Centre - Update
+
+> That, on the recommendation of the   Director, Corporate Investments and Partnerships, the following actions be   taken with respect to the proposals submitted by Music London and the Grand   Theatre for a Mixed-Use Development including a Performance Centre:   a)         the   joint letter provi...
+
+**✅ Motion Passed**
+
+<details>
+<summary>View roll call</summary>
+
+**Yea (13):** [Paul Van Meerbergen](/councillors/current/p-van-meerbergen), [Matt Brown](/councillors/former/m-brown), [Bill Armstrong](/councillors/former/b-armstrong), [Paul Hubert](/councillors/former/p-hubert), [Harold Usher](/councillors/former/h-l-usher), [Joe Fontana](/councillors/former/j-f-fontana), [Joni Baechler](/councillors/former/j-l-baechler), [Nancy Branscombe](/councillors/former/n-branscombe), [Dale Henderson](/councillors/former/d-g-henderson), [Bud Polhill](/councillors/former/b-polhill), [Sandy White](/councillors/former/s-white), [Judy Bryant](/councillors/former/j-p-bryant), [Denise Brown](/councillors/former/d-brown)
+
+**Nay (1):** [Stephen Orser](/councillors/former/s-orser)
 
 </details>
 

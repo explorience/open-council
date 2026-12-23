@@ -609,7 +609,7 @@ Unanimous (4-0)
 **✅ Motion
   Passed**
 
-Unanimous (3-0)
+Unanimous (4-0)
 
 ### 10. Amendments to the
   Streets By-law and the Various Fees and Charges By-law

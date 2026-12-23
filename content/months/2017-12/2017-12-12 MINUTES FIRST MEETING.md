@@ -4912,7 +4912,7 @@ Passed
 
 ## Votes
 
-*48 substantive votes at this meeting (16 contested, 32 unanimous). Procedural motions excluded.*
+*47 substantive votes at this meeting (15 contested, 32 unanimous). Procedural motions excluded.*
 
 ### 10#2. 11th Report of the
   Cycling Advisory Committee
@@ -4937,7 +4937,7 @@ Passed
 
 **✅ Motion Passed**
 
-Unanimous (9-0)
+Unanimous (10-0)
 
 ### 11#4. Planning for
   Non-therapeutic Cannabis in Retail Stores (Relates to Bill No. 16)
@@ -4951,7 +4951,7 @@ Unanimous (9-0)
 
 **Yea (2):** [Anna Hopkins](/councillors/current/a-hopkins), [Paul Hubert](/councillors/former/p-hubert)
 
-**Nay (7):** [Josh Morgan](/councillors/current/j-morgan), [Michael van Holst](/councillors/former/m-van-holst), [Jesse Helmer](/councillors/former/j-helmer), [Maureen Cassidy](/councillors/former/m-cassidy), [Phil Squire](/councillors/former/p-squire), [Matt Brown](/councillors/former/m-brown), [Bill Armstrong](/councillors/former/b-armstrong)
+**Nay (8):** [Josh Morgan](/councillors/current/j-morgan), [Michael van Holst](/councillors/former/m-van-holst), [Jesse Helmer](/councillors/former/j-helmer), [Maureen Cassidy](/councillors/former/m-cassidy), [Phil Squire](/councillors/former/p-squire), [Matt Brown](/councillors/former/m-brown), [Bill Armstrong](/councillors/former/b-armstrong), [Harold Usher](/councillors/former/h-l-usher)
 
 </details>
 
@@ -4962,7 +4962,7 @@ Unanimous (9-0)
 
 **✅ Motion Passed**
 
-Unanimous (9-0)
+Unanimous (10-0)
 
 ### 12#4. Business Licensing
   By-law Review - New and Revised Regulations (Relates to Bill No. 17)
@@ -4971,7 +4971,7 @@ Unanimous (9-0)
 
 **✅ Motion Passed**
 
-Unanimous (11-0)
+Unanimous (12-0)
 
 ### 12#4. Business Licensing
   By-law Review - New and Revised Regulations (Relates to Bill No. 17)
@@ -4980,7 +4980,7 @@ Unanimous (11-0)
 
 **✅ Motion Passed**
 
-Unanimous (11-0)
+Unanimous (12-0)
 
 ### 12#4. Business Licensing
   By-law Review - New and Revised Regulations (Relates to Bill No. 17)
@@ -4989,7 +4989,7 @@ Unanimous (11-0)
 
 **✅ Motion Passed**
 
-Unanimous (11-0)
+Unanimous (12-0)
 
 ### 12#4. Business Licensing
   By-law Review - New and Revised Regulations (Relates to Bill No. 17)
@@ -4998,7 +4998,7 @@ Unanimous (11-0)
 
 **✅ Motion Passed**
 
-Unanimous (11-0)
+Unanimous (12-0)
 
 ### 2#8. Financial and Other
   Resources Required to Host International Plowing Match 2020
@@ -5082,7 +5082,7 @@ Unanimous (11-0)
 
 **✅ Motion Passed**
 
-Unanimous (9-0)
+Unanimous (10-0)
 
 ### 6#6. Corporate Operating and Capital Budgets
   (rounded to the closest $1,000)
@@ -5091,7 +5091,7 @@ Unanimous (9-0)
 
 **✅ Motion Passed**
 
-Unanimous (9-0)
+Unanimous (10-0)
 
 ### 6#6. Corporate Operating and Capital Budgets
   (rounded to the closest $1,000)
@@ -5313,22 +5313,6 @@ Unanimous (11-0)
 
 Unanimous (13-0)
 
-### 9#4. Community Mental
-  Health and Addiction Strategy for London: Moving Forward Together
-
-> The motion to Approve part b) is put.
-
-**✅ Motion Passed**
-
-<details>
-<summary>View roll call</summary>
-
-**Yea (10):** [Anna Hopkins](/councillors/current/a-hopkins), [Michael van Holst](/councillors/former/m-van-holst), [Jesse Helmer](/councillors/former/j-helmer), [Maureen Cassidy](/councillors/former/m-cassidy), [Stephen Turner](/councillors/former/s-turner), [Matt Brown](/councillors/former/m-brown), [Bill Armstrong](/councillors/former/b-armstrong), [Paul Hubert](/councillors/former/p-hubert), [Virginia Ridley](/councillors/former/v-ridley), [Harold Usher](/councillors/former/h-l-usher)
-
-**Nay (4):** [Josh Morgan](/councillors/current/j-morgan), [Mo Salih](/councillors/former/m-salih), [Phil Squire](/councillors/former/p-squire), [Virginia Ridley](/councillors/former/v-ridley)
-
-</details>
-
 ### V. CONFIRMATION
   AND SIGNING OF THE MINUTES OF THE TWENTY-EIGHTH MEETING HELD ON NOVEMBER 28,
   2017.
@@ -5405,7 +5389,7 @@ Unanimous (12-0)
 
 **✅ Motion Passed**
 
-Unanimous (11-0)
+Unanimous (12-0)
 
 ### 12. Consideration of
   Appointment to the Accessibility Advisory Committee
@@ -5414,7 +5398,7 @@ Unanimous (11-0)
 
 **✅ Motion Passed**
 
-Unanimous (11-0)
+Unanimous (12-0)
 
 ### 28. Property located at
   324 York Street (TZ-8815)

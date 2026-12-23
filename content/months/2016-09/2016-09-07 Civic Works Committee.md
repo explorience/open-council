@@ -554,7 +554,7 @@ The
 **✅ Motion
   Passed**
 
-Unanimous (3-0)
+Unanimous (4-0)
 
 ### 3. London ON Bikes
   Cycling Master Plan

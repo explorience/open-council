@@ -1182,15 +1182,9 @@ Unanimous (15-0)
 
 **Yea (13):** [Josh Morgan](/councillors/current/j-morgan), [Michael van Holst](/councillors/former/m-van-holst), [Mo Salih](/councillors/former/m-salih), [Maureen Cassidy](/councillors/former/m-cassidy), [Phil Squire](/councillors/former/p-squire), [Stephen Turner](/councillors/former/s-turner), [Matt Brown](/councillors/former/m-brown), [Bill Armstrong](/councillors/former/b-armstrong), [Paul Hubert](/councillors/former/p-hubert), [Virginia Ridley](/councillors/former/v-ridley), [Harold Usher](/councillors/former/h-l-usher), [Tanya Park](/councillors/former/t-park), [Jared Zaifman](/councillors/former/j-zaifman)
 
+**Nay (1):** [Jesse Helmer](/councillors/former/j-helmer)
+
 </details>
-
-### VIII. REPORTS
-
-> Motion Passed
-
-**✅ Motion Passed**
-
-Unanimous (12-0)
 
 ### VIII. REPORTS
 
@@ -1202,6 +1196,14 @@ Unanimous (13-0)
 
 ### VIII. REPORTS
 
+> Motion Passed
+
+**✅ Motion Passed**
+
+Unanimous (14-0)
+
+### VIII. REPORTS
+
 > Approve that the Strategic Investment related to  Business Case #14 – Ontario   Works Service Plan – Low Income Support Enhancement (clause 3h)xiv)) in the   amount of $2,080,000 BE ADOPTED; it being noted that $500,000 will be from   the Levy and $1,580,000 from other sources.
 
 **✅ Motion Passed**
@@ -1210,6 +1212,8 @@ Unanimous (13-0)
 <summary>View roll call</summary>
 
 **Yea (13):** [Josh Morgan](/councillors/current/j-morgan), [Anna Hopkins](/councillors/current/a-hopkins), [Michael van Holst](/councillors/former/m-van-holst), [Mo Salih](/councillors/former/m-salih), [Jesse Helmer](/councillors/former/j-helmer), [Maureen Cassidy](/councillors/former/m-cassidy), [Stephen Turner](/councillors/former/s-turner), [Matt Brown](/councillors/former/m-brown), [Bill Armstrong](/councillors/former/b-armstrong), [Virginia Ridley](/councillors/former/v-ridley), [Harold Usher](/councillors/former/h-l-usher), [Tanya Park](/councillors/former/t-park), [Jared Zaifman](/councillors/former/j-zaifman)
+
+**Nay (1):** [Phil Squire](/councillors/former/p-squire)
 
 </details>
 
@@ -1227,7 +1231,7 @@ Unanimous (14-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### VIII. REPORTS
 

@@ -66,19 +66,19 @@
     "trendDirection": "stable"
   },
   "voting": {
-    "totalVotes": 7956,
-    "yeas": 7093,
+    "totalVotes": 7969,
+    "yeas": 7092,
     "nays": 399,
     "absent": 176,
-    "participationRate": 94.16792357968828,
-    "yeaRate": 94.67431927389215,
-    "contestedDissentRate": 20.938023450586265,
-    "contestedVotes": 1791,
-    "substantiveVotes": 5830,
-    "substantiveYeas": 5048,
+    "participationRate": 94.00175680762956,
+    "yeaRate": 94.673608329996,
+    "contestedDissentRate": 20.891364902506965,
+    "contestedVotes": 1795,
+    "substantiveVotes": 5844,
+    "substantiveYeas": 5054,
     "substantiveNays": 399,
-    "substantiveParticipationRate": 93.43053173241852,
-    "substantiveYeaRate": 92.67486689921057
+    "substantiveParticipationRate": 93.30937713894592,
+    "substantiveYeaRate": 92.6829268292683
   },
   "budgetVoting": {
     "totalBudgetVotes": 839,
@@ -183,24 +183,24 @@
   "committeeActivity": [
     {
       "committee": "Council",
-      "totalVotes": 4674,
-      "yeas": 4306,
-      "nays": 242,
-      "participationRate": 97.30423620025674
+      "totalVotes": 4679,
+      "yeas": 4302,
+      "nays": 241,
+      "participationRate": 97.09339602479162
     },
     {
       "committee": "Strategic Priorities and Policy Committee",
-      "totalVotes": 1903,
+      "totalVotes": 1906,
       "yeas": 1496,
-      "nays": 122,
-      "participationRate": 85.02364687335786
+      "nays": 123,
+      "participationRate": 84.94228751311648
     },
     {
       "committee": "Civic Works Committee",
-      "totalVotes": 912,
-      "yeas": 872,
+      "totalVotes": 917,
+      "yeas": 875,
       "nays": 21,
-      "participationRate": 97.91666666666666
+      "participationRate": 97.70992366412213
     },
     {
       "committee": "Corporate Services Committee",

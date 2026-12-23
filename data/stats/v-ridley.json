@@ -42,22 +42,22 @@
     "trendDirection": "declining"
   },
   "voting": {
-    "totalVotes": 4107,
-    "yeas": 3830,
-    "nays": 172,
+    "totalVotes": 4113,
+    "yeas": 3825,
+    "nays": 166,
     "absent": 96,
-    "participationRate": 97.44338933528122,
-    "yeaRate": 95.70214892553723,
-    "contestedDissentRate": 18.203309692671397,
-    "contestedVotes": 846,
-    "substantiveVotes": 3260,
-    "substantiveYeas": 3028,
-    "substantiveNays": 172,
-    "substantiveParticipationRate": 98.15950920245399,
-    "substantiveYeaRate": 94.625
+    "participationRate": 97.03379528324824,
+    "yeaRate": 95.8406414432473,
+    "contestedDissentRate": 17.66109785202864,
+    "contestedVotes": 838,
+    "substantiveVotes": 3268,
+    "substantiveYeas": 3027,
+    "substantiveNays": 166,
+    "substantiveParticipationRate": 97.70501835985313,
+    "substantiveYeaRate": 94.8011274663326
   },
   "budgetVoting": {
-    "totalBudgetVotes": 324,
+    "totalBudgetVotes": 325,
     "budgetYeas": 298,
     "budgetNays": 19,
     "budgetAbsent": 7
@@ -159,31 +159,31 @@
   "committeeActivity": [
     {
       "committee": "Council",
-      "totalVotes": 2261,
+      "totalVotes": 2269,
       "yeas": 2066,
-      "nays": 113,
-      "participationRate": 96.3732861565679
+      "nays": 111,
+      "participationRate": 95.94535037461436
     },
     {
       "committee": "Strategic Priorities and Policy Committee",
-      "totalVotes": 737,
+      "totalVotes": 738,
       "yeas": 691,
       "nays": 39,
-      "participationRate": 99.05020352781547
+      "participationRate": 98.91598915989161
     },
     {
       "committee": "Civic Works Committee",
-      "totalVotes": 520,
-      "yeas": 507,
+      "totalVotes": 527,
+      "yeas": 508,
       "nays": 8,
-      "participationRate": 99.03846153846155
+      "participationRate": 97.91271347248576
     },
     {
       "committee": "Community and Protective Services Committee",
-      "totalVotes": 387,
-      "yeas": 366,
-      "nays": 10,
-      "participationRate": 97.1576227390181
+      "totalVotes": 377,
+      "yeas": 360,
+      "nays": 6,
+      "participationRate": 97.08222811671088
     },
     {
       "committee": "Corporate Services Committee",

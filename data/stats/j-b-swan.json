@@ -36,23 +36,23 @@
     "trendDirection": "stable"
   },
   "voting": {
-    "totalVotes": 2767,
-    "yeas": 2580,
-    "nays": 187,
+    "totalVotes": 2788,
+    "yeas": 2564,
+    "nays": 185,
     "absent": 0,
-    "participationRate": 100,
-    "yeaRate": 93.2417780990242,
-    "contestedDissentRate": 17.517241379310345,
-    "contestedVotes": 725,
-    "substantiveVotes": 2457,
-    "substantiveYeas": 2270,
-    "substantiveNays": 187,
-    "substantiveParticipationRate": 100,
-    "substantiveYeaRate": 92.38909238909238
+    "participationRate": 98.60114777618364,
+    "yeaRate": 93.27028010185522,
+    "contestedDissentRate": 17.622377622377623,
+    "contestedVotes": 715,
+    "substantiveVotes": 2470,
+    "substantiveYeas": 2255,
+    "substantiveNays": 185,
+    "substantiveParticipationRate": 98.78542510121457,
+    "substantiveYeaRate": 92.41803278688525
   },
   "budgetVoting": {
-    "totalBudgetVotes": 464,
-    "budgetYeas": 417,
+    "totalBudgetVotes": 470,
+    "budgetYeas": 412,
     "budgetNays": 47,
     "budgetAbsent": 0
   },
@@ -153,24 +153,24 @@
   "committeeActivity": [
     {
       "committee": "Council",
-      "totalVotes": 2183,
-      "yeas": 2053,
-      "nays": 130,
-      "participationRate": 100
+      "totalVotes": 2204,
+      "yeas": 2043,
+      "nays": 129,
+      "participationRate": 98.54809437386571
     },
     {
       "committee": "Strategic Priorities and Policy Committee",
-      "totalVotes": 351,
-      "yeas": 301,
-      "nays": 50,
-      "participationRate": 100
+      "totalVotes": 350,
+      "yeas": 295,
+      "nays": 49,
+      "participationRate": 98.28571428571429
     },
     {
       "committee": "Corporate Services Committee",
-      "totalVotes": 233,
+      "totalVotes": 234,
       "yeas": 226,
       "nays": 7,
-      "participationRate": 100
+      "participationRate": 99.57264957264957
     }
   ]
 }

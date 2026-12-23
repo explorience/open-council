@@ -1071,7 +1071,7 @@ Unanimous (6-0)
 **✅ Motion
   Passed**
 
-Unanimous (4-0)
+Unanimous (5-0)
 
 ### 4. Property located at
   1331 Hyde Park Road (H-8226)

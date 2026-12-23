@@ -1000,7 +1000,7 @@ Unanimous (14-0)
 
 **✅ Motion Passed**
 
-Unanimous (13-0)
+Unanimous (14-0)
 
 ### 6. Amendments to
   Consolidated Fees and Charges By-law
@@ -1044,6 +1044,16 @@ Unanimous (12-0)
 
 **✅ Motion Passed**
 
+Unanimous (13-0)
+
+### 7. Shift Rapid Transit
+  Environmental Assessment Project Management Plan, Communications Plan and
+  Consulting Fees Amendment
+
+> Motion Passed
+
+**✅ Motion Passed**
+
 Unanimous (14-0)
 
 ### 7. Shift Rapid Transit
@@ -1062,16 +1072,6 @@ Unanimous (14-0)
 **Nay (2):** [Mo Salih](/councillors/former/m-salih), [Phil Squire](/councillors/former/p-squire)
 
 </details>
-
-### 7. Shift Rapid Transit
-  Environmental Assessment Project Management Plan, Communications Plan and
-  Consulting Fees Amendment
-
-> Motion Passed
-
-**✅ Motion Passed**
-
-Unanimous (12-0)
 
 ### 8. 4th Report of the
   Governance Working Group
@@ -1109,7 +1109,7 @@ Unanimous (13-0)
 
 **✅ Motion Passed**
 
-Unanimous (10-0)
+Unanimous (11-0)
 
 ### 12. Request for 1 Year
   Reappointment to the Lower Thames Valley Conservation Authority - Stan

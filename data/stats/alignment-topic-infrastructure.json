@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T23:52:09.889Z",
+  "generatedAt": "2026-12-23T12:11:28.193Z",
   "matrix": {
     "j-morgan": {
       "h-mcalister": 94.50980392156862,
@@ -10,7 +10,7 @@
       "s-trosow": 74.90196078431373,
       "c-rahman": 90.67164179104478,
       "s-lehman": 94.95327102803738,
-      "a-hopkins": 89.72162740899357,
+      "a-hopkins": 89.8068669527897,
       "p-van-meerbergen": 86.3821138211382,
       "s-franke": 89.73384030418251,
       "e-peloza": 90.7843137254902,
@@ -146,7 +146,7 @@
       "s-hillier": 95.21218715995647
     },
     "a-hopkins": {
-      "j-morgan": 89.72162740899357,
+      "j-morgan": 89.8068669527897,
       "h-mcalister": 85.82995951417004,
       "s-lewis": 87.03703703703704,
       "p-cuddy": 79.2156862745098,
@@ -306,5 +306,5 @@
   ],
   "type": "topic",
   "topicName": "infrastructure",
-  "motionCount": 3236
+  "motionCount": 3232
 }
