@@ -4,7 +4,9 @@ type: councillor
 slug: "s-hillier"
 meetingCount: 491
 yearsActive: "2018 - 2026"
-isCurrent: true
+isCurrent: false
+aliases:
+  - councillors/current/s-hillier
 totalVotes: 9387
 votesYea: 7974
 votesNay: 590
@@ -89,21 +91,6 @@ prefillQuestions:
   - 2024: 95.2% (60/63 meetings)
   - 2025: 96.3% (52/54 meetings)
   - 2026: 93.8% (30/32 meetings)
-
-
-## Voting Alignment
-
-**Most aligned with:**
-- Steve Lehman (96.3%)
-- Shawn Lewis (95.9%)
-- Peter Cuddy (95.5%)
-
-**Least aligned with:**
-- Sam Trosow (80.8%)
-- David Ferreira (86.1%)
-- Susan Stevenson (88.4%)
-
-[View full voting alignment →](/councillors/alignment)
 
 
 ## Committee Activity Breakdown

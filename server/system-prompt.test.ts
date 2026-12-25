@@ -16,7 +16,7 @@
 import test, { describe } from 'node:test';
 import assert from 'node:assert';
 import { getStaticSystemPrompt } from './system-prompt.js';
-import { loadRegistry, getSlug } from '../lib/councillors/index.js';
+import { loadRegistry, getSlug, getTermOnDate } from '../lib/councillors/index.js';
 
 function rosterSection(prompt: string): string {
   const start = prompt.indexOf('COUNCILLOR NAMES - NEVER HALLUCINATE');
@@ -37,9 +37,8 @@ describe('getStaticSystemPrompt: councillor roster is derived from registry.json
     const section = rosterSection(prompt);
     const registry = loadRegistry();
 
-    const currentYear = asOf.getUTCFullYear();
     for (const [canonicalName, info] of Object.entries(registry)) {
-      const isCurrent = info.terms.some(t => t.start <= currentYear && t.end >= currentYear);
+      const isCurrent = getTermOnDate(info, asOf) !== null;
       if (isCurrent) {
         assert.ok(
           section.includes(canonicalName) && section.includes(info.displayName),

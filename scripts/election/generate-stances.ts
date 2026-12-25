@@ -641,7 +641,7 @@ function buildCouncillorLookup(): Map<string, CouncillorMeta> {
   const byDisplayName = new Map<string, CouncillorMeta>();
 
   for (const [canonicalName, info] of Object.entries(registry)) {
-    const currentTerm = info.terms.find((t) => t.end >= 2026);
+    const currentTerm = info.terms.find((t) => t.start < 2026 && t.end >= 2026);
     const latestTerm = info.terms[info.terms.length - 1];
     const term = currentTerm ?? latestTerm;
     byDisplayName.set(info.displayName, {

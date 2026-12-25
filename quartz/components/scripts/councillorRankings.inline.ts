@@ -21,18 +21,18 @@ const CURRENT_COUNCIL = new Set([
   "j-morgan",
   "h-mcalister",
   "s-lewis",
-  "p-cuddy",
-  "s-stevenson",
-  "j-pribil",
-  "s-trosow",
+  "b-durham",
+  "t-cull",
   "c-rahman",
+  "s-trosow",
+  "j-sher",
   "s-lehman",
   "a-hopkins",
   "p-van-meerbergen",
   "s-franke",
   "e-peloza",
   "d-ferreira",
-  "s-hillier",
+  "j-king",
 ])
 
 async function renderRankings() {

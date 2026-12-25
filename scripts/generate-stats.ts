@@ -11,6 +11,7 @@ import path from "path"
 import {
   loadRegistry,
   getSlug,
+  getTermOnDate,
   normalizeCouncillorName,
 } from "../lib/councillors/index.js"
 import { getAllTopics } from "../lib/topics/index.js"
@@ -237,15 +238,13 @@ function normalizeAttendeeName(name: string): string | null {
   return normalizeCouncillorName(cleaned)
 }
 
-// Check if a councillor is on the current council term (2022-2026)
+// Check if a councillor is serving on council today
 function isCurrentCouncillor(
   canonicalName: string,
   registry: ReturnType<typeof loadRegistry>
 ): boolean {
   const info = registry[canonicalName]
-  if (!info || !info.terms || info.terms.length === 0) return false
-  // Current term is 2022-2026
-  return info.terms.some((t) => t.start <= 2022 && t.end >= 2026)
+  return Boolean(info) && getTermOnDate(info) !== null
 }
 
 async function main() {
@@ -711,7 +710,7 @@ async function main() {
   // ============================================
   console.log("\n🤝 Calculating voting alignment...")
 
-  // Get ONLY current councillor slugs (2022-2026 term) for alignment matrix
+  // Get ONLY current councillor slugs for alignment matrix
   // This prevents old councillors (e.g., Ed Holder) from polluting alignment data
   const currentCouncillorSlugs = new Set(
     Object.keys(registry)
@@ -917,7 +916,7 @@ async function main() {
     const canonical = Object.keys(registry).find(n => getSlug(n) === slug)
     if (canonical) {
       const info = registry[canonical]
-      const currentTerm = info.terms.find(t => t.end >= 2024 || t.end === 0)
+      const currentTerm = getTermOnDate(info)
       if (currentTerm?.ward) {
         councillorWards[slug] = currentTerm.ward
       }
